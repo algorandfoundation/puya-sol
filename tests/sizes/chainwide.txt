@@ -1,0 +1,50 @@
+# puya-sol bytecode sizes v4: corpus chainwide
+# approval/clear: assembled bytes; teal_ops: static instructions, not runtime cost
+# regenerate: python3 tests/sizes/sizes.py --corpus chainwide --write
+# inputs: 59ed06b1988d2e47cff47a40e66f645cdca6c73e4722c568204302f69d1cb753
+# backend: puya 5.10.1
+# source                                       contract                     approval teal_ops    clear
+cd_cctp_messenger                            Message                           330       82        4
+cd_cctp_messenger                            Rescuable                        2311     1043        4
+cd_cctp_messenger                            TokenMessenger                   7391     3425        4
+cd_cctp_minter                               Message                           330       82        4
+cd_cctp_minter                               Pausable                         1274      474        4
+cd_cctp_minter                               Rescuable                        2311     1043        4
+cd_cctp_minter                               TokenMessenger                   7393     3425        4
+cd_cctp_minter                               TokenMinter                      4650     2049        4
+cd_cctp_transmitter                          Attestable                       2699     1141        4
+cd_cctp_transmitter                          Message                           330       82        4
+cd_cctp_transmitter                          MessageTransmitter               9394     4139        4
+cd_cctp_transmitter                          Pausable                         1274      474        4
+cd_cctp_transmitter                          Rescuable                        2311     1043        4
+cd_pm_ctf                                    ConditionalTokens               10665     5693        4
+cd_pm_ctf                                    ERC1155                          3791     1790        4
+cd_pm_ctfexchange                            CTFExchange                     12452     6144        4
+cd_pm_ctfexchange                            ERC1155Holder                     521      210        4
+eul                                          ERC20                            3056     1424        4
+eul                                          Eul                              8425     3707        4
+permit2                                      AllowanceTransfer                5440     2888        4
+permit2                                      EIP712                            535      135        4
+permit2                                      Permit2                          9246     4789        4
+permit2                                      SignatureTransfer                6212     3106        4
+pol                                          ERC20                            3016     1380        4
+pol                                          PolygonEcosystemToken            8505     3975        4
+selftest                                     StorageShapes                    2468     1212        4
+syn_children                                 Vault                            1436      702        4
+syn_children                                 VaultFactory                     4194     1413        4
+syn_children                                 VaultFactory__runtime            4037     1308        4
+syn_children_direct                          Vault                            1436      702        4
+syn_children_direct                          VaultFactory                     3564     1084        4
+usde                                         ERC20                            3016     1380        4
+usde                                         USDe                             6693     3128        4
+vanry                                        ERC20                            3016     1380        4
+vanry                                        ERC20PresetMinterPauser          6286     2829        4
+vanry                                        VANRY                            6535     2908        4
+zk_privacypools_entry                        Entrypoint                       8947     4668        4
+zk_sp1_gateway                               SP1VerifierGateway               2121     1097        4
+zk_sp1_groth16_controls                      SP1VerifierGateway               2121     1097        4
+zk_sp1_groth16_joint                         SP1VerifierGateway               2121     1097        4
+zk_sp1_plonk_controls                        SP1VerifierGateway               2121     1097        4
+zk_sp1_plonk_joint                           SP1VerifierGateway               2121     1097        4
+zk_worldid_impl                              CheckInitialized                  203       28        4
+zk_worldid_impl                              WorldIDRouterImplV1              4037     1716        4

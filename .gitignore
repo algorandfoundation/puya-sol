@@ -1,0 +1,45 @@
+# Build
+build/
+build-cov/
+build-s3/
+*.gcda
+*.gcno
+*.gcov
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.cache/
+compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated test artifacts, logs, reports, and compile cache (not fixtures). An output folder may be a link
+# to another disk, so its pattern has no trailing slash.
+tests/sizes/reports/
+tests/solidity-semantic-tests/out
+tests/solidity-semantic-tests/.compile_cache/
+tests/solidity-semantic-tests/results_v*.txt
+tests/solidity-semantic-tests/RESULTS_*.txt
+tests/solidity-semantic-tests/*.log
+tests/solidity-semantic-tests/baselines/*.log
+tests/solidity-semantic-tests/runs/*.log
+tests/avm-stdlib/RESULTS_*.txt
+tests/chainwide-historical-diff/.evmvenv/
+tests/chainwide-historical-diff/cctp*_report.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs of a compile run from the repository root, and the oracle checkout the replay scripts default to
+/out/
+tests/avm-stdlib/out
+/avm-prover/

@@ -1,0 +1,66 @@
+{
+ "storage": [
+  {
+   "astId": 70,
+   "contract": "prepared.sol:VaultFactory",
+   "label": "first",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_contract(Vault)67"
+  },
+  {
+   "astId": 74,
+   "contract": "prepared.sol:VaultFactory",
+   "label": "vaults",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_array(t_contract(Vault)67)dyn_storage"
+  },
+  {
+   "astId": 79,
+   "contract": "prepared.sol:VaultFactory",
+   "label": "vaultOf",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_mapping(t_address,t_contract(Vault)67)"
+  },
+  {
+   "astId": 81,
+   "contract": "prepared.sol:VaultFactory",
+   "label": "created",
+   "offset": 0,
+   "slot": "3",
+   "type": "t_uint256"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_array(t_contract(Vault)67)dyn_storage": {
+   "base": "t_contract(Vault)67",
+   "encoding": "dynamic_array",
+   "label": "contract Vault[]",
+   "numberOfBytes": "32"
+  },
+  "t_contract(Vault)67": {
+   "encoding": "inplace",
+   "label": "contract Vault",
+   "numberOfBytes": "20"
+  },
+  "t_mapping(t_address,t_contract(Vault)67)": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => contract Vault)",
+   "numberOfBytes": "32",
+   "value": "t_contract(Vault)67"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  }
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "contracts/bridge/BridgeMessenger.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/BridgeRouter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/BridgeRouterHub.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/BridgeRouterSpoke.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/CCIPAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/CCIPDataAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/CCIPTokenAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/HubAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/WormholeCCTPAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/WormholeDataAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/WormholeExecutorDataAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/interfaces/IBridgeAdapter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/interfaces/IBridgeRouter.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/libraries/CCIPTokenMessages.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/libraries/CCTPMessages.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/libraries/Messages.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/libraries/Wormhole.sol": [
+  "0.8.23"
+ ],
+ "contracts/bridge/libraries/WormholeExecutorMessages.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub-rewards/HubRewardsV1.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub-rewards/HubRewardsV2.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/AccountManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/Hub.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/HubCircleTokenPool.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/HubNonBridgedTokenPool.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/HubPool.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/HubPoolState.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/LoanManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/LoanManagerState.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/OracleManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/SpokeManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/interfaces/IAccountManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/interfaces/IHubPool.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/interfaces/ILoanManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/interfaces/IOracleManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/interfaces/ISpokeManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/libraries/DataTypes.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/libraries/MathUtils.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/HubPoolLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/LiquidationLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/LoanManagerLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/LoanPoolLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/RewardLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/hub/logic/UserLoanLogic.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/interfaces/IExternalNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/interfaces/INodeManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/modules/NodeManager.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/ChainlinkNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/ConstantNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/ExternalNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/PriceDeviationCircuitBreakerNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/PriceDeviationSameOracleCircuitBreakerNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/PythNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/ReducerNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/StalenessCircuitBreakerNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/nodes/VaultAssetToSharesNode.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/storage/NodeDefinition.sol": [
+  "0.8.23"
+ ],
+ "contracts/oracle/storage/NodeOutput.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke-rewards/SpokeRewardsV2Common.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke-rewards/SpokeRewardsV2Erc20Token.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke-rewards/SpokeRewardsV2GasToken.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke-rewards/SpokeRewardsV2Token.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/AlwaysEligibleAddressOracle.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/RateLimited.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeCircleToken.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeCommon.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeErc20Token.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeGasToken.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeState.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/SpokeToken.sol": [
+  "0.8.23"
+ ],
+ "contracts/spoke/interfaces/IAddressOracle.sol": [
+  "0.8.23"
+ ],
+ "lib/wormhole-solidity-sdk/src/Executor/RelayInstruction.sol": [
+  "^0.8.19"
+ ],
+ "lib/wormhole-solidity-sdk/src/Executor/Request.sol": [
+  "^0.8.19"
+ ],
+ "lib/wormhole-solidity-sdk/src/Utils.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/WormholeRelayer/Keys.sol": [
+  "^0.8.19"
+ ],
+ "lib/wormhole-solidity-sdk/src/constants/Common.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/ICoreBridge.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/IExecutor.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/IWormholeRelayer.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/cctp/IMessageTransmitter.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/cctp/ITokenMessenger.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/cctp/ITokenMinter.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/cctp/shared/IOwnable2Step.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/cctp/shared/IPausable.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/interfaces/token/IERC20.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/BytesParsing.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/CoreBridge.sol": [
+  "^0.8.14"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/ReplayProtection.sol": [
+  "^0.8.0"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/SafeERC20.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/UncheckedIndexing.sol": [
+  "^0.8.14"
+ ],
+ "lib/wormhole-solidity-sdk/src/libraries/VaaLib.sol": [
+  "^0.8.14"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/DecimalNormalization.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/EagerOps.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/Keccak.sol": [
+  "^0.8.4"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/Revert.sol": [
+  "^0.8.19"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/Transfer.sol": [
+  "^0.8.19"
+ ],
+ "lib/wormhole-solidity-sdk/src/utils/UniversalAddress.sol": [
+  "^0.8.19"
+ ],
+ "node_modules/@chainlink/contracts-ccip/src/v0.8/ccip/applications/CCIPReceiver.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@chainlink/contracts-ccip/src/v0.8/ccip/interfaces/IAny2EVMMessageReceiver.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@chainlink/contracts-ccip/src/v0.8/ccip/interfaces/IRouterClient.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@chainlink/contracts-ccip/src/v0.8/ccip/libraries/Client.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@chainlink/contracts-ccip/src/v0.8/vendor/openzeppelin-solidity/v4.8.3/contracts/utils/introspection/IERC165.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@chainlink/contracts/src/v0.8/interfaces/AggregatorV3Interface.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@openzeppelin/contracts/access/AccessControl.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/access/IAccessControl.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/access/extensions/AccessControlDefaultAdminRules.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/access/extensions/IAccessControlDefaultAdminRules.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/IERC165.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/IERC3156FlashBorrower.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/IERC3156FlashLender.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/IERC4626.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/IERC5313.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/interfaces/draft-IERC6093.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/IERC20.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20Capped.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20FlashMint.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/Address.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/Context.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/ReentrancyGuard.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/introspection/ERC165.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/introspection/ERC165Checker.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/math/Math.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol": [
+  "^0.8.20"
+ ],
+ "node_modules/@pythnetwork/pyth-sdk-solidity/IPyth.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@pythnetwork/pyth-sdk-solidity/IPythEvents.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/@pythnetwork/pyth-sdk-solidity/PythStructs.sol": [
+  "^0.8.0"
+ ],
+ "node_modules/solidity-bytes-utils/contracts/BytesLib.sol": [
+  ">=0.8.0 <0.9.0"
+ ]
+}

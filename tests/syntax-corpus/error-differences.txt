@@ -1,0 +1,28 @@
+# solc's syntax tests in which solc reports errors and the frontend does not report the same ones: file, what the frontend does
+# regenerate: python3 tests/syntax-corpus/test_syntax_corpus.py --write
+array/copy_calldata_struct_array_to_storage_legacy.sol	compiles; solc: UnimplementedFeatureError 1834
+array/copy_memory_struct_array_to_storage_legacy.sol	compiles; solc: UnimplementedFeatureError 1834
+array/nested_calldata_storage.sol	compiles; solc: UnimplementedFeatureError 1834
+array/nested_calldata_storage2.sol	compiles; solc: UnimplementedFeatureError 1834
+constants/mod_div_rational.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+functionCalls/new_with_invalid_calloptions.sol	errors 7006 7006 7006 9318 9318 9318 9318 9886 9903 9903; solc: TypeError 7006, TypeError 7006, TypeError 7006, TypeError 7006, TypeError 9318, TypeError 9318, TypeError 9318, TypeError 9318, TypeError 9886, TypeError 9903, TypeError 9903
+immutable/no_assignments.sol	compiles; solc: CodeGenerationError 1284
+inlineArrays/inline_array_fixed_types.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+inlineArrays/inline_array_rationals.sol	unsupported type 'ufixed128x3' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+inlineAssembly/use_msize_with_optimizer.sol	compiles; solc: SyntaxError 6553
+nameAndTypeResolution/303_fixed_type_int_conversion.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/304_fixed_type_rational_int_conversion.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/305_fixed_type_rational_fraction_conversion.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/307_rational_unary_minus_operation.sol	unsupported type 'ufixed16x2' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/312_leading_zero_rationals_convert.sol	unsupported type 'ufixed16x2' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/314_fixed_type_zero_handling.sol	unsupported type 'fixed16x2' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/317_fixed_type_valid_explicit_conversions.sol	unsupported type 'ufixed256x80' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/323_mapping_with_fixed_literal.sol	unsupported type 'ufixed8x1' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/324_fixed_points_inside_structs.sol	unsupported type 'ufixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/328_rational_to_fixed_literal_expression.sol	unsupported type 'ufixed64x8' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+nameAndTypeResolution/343_integer_and_fixed_interaction.sol	unsupported type 'ufixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+parsing/declaring_fixed_and_ufixed_variables.sol	unsupported type 'fixed40x40' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+parsing/lexer_numbers_with_underscores_fixed.sol	unsupported type 'fixed128x18' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+parsing/mapping_with_names_conflict_3.sol	errors 1809 1809; solc: DeclarationError 1809, DeclarationError 1809, DeclarationError 1809
+types/rational_number_literal_to_fixed_implicit.sol	unsupported type 'ufixed8x2' — no AVM mapping; refusing a silent bytes fallback (would diverge from EVM semantics)
+viewPureChecker/inline_assembly_instructions_disallowed.sol	errors 2450 4619 4619 4619 4619 4619 4619 4619 4619; solc: DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, DeclarationError 4619, SyntaxError 2450, SyntaxError 6553

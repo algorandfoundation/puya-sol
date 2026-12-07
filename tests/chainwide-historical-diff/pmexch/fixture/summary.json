@@ -1,0 +1,27 @@
+{
+ "exchange": "0x4bfb41d5b3570defd03c39a9a4d8de6bd8b8982e",
+ "window": [
+  56000000,
+  56010000
+ ],
+ "txns": 329,
+ "frames": 823,
+ "txns_reverted": 0,
+ "txns_touching_outside_frames": 0,
+ "by_selector": {
+  "CALL matchOrders": 329,
+  "CALL onERC1155BatchReceived": 310,
+  "CALL onERC1155Received": 184
+ },
+ "slots_seeded": 3053,
+ "drift_slots": 261,
+ "txns_with_drift": 167,
+ "unattributed": 0,
+ "unattributed_by_account": {
+  "0x4bfb41d5b3570defd03c39a9a4d8de6bd8b8982e": 0,
+  "0x4d97dcd97ec945f40cf65f87097ace5ea0476045": 0,
+  "0x2791bca1f2de4661ed88a30c99a7a9449aa84174": 0
+ },
+ "rpc": "https://polygon.drpc.org",
+ "logs_rpc": "https://polygon.drpc.org"
+}

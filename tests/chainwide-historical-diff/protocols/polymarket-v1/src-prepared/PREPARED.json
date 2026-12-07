@@ -1,0 +1,325 @@
+{
+ "CTFExchange/lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155Receiver.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/token/ERC1155/utils/ERC1155Holder.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/token/ERC1155/utils/ERC1155Receiver.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/Strings.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/cryptography/EIP712.sol": [
+  "pragma relaxed: ['^0.8.0']",
+  "_domainSeparatorV4 -> mainnet 0x1a573e3617c78403b5b4b892827992f027b03d4eaf570048b8ee8cdd84d151be"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/openzeppelin-contracts/contracts/utils/math/Math.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "CTFExchange/lib/solmate/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "CTFExchange/lib/solmate/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "CTFExchange/src/common/ReentrancyGuard.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "CTFExchange/src/common/libraries/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "CTFExchange/src/exchange/BaseExchange.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/CTFExchange.sol": [
+  "pragma relaxed: ['0.8.15']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAssets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAuth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IFees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IHashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/INonceManager.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IPausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IRegistry.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/ISignatures.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/ITrading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/CalculatorHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/OrderStructs.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/PolyProxyLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/PolySafeLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/TransferHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/AssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Assets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Auth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Fees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Hashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/NonceManager.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Pausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/PolyFactoryHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Registry.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Signatures.sol": [
+  "pragma relaxed: ['^0.8.10']"
+ ],
+ "CTFExchange/src/exchange/mixins/Trading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155Receiver.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/token/ERC1155/utils/ERC1155Holder.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/token/ERC1155/utils/ERC1155Receiver.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/Strings.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/cryptography/EIP712.sol": [
+  "pragma relaxed: ['^0.8.0']",
+  "_domainSeparatorV4 -> mainnet 0x82cb6aa85babb812f4b521a12b10f0cbc68d2b44be7bc02c047004f544adb49f"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/lib/openzeppelin-contracts/contracts/utils/math/Math.sol": [
+  "pragma relaxed: ['^0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/common/ReentrancyGuard.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/common/libraries/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/BaseExchange.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/CTFExchange.sol": [
+  "pragma relaxed: ['0.8.15']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IAssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IAssets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IAuth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IFees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IHashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/INonceManager.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IPausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/IRegistry.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/ISignatures.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/interfaces/ITrading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/libraries/CalculatorHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/libraries/OrderStructs.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/libraries/PolyProxyLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/libraries/PolySafeLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/libraries/TransferHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/AssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Assets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Auth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Fees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Hashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/NonceManager.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Pausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/PolyFactoryHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Registry.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Signatures.sol": [
+  "pragma relaxed: ['^0.8.10']"
+ ],
+ "NegRiskCtfExchange/lib/ctf-exchange/src/exchange/mixins/Trading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/lib/solmate/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskCtfExchange/lib/solmate/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskCtfExchange/src/NegRiskCtfExchange.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfExchange/src/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/lib/solmate/src/tokens/ERC1155.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskAdapter/lib/solmate/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskAdapter/lib/solmate/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['>=0.8.0']"
+ ],
+ "NegRiskAdapter/src/NegRiskAdapter.sol": [
+  "pragma relaxed: ['0.8.19']"
+ ],
+ "NegRiskAdapter/src/WrappedCollateral.sol": [
+  "pragma relaxed: ['0.8.19']"
+ ],
+ "NegRiskAdapter/src/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/libraries/CTHelpers.sol": [
+  "pragma relaxed: ['>=0.5.1']"
+ ],
+ "NegRiskAdapter/src/libraries/Helpers.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/libraries/NegRiskIdLib.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/modules/Auth.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/modules/MarketDataManager.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/modules/interfaces/IAuth.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskAdapter/src/types/MarketData.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ]
+}

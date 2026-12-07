@@ -1,0 +1,145 @@
+{
+ "storage": [
+  {
+   "astId": 633,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "_initialized",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_uint8"
+  },
+  {
+   "astId": 636,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "_initializing",
+   "offset": 1,
+   "slot": "0",
+   "type": "t_bool"
+  },
+  {
+   "astId": 1256,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_array(t_uint256)50_storage"
+  },
+  {
+   "astId": 116,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "_owner",
+   "offset": 0,
+   "slot": "51",
+   "type": "t_address"
+  },
+  {
+   "astId": 236,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "52",
+   "type": "t_array(t_uint256)49_storage"
+  },
+  {
+   "astId": 25,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "_pendingOwner",
+   "offset": 0,
+   "slot": "101",
+   "type": "t_address"
+  },
+  {
+   "astId": 104,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "102",
+   "type": "t_array(t_uint256)49_storage"
+  },
+  {
+   "astId": 615,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "151",
+   "type": "t_array(t_uint256)50_storage"
+  },
+  {
+   "astId": 930,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "201",
+   "type": "t_array(t_uint256)50_storage"
+  },
+  {
+   "astId": 1812,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "_initialized",
+   "offset": 0,
+   "slot": "251",
+   "type": "t_bool"
+  },
+  {
+   "astId": 1843,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "__gap",
+   "offset": 0,
+   "slot": "252",
+   "type": "t_array(t_uint256)49_storage"
+  },
+  {
+   "astId": 1345,
+   "contract": "src/WorldIDRouterImplV1.sol:WorldIDRouterImplV1",
+   "label": "routingTable",
+   "offset": 0,
+   "slot": "301",
+   "type": "t_array(t_contract(IWorldID)1776)dyn_storage"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_array(t_contract(IWorldID)1776)dyn_storage": {
+   "base": "t_contract(IWorldID)1776",
+   "encoding": "dynamic_array",
+   "label": "contract IWorldID[]",
+   "numberOfBytes": "32"
+  },
+  "t_array(t_uint256)49_storage": {
+   "base": "t_uint256",
+   "encoding": "inplace",
+   "label": "uint256[49]",
+   "numberOfBytes": "1568"
+  },
+  "t_array(t_uint256)50_storage": {
+   "base": "t_uint256",
+   "encoding": "inplace",
+   "label": "uint256[50]",
+   "numberOfBytes": "1600"
+  },
+  "t_bool": {
+   "encoding": "inplace",
+   "label": "bool",
+   "numberOfBytes": "1"
+  },
+  "t_contract(IWorldID)1776": {
+   "encoding": "inplace",
+   "label": "contract IWorldID",
+   "numberOfBytes": "20"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  },
+  "t_uint8": {
+   "encoding": "inplace",
+   "label": "uint8",
+   "numberOfBytes": "1"
+  }
+ }
+}

@@ -1,0 +1,3 @@
+# Deployed contracts' sources are kept as published: the whitespace check skips them.
+tests/chainwide-historical-diff/cases/**/*.sol -whitespace
+tests/chainwide-historical-diff/protocols/**/*.sol -whitespace

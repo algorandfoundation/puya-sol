@@ -1,0 +1,29 @@
+{
+ "remappings": [
+  "@solady/=lib/solady/",
+  "@forge-std/=lib/forge-std/",
+  "@ctf-exchange-v2/src/=src/",
+  "forge-std/=lib/forge-std/src/",
+  "solady/=lib/solady/src/"
+ ],
+ "settings": {
+  "viaIR": false,
+  "metadata": {
+   "appendCBOR": true,
+   "bytecodeHash": "ipfs",
+   "useLiteralContent": false
+  },
+  "optimizer": {
+   "runs": 1000000,
+   "enabled": true
+  },
+  "evmVersion": "prague",
+  "remappings": [
+   "@solady/=lib/solady/",
+   "@forge-std/=lib/forge-std/",
+   "@ctf-exchange-v2/src/=src/",
+   "forge-std/=lib/forge-std/src/",
+   "solady/=lib/solady/src/"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "remappings": [
+  "common/=src/common/",
+  "creator/=src/creator/",
+  "dev/=src/dev/",
+  "ds-test/=lib/forge-std/lib/ds-test/src/",
+  "exchange/=src/exchange/",
+  "forge-std/=lib/forge-std/src/",
+  "gov/=src/gov/",
+  "mocks/=src/dev/mocks/",
+  "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+  "openzeppelin/=lib/openzeppelin-contracts/contracts/",
+  "pool/=src/dev/uniswap/",
+  "ptoken/=src/ptoken/",
+  "solmate/=lib/solmate/src/"
+ ],
+ "settings": {
+  "metadata": {
+   "bytecodeHash": "ipfs"
+  },
+  "libraries": {},
+  "optimizer": {
+   "runs": 1000000,
+   "enabled": true
+  },
+  "evmVersion": "london",
+  "remappings": [
+   ":common/=src/common/",
+   ":creator/=src/creator/",
+   ":dev/=src/dev/",
+   ":ds-test/=lib/forge-std/lib/ds-test/src/",
+   ":exchange/=src/exchange/",
+   ":forge-std/=lib/forge-std/src/",
+   ":gov/=src/gov/",
+   ":mocks/=src/dev/mocks/",
+   ":openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+   ":openzeppelin/=lib/openzeppelin-contracts/contracts/",
+   ":pool/=src/dev/uniswap/",
+   ":ptoken/=src/ptoken/",
+   ":solmate/=lib/solmate/src/"
+  ]
+ }
+}

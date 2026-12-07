@@ -1,0 +1,117 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "CTFExchange",
+   "main": "src-prepared/CTFExchange/src/exchange/CTFExchange.sol",
+   "import_paths": [
+    "src-prepared/CTFExchange"
+   ],
+   "remappings": [
+    "@solady/=lib/solady/",
+    "@forge-std/=lib/forge-std/",
+    "@ctf-exchange-v2/src/=src/",
+    "forge-std/=lib/forge-std/src/",
+    "solady/=lib/solady/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm"
+   ]
+  },
+  {
+   "name": "NegRiskCtfExchange",
+   "main": "src-prepared/NegRiskCtfExchange/src/exchange/CTFExchange.sol",
+   "import_paths": [
+    "src-prepared/NegRiskCtfExchange"
+   ],
+   "remappings": [
+    "@solady/=lib/solady/",
+    "@forge-std/=lib/forge-std/",
+    "@ctf-exchange-v2/src/=src/",
+    "forge-std/=lib/forge-std/src/",
+    "solady/=lib/solady/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm"
+   ]
+  },
+  {
+   "name": "CtfCollateralAdapter",
+   "main": "src-prepared/CtfCollateralAdapter/src/adapters/CtfCollateralAdapter.sol",
+   "import_paths": [
+    "src-prepared/CtfCollateralAdapter"
+   ],
+   "remappings": [
+    "@solady/=lib/solady/",
+    "@forge-std/=lib/forge-std/",
+    "@ctf-exchange-v2/src/=src/",
+    "forge-std/=lib/forge-std/src/",
+    "solady/=lib/solady/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls"
+   ]
+  },
+  {
+   "name": "NegRiskCtfCollateralAdapter",
+   "main": "src-prepared/NegRiskCtfCollateralAdapter/src/adapters/NegRiskCtfCollateralAdapter.sol",
+   "import_paths": [
+    "src-prepared/NegRiskCtfCollateralAdapter"
+   ],
+   "remappings": [
+    "@solady/=lib/solady/",
+    "@forge-std/=lib/forge-std/",
+    "@ctf-exchange-v2/src/=src/",
+    "forge-std/=lib/forge-std/src/",
+    "solady/=lib/solady/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls"
+   ]
+  },
+  {
+   "name": "CollateralToken",
+   "main": "src-prepared/CollateralToken/src/collateral/CollateralToken.sol",
+   "import_paths": [
+    "src-prepared/CollateralToken"
+   ],
+   "remappings": [
+    "@polymarket-v2/src/=src/",
+    "managed-oracle/pm-v2-oo-reporter/=lib/managed-oracle/pm-v2-oo-reporter/src/",
+    "@openzeppelin/contracts-upgradeable/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/contracts/",
+    "@openzeppelin/contracts/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+    "@solady/=lib/solady/",
+    "@chainlink/contracts-ccip/=lib/chainlink-ccip/chains/evm/",
+    "@openzeppelin/contracts@5.0.2/=lib/openzeppelin-contracts-5.0.2/contracts/",
+    "@forge-std/=lib/forge-std/",
+    "@openzeppelin/foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+    "@uma/contracts/=lib/managed-oracle/lib/protocol/packages/core/contracts/",
+    "chainlink-ccip/=lib/chainlink-ccip/chains/evm/contracts/vendor/optimism/interop-lib/v0/src/",
+    "ds-test/=lib/openzeppelin-contracts-5.0.2/lib/forge-std/lib/ds-test/src/",
+    "erc4626-tests/=lib/openzeppelin-contracts-5.0.2/lib/erc4626-tests/",
+    "forge-std/=lib/forge-std/src/",
+    "halmos-cheatcodes/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+    "openzeppelin-contracts-5.0.2/=lib/openzeppelin-contracts-5.0.2/",
+    "openzeppelin-contracts-upgradeable/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/",
+    "openzeppelin-contracts/=lib/managed-oracle/lib/openzeppelin-contracts/",
+    "openzeppelin-foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+    "protocol/=lib/managed-oracle/lib/protocol/",
+    "solady/=lib/solady/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls"
+   ]
+  }
+ ]
+}

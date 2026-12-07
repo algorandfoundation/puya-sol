@@ -1,0 +1,20 @@
+{
+ "ctf": "0x4d97dcd97ec945f40cf65f87097ace5ea0476045",
+ "deploy_block": 4023686,
+ "parents": 2372,
+ "last_block": 6359721,
+ "frames": 7546,
+ "by_selector": {
+  "STATICCALL 0x4e1273f4": 2148,
+  "CALL 0xf242432a": 1904,
+  "CALL 0x72ce4275": 1648,
+  "CALL 0xa22cb465": 940,
+  "CALL 0x9e7212ad": 527,
+  "CALL 0x2eb2c2d6": 274,
+  "CALL 0x01b7037c": 60,
+  "CALL 0xd96ee754": 41,
+  "CALL 0xc49298ac": 4
+ },
+ "rpc": "https://polygon.drpc.org",
+ "logs_rpc": "https://gateway.tenderly.co/public/polygon"
+}

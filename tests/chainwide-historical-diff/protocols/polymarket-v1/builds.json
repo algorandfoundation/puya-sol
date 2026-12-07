@@ -1,0 +1,81 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "CTFExchange",
+   "main": "src-prepared/CTFExchange/src/exchange/CTFExchange.sol",
+   "import_paths": [
+    "src-prepared/CTFExchange"
+   ],
+   "remappings": [
+    "common/=src/common/",
+    "creator/=src/creator/",
+    "dev/=src/dev/",
+    "ds-test/=lib/forge-std/lib/ds-test/src/",
+    "exchange/=src/exchange/",
+    "forge-std/=lib/forge-std/src/",
+    "gov/=src/gov/",
+    "mocks/=src/dev/mocks/",
+    "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+    "openzeppelin/=lib/openzeppelin-contracts/contracts/",
+    "pool/=src/dev/uniswap/",
+    "ptoken/=src/ptoken/",
+    "solmate/=lib/solmate/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm"
+   ]
+  },
+  {
+   "name": "NegRiskCtfExchange",
+   "main": "src-prepared/NegRiskCtfExchange/src/NegRiskCtfExchange.sol",
+   "import_paths": [
+    "src-prepared/NegRiskCtfExchange"
+   ],
+   "remappings": [
+    "common/=lib/ctf-exchange/src/common/",
+    "creator/=lib/ctf-exchange/src/creator/",
+    "ctf-exchange/=lib/ctf-exchange/src/",
+    "dev/=lib/ctf-exchange/src/dev/",
+    "ds-test/=lib/forge-std/lib/ds-test/src/",
+    "exchange-fee-module/=lib/exchange-fee-module/src/",
+    "exchange/=lib/ctf-exchange/src/exchange/",
+    "forge-gas-snapshot/=lib/forge-gas-snapshot/src/",
+    "forge-std/=lib/forge-std/src/",
+    "openzeppelin-contracts/=lib/ctf-exchange/lib/openzeppelin-contracts/contracts/",
+    "openzeppelin/=lib/ctf-exchange/lib/openzeppelin-contracts/contracts/",
+    "solmate/=lib/solmate/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm"
+   ]
+  },
+  {
+   "name": "NegRiskAdapter",
+   "main": "src-prepared/NegRiskAdapter/src/NegRiskAdapter.sol",
+   "import_paths": [
+    "src-prepared/NegRiskAdapter"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--child-programs-via-box"
+   ]
+  },
+  {
+   "name": "ConditionalTokens",
+   "main": "src-port/ConditionalTokens/ConditionalTokens.sol",
+   "import_paths": [
+    "src-port/ConditionalTokens"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm"
+   ]
+  }
+ ]
+}

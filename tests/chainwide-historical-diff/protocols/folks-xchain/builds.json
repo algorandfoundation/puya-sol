@@ -1,0 +1,691 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "Hub",
+   "main": "src-prepared/contracts/hub/Hub.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeManager",
+   "main": "src-prepared/contracts/hub/SpokeManager.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "AccountManager",
+   "main": "src-prepared/contracts/hub/AccountManager.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "LoanManager",
+   "main": "src-prepared/contracts/hub/LoanManager.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114",
+    "--optimization-level",
+    "1",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reentrant-calls",
+    "--link-library",
+    "LiquidationLogic",
+    "--link-library",
+    "LoanManagerLogic",
+    "--link-library",
+    "LoanPoolLogic",
+    "--link-library",
+    "RewardLogic",
+    "--link-library",
+    "UserLoanLogic"
+   ],
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "OracleManager",
+   "main": "src-prepared/contracts/hub/OracleManager.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "HubNonBridgedTokenPool",
+   "main": "src-prepared/contracts/hub/HubNonBridgedTokenPool.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114",
+    "--optimization-level",
+    "1",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "HubCircleTokenPool",
+   "main": "src-prepared/contracts/hub/HubCircleTokenPool.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114",
+    "--optimization-level",
+    "1",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "HubRewardsV2",
+   "main": "src-prepared/contracts/hub-rewards/HubRewardsV2.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114",
+    "--optimization-level",
+    "1",
+    "--delegatable",
+    "--delegate-calls",
+    "--link-library",
+    "LiquidationLogic",
+    "--link-library",
+    "LoanManagerLogic",
+    "--link-library",
+    "LoanPoolLogic",
+    "--link-library",
+    "RewardLogic",
+    "--link-library",
+    "UserLoanLogic"
+   ]
+  },
+  {
+   "name": "RewardsV1",
+   "main": "src-prepared/contracts/hub-rewards/HubRewardsV1.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114",
+    "--optimization-level",
+    "1",
+    "--delegatable",
+    "--delegate-calls",
+    "--link-library",
+    "LiquidationLogic",
+    "--link-library",
+    "LoanManagerLogic",
+    "--link-library",
+    "LoanPoolLogic",
+    "--link-library",
+    "RewardLogic",
+    "--link-library",
+    "UserLoanLogic"
+   ]
+  },
+  {
+   "name": "NodeManager",
+   "main": "src-prepared/contracts/oracle/modules/NodeManager.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "VaultAssetToSharesNode",
+   "main": "src-prepared/contracts/oracle/nodes/VaultAssetToSharesNode.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "BridgeRouterHub",
+   "main": "src-prepared/contracts/bridge/BridgeRouterHub.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "BridgeRouterSpoke",
+   "main": "src-prepared/contracts/bridge/BridgeRouterSpoke.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "HubAdapter",
+   "main": "src-prepared/contracts/bridge/HubAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "WormholeDataAdapter",
+   "main": "src-prepared/contracts/bridge/WormholeDataAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "WormholeExecutorDataAdapter",
+   "main": "src-prepared/contracts/bridge/WormholeExecutorDataAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "WormholeCCTPAdapter",
+   "main": "src-prepared/contracts/bridge/WormholeCCTPAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "CCIPDataAdapter",
+   "main": "src-prepared/contracts/bridge/CCIPDataAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "CCIPTokenAdapter",
+   "main": "src-prepared/contracts/bridge/CCIPTokenAdapter.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeCommon",
+   "main": "src-prepared/contracts/spoke/SpokeCommon.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeGasToken",
+   "main": "src-prepared/contracts/spoke/SpokeGasToken.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeErc20Token",
+   "main": "src-prepared/contracts/spoke/SpokeErc20Token.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeCircleToken",
+   "main": "src-prepared/contracts/spoke/SpokeCircleToken.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "AlwaysEligibleAddressOracle",
+   "main": "src-prepared/contracts/spoke/AlwaysEligibleAddressOracle.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeRewardsV2Common",
+   "main": "src-prepared/contracts/spoke-rewards/SpokeRewardsV2Common.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeRewardsV2GasToken",
+   "main": "src-prepared/contracts/spoke-rewards/SpokeRewardsV2GasToken.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  },
+  {
+   "name": "SpokeRewardsV2Erc20Token",
+   "main": "src-prepared/contracts/spoke-rewards/SpokeRewardsV2Erc20Token.sol",
+   "import_paths": [
+    "src-prepared",
+    "src-prepared/node_modules"
+   ],
+   "remappings": [
+    "@solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+    "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+    "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+    "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@chainlink/=node_modules/@chainlink/",
+    "@pythnetwork/=node_modules/@pythnetwork/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "43114"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+"""Tests for the expressions category."""
+import pytest
+
+from framework import as_int
+from framework.compile import CompileError
+
+
+def test_bit_operators(harness):
+    app = harness.compile_and_deploy("expressions/contracts/bit_operators.sol")
+    # f() -> 3855, 268374015, 268370160
+    r = harness.call(app, "f()")
+    assert tuple(as_int(x) for x in r.abi_return) == (3855, 268374015, 268370160)
+
+def test_bytes_comparison(harness):
+    app = harness.compile_and_deploy("expressions/contracts/bytes_comparison.sol")
+    # f() -> true
+    r = harness.call(app, "f()")
+    assert bool(as_int(r.abi_return)) is True
+
+def test_conditional_expression_different_types(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_different_types.sol")
+    # f(bool): true -> 0xcd
+    assert as_int(harness.call(app, "f(bool)", True).abi_return) == 205
+    # f(bool): false -> 0xabab
+    assert as_int(harness.call(app, "f(bool)", False).abi_return) == 43947
+
+def test_conditional_expression_false_literal(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_false_literal.sol")
+    # f() -> 10
+    assert as_int(harness.call(app, "f()").abi_return) == 10
+
+def test_conditional_expression_functions(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_functions.sol")
+    # f(bool): true -> 1
+    assert as_int(harness.call(app, "f(bool)", True).abi_return) == 1
+    # f(bool): false -> 2
+    assert as_int(harness.call(app, "f(bool)", False).abi_return) == 2
+
+def test_conditional_expression_multiple(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_multiple.sol")
+    # f(uint256): 1001 -> 1000
+    assert as_int(harness.call(app, "f(uint256)", 1001).abi_return) == 1000
+    # f(uint256): 500 -> 100
+    assert as_int(harness.call(app, "f(uint256)", 500).abi_return) == 100
+    # f(uint256): 80 -> 50
+    assert as_int(harness.call(app, "f(uint256)", 80).abi_return) == 50
+    # f(uint256): 40 -> 10
+    assert as_int(harness.call(app, "f(uint256)", 40).abi_return) == 10
+
+def test_conditional_expression_storage_memory_1(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_storage_memory_1.sol")
+    # f(bool): true -> 1
+    assert as_int(harness.call(app, "f(bool)", True).abi_return) == 1
+    # f(bool): false -> 2
+    assert as_int(harness.call(app, "f(bool)", False).abi_return) == 2
+
+def test_conditional_expression_storage_memory_2(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_storage_memory_2.sol")
+    # f(bool): true -> 1
+    assert as_int(harness.call(app, "f(bool)", True).abi_return) == 1
+    # f(bool): false -> 2
+    assert as_int(harness.call(app, "f(bool)", False).abi_return) == 2
+
+def test_conditional_expression_true_literal(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_true_literal.sol")
+    # f() -> 5
+    assert as_int(harness.call(app, "f()").abi_return) == 5
+
+def test_conditional_expression_tuples(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_tuples.sol")
+    # f(bool): true -> 1, 2
+    r = harness.call(app, "f(bool)", True)
+    assert tuple(as_int(x) for x in r.abi_return) == (1, 2)
+    # f(bool): false -> 3, 4
+    r = harness.call(app, "f(bool)", False)
+    assert tuple(as_int(x) for x in r.abi_return) == (3, 4)
+
+def test_conditional_expression_with_return_values(harness):
+    app = harness.compile_and_deploy("expressions/contracts/conditional_expression_with_return_values.sol")
+    # f(bool,uint256): true, 20 -> 20, 0
+    r = harness.call(app, "f(bool,uint256)", True, 20)
+    assert tuple(as_int(x) for x in r.abi_return) == (20, 0)
+    # f(bool,uint256): false, 20 -> 0, 20
+    r = harness.call(app, "f(bool,uint256)", False, 20)
+    assert tuple(as_int(x) for x in r.abi_return) == (0, 20)
+
+def test_exp_operator_const(harness):
+    app = harness.compile_and_deploy("expressions/contracts/exp_operator_const.sol")
+    # f() -> 8
+    assert as_int(harness.call(app, "f()").abi_return) == 8
+
+def test_exp_operator_const_signed(harness):
+    app = harness.compile_and_deploy("expressions/contracts/exp_operator_const_signed.sol")
+    # f() -> -8
+    r = harness.call(app, "f()")
+    assert as_int(r.abi_return) in (-8, 115792089237316195423570985008687907853269984665640564039457584007913129639928)
+
+def test_exp_zero_literal(harness):
+    app = harness.compile_and_deploy("expressions/contracts/exp_zero_literal.sol")
+    # f() -> 1
+    assert as_int(harness.call(app, "f()").abi_return) == 1
+
+def test_inc_dec_operators(harness):
+    app = harness.compile_and_deploy("expressions/contracts/inc_dec_operators.sol")
+    # f() -> 0x053866
+    assert as_int(harness.call(app, "f()").abi_return) == 342118
+
+def test_module_from_ternary_expression(harness):
+    # By design, a compile error: address(library): libraries are inlined and have no application identity.
+    with pytest.raises(CompileError, match=r"address\(library\)"):
+        harness.compile_and_deploy("expressions/contracts/module_from_ternary_expression.sol")
+
+def test_tuple_from_ternary_expression(harness):
+    app = harness.compile_and_deploy("expressions/contracts/tuple_from_ternary_expression.sol")
+    # f() -> true
+    r = harness.call(app, "f()")
+    assert bool(as_int(r.abi_return)) is True
+
+def test_unary_too_long_literal(harness):
+    app = harness.compile_and_deploy("expressions/contracts/unary_too_long_literal.sol")
+    # f() -> true
+    r = harness.call(app, "f()")
+    assert bool(as_int(r.abi_return)) is True
+
+def test_uncalled_address_transfer_send(harness):
+    app = harness.compile_and_deploy("expressions/contracts/uncalled_address_transfer_send.sol")
+    # f() ->
+    harness.call(app, "f()")
+    # (void return — call succeeding is the assertion)

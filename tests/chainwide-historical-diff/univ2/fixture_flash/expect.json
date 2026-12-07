@@ -1,0 +1,38 @@
+[
+ {
+  "tx": "0x6cfa66af574ff42e5f07cbb03aae456d17387d34e3aaaed594f29867a20e762c",
+  "traceAddress": [
+   2
+  ],
+  "kind": "pair.sync",
+  "ok": true,
+  "output": "0x"
+ },
+ {
+  "tx": "0x6cfa66af574ff42e5f07cbb03aae456d17387d34e3aaaed594f29867a20e762c",
+  "traceAddress": [
+   3
+  ],
+  "kind": "pair.token0",
+  "ok": true,
+  "output": "0x0000000000000000000000008ba6dcc667d3ff64c1a2123ce72ff5f0199e5315"
+ },
+ {
+  "tx": "0x6cfa66af574ff42e5f07cbb03aae456d17387d34e3aaaed594f29867a20e762c",
+  "traceAddress": [
+   4
+  ],
+  "kind": "pair.getReserves",
+  "ok": true,
+  "output": "0x0000000000000000000000000000000000000000000000000000000049c9c9bc00000000000000000000000000000000000000000000000043c3b416360730fb000000000000000000000000000000000000000000000000000000005ec449ef"
+ },
+ {
+  "tx": "0x6cfa66af574ff42e5f07cbb03aae456d17387d34e3aaaed594f29867a20e762c",
+  "traceAddress": [
+   5
+  ],
+  "kind": "pair.swap",
+  "ok": true,
+  "output": "0x"
+ }
+]

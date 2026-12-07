@@ -1,0 +1,120 @@
+{
+ "address": "0x0a992d191deec32afe36203ad87d7d289a738f81",
+ "name": "StubMessageTransmitter",
+ "compiler_version": "0.8.x",
+ "abi": [
+  {
+   "type": "constructor",
+   "inputs": []
+  },
+  {
+   "type": "function",
+   "name": "sendMessage",
+   "inputs": [
+    {
+     "type": "uint32",
+     "name": ""
+    },
+    {
+     "type": "bytes32",
+     "name": ""
+    },
+    {
+     "type": "bytes",
+     "name": "messageBody"
+    }
+   ],
+   "outputs": [
+    {
+     "type": "uint64",
+     "name": ""
+    }
+   ],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "sendMessageWithCaller",
+   "inputs": [
+    {
+     "type": "uint32",
+     "name": ""
+    },
+    {
+     "type": "bytes32",
+     "name": ""
+    },
+    {
+     "type": "bytes32",
+     "name": ""
+    },
+    {
+     "type": "bytes",
+     "name": "messageBody"
+    }
+   ],
+   "outputs": [
+    {
+     "type": "uint64",
+     "name": ""
+    }
+   ],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "replaceMessage",
+   "inputs": [
+    {
+     "type": "bytes",
+     "name": ""
+    },
+    {
+     "type": "bytes",
+     "name": ""
+    },
+    {
+     "type": "bytes",
+     "name": ""
+    },
+    {
+     "type": "bytes32",
+     "name": ""
+    }
+   ],
+   "outputs": [],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "nextAvailableNonce",
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "uint64",
+     "name": ""
+    }
+   ],
+   "stateMutability": "view"
+  },
+  {
+   "type": "event",
+   "name": "MessageSent",
+   "inputs": [
+    {
+     "type": "bytes",
+     "name": "message",
+     "indexed": false
+    }
+   ],
+   "anonymous": false
+  }
+ ],
+ "ctor_args_hex": "",
+ "ctor_deps": [],
+ "stub": true,
+ "stub_for": {
+  "name": "MessageTransmitter",
+  "note": "CCTP MessageTransmitter stand-in. It is a CONSTRUCTOR arg of TokenMessenger, and _depositForBurn ends in localMessageTransmitter.sendMessage(...); with no code there the high-level call fails its extcodesize check and reverts EMPTY, which skipped 288 of 300 txns. The stub's catch-all fallback answers it identically on both legs; nonce/message accounting is NOT modelled."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "storage": [
+  {
+   "astId": 8,
+   "contract": "src/SP1VerifierGateway.sol:SP1VerifierGateway",
+   "label": "_owner",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_address"
+  },
+  {
+   "astId": 295,
+   "contract": "src/SP1VerifierGateway.sol:SP1VerifierGateway",
+   "label": "routes",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_mapping(t_bytes4,t_struct(VerifierRoute)210_storage)"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_bool": {
+   "encoding": "inplace",
+   "label": "bool",
+   "numberOfBytes": "1"
+  },
+  "t_bytes4": {
+   "encoding": "inplace",
+   "label": "bytes4",
+   "numberOfBytes": "4"
+  },
+  "t_mapping(t_bytes4,t_struct(VerifierRoute)210_storage)": {
+   "encoding": "mapping",
+   "key": "t_bytes4",
+   "label": "mapping(bytes4 => struct VerifierRoute)",
+   "numberOfBytes": "32",
+   "value": "t_struct(VerifierRoute)210_storage"
+  },
+  "t_struct(VerifierRoute)210_storage": {
+   "encoding": "inplace",
+   "label": "struct VerifierRoute",
+   "members": [
+    {
+     "astId": 207,
+     "contract": "src/SP1VerifierGateway.sol:SP1VerifierGateway",
+     "label": "verifier",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_address"
+    },
+    {
+     "astId": 209,
+     "contract": "src/SP1VerifierGateway.sol:SP1VerifierGateway",
+     "label": "frozen",
+     "offset": 20,
+     "slot": "0",
+     "type": "t_bool"
+    }
+   ],
+   "numberOfBytes": "32"
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "v1_MessageTransmitter",
+   "main": "work/v1_MessageTransmitter/MessageTransmitter.sol",
+   "import_paths": [
+    "work/v1_MessageTransmitter"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "v1_TokenMessenger",
+   "main": "work/v1_TokenMessenger/TokenMessenger.sol",
+   "import_paths": [
+    "work/v1_TokenMessenger"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "v1_TokenMinter",
+   "main": "work/v1_TokenMinter/TokenMinter.sol",
+   "import_paths": [
+    "work/v1_TokenMinter"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "v2_MessageTransmitterV2_impl",
+   "main": "work/v2_MessageTransmitterV2_impl/src/v2/MessageTransmitterV2.sol",
+   "import_paths": [
+    "work/v2_MessageTransmitterV2_impl"
+   ],
+   "remappings": [
+    "@memview-sol/=lib/memview-sol/",
+    "@openzeppelin/=lib/openzeppelin-contracts/",
+    "ds-test/=lib/ds-test/src/",
+    "forge-std/=lib/forge-std/src/",
+    "centre-tokens.git/=lib/centre-tokens.git/",
+    "memview-sol/=lib/memview-sol/contracts/",
+    "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "v2_TokenMessengerV2_impl",
+   "main": "work/v2_TokenMessengerV2_impl/src/v2/TokenMessengerV2.sol",
+   "import_paths": [
+    "work/v2_TokenMessengerV2_impl"
+   ],
+   "remappings": [
+    "@memview-sol/=lib/memview-sol/",
+    "@openzeppelin/=lib/openzeppelin-contracts/",
+    "ds-test/=lib/ds-test/src/",
+    "forge-std/=lib/forge-std/src/",
+    "centre-tokens.git/=lib/centre-tokens.git/",
+    "memview-sol/=lib/memview-sol/contracts/",
+    "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "v2_TokenMinterV2",
+   "main": "work/v2_TokenMinterV2/src/v2/TokenMinterV2.sol",
+   "import_paths": [
+    "work/v2_TokenMinterV2"
+   ],
+   "remappings": [
+    "@memview-sol/=lib/memview-sol/",
+    "@openzeppelin/=lib/openzeppelin-contracts/",
+    "ds-test/=lib/ds-test/src/",
+    "forge-std/=lib/forge-std/src/",
+    "centre-tokens.git/=lib/centre-tokens.git/",
+    "memview-sol/=lib/memview-sol/contracts/",
+    "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "StandInMintBurnToken",
+   "main": "standins/StandInMintBurnToken.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  }
+ ]
+}

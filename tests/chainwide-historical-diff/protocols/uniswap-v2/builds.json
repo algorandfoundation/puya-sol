@@ -1,0 +1,75 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "UniswapV2Factory",
+   "main": "src-port/UniswapV2Factory/contracts/UniswapV2Factory.sol",
+   "import_paths": [
+    "src-port/UniswapV2Factory"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--child-programs-via-box",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "UniswapV2Router01",
+   "main": "src-port/UniswapV2Router01/UniswapV2Router01.sol",
+   "import_paths": [
+    "src-port/UniswapV2Router01"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "UniswapV2Router02",
+   "main": "src-port/UniswapV2Router02/UniswapV2Router02.sol",
+   "import_paths": [
+    "src-port/UniswapV2Router02"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "StandInERC20",
+   "main": "standins/StandInERC20.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "ReplayRouter",
+   "main": "standins/ReplayRouter.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ]
+  }
+ ]
+}

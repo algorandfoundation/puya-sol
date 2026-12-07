@@ -1,0 +1,61 @@
+{
+ "remappings": [
+  "@polymarket-v2/src/=src/",
+  "managed-oracle/pm-v2-oo-reporter/=lib/managed-oracle/pm-v2-oo-reporter/src/",
+  "@openzeppelin/contracts-upgradeable/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/contracts/",
+  "@openzeppelin/contracts/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+  "@solady/=lib/solady/",
+  "@chainlink/contracts-ccip/=lib/chainlink-ccip/chains/evm/",
+  "@openzeppelin/contracts@5.0.2/=lib/openzeppelin-contracts-5.0.2/contracts/",
+  "@forge-std/=lib/forge-std/",
+  "@openzeppelin/foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+  "@uma/contracts/=lib/managed-oracle/lib/protocol/packages/core/contracts/",
+  "chainlink-ccip/=lib/chainlink-ccip/chains/evm/contracts/vendor/optimism/interop-lib/v0/src/",
+  "ds-test/=lib/openzeppelin-contracts-5.0.2/lib/forge-std/lib/ds-test/src/",
+  "erc4626-tests/=lib/openzeppelin-contracts-5.0.2/lib/erc4626-tests/",
+  "forge-std/=lib/forge-std/src/",
+  "halmos-cheatcodes/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+  "openzeppelin-contracts-5.0.2/=lib/openzeppelin-contracts-5.0.2/",
+  "openzeppelin-contracts-upgradeable/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/",
+  "openzeppelin-contracts/=lib/managed-oracle/lib/openzeppelin-contracts/",
+  "openzeppelin-foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+  "protocol/=lib/managed-oracle/lib/protocol/",
+  "solady/=lib/solady/src/"
+ ],
+ "settings": {
+  "viaIR": false,
+  "metadata": {
+   "appendCBOR": false,
+   "bytecodeHash": "none",
+   "useLiteralContent": false
+  },
+  "optimizer": {
+   "runs": 1000000,
+   "enabled": true
+  },
+  "evmVersion": "cancun",
+  "remappings": [
+   "@polymarket-v2/src/=src/",
+   "managed-oracle/pm-v2-oo-reporter/=lib/managed-oracle/pm-v2-oo-reporter/src/",
+   "@openzeppelin/contracts-upgradeable/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/contracts/",
+   "@openzeppelin/contracts/=lib/managed-oracle/pm-v2-oo-reporter/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+   "@solady/=lib/solady/",
+   "@chainlink/contracts-ccip/=lib/chainlink-ccip/chains/evm/",
+   "@openzeppelin/contracts@5.0.2/=lib/openzeppelin-contracts-5.0.2/contracts/",
+   "@forge-std/=lib/forge-std/",
+   "@openzeppelin/foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+   "@uma/contracts/=lib/managed-oracle/lib/protocol/packages/core/contracts/",
+   "chainlink-ccip/=lib/chainlink-ccip/chains/evm/contracts/vendor/optimism/interop-lib/v0/src/",
+   "ds-test/=lib/openzeppelin-contracts-5.0.2/lib/forge-std/lib/ds-test/src/",
+   "erc4626-tests/=lib/openzeppelin-contracts-5.0.2/lib/erc4626-tests/",
+   "forge-std/=lib/forge-std/src/",
+   "halmos-cheatcodes/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+   "openzeppelin-contracts-5.0.2/=lib/openzeppelin-contracts-5.0.2/",
+   "openzeppelin-contracts-upgradeable/=lib/managed-oracle/lib/openzeppelin-contracts-upgradeable/",
+   "openzeppelin-contracts/=lib/managed-oracle/lib/openzeppelin-contracts/",
+   "openzeppelin-foundry-upgrades/=lib/managed-oracle/lib/openzeppelin-foundry-upgrades/src/",
+   "protocol/=lib/managed-oracle/lib/protocol/",
+   "solady/=lib/solady/src/"
+  ]
+ }
+}

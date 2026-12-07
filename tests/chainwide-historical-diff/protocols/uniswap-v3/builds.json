@@ -1,0 +1,114 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "UniswapV3Pool",
+   "main": "src-port/UniswapV3Factory/contracts/UniswapV3Pool.sol",
+   "import_paths": [
+    "src-port/UniswapV3Factory"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "UniswapV3Factory",
+   "main": "src-port/UniswapV3Factory/contracts/UniswapV3Factory.sol",
+   "import_paths": [
+    "src-port/UniswapV3Factory"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--child-programs-via-box",
+    "--delegatable",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "SwapRouter",
+   "main": "src-port/SwapRouter/contracts/SwapRouter.sol",
+   "import_paths": [
+    "src-port/SwapRouter"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "NonfungiblePositionManager",
+   "main": "src-port/NonfungiblePositionManager/contracts/NonfungiblePositionManager.sol",
+   "import_paths": [
+    "src-port/NonfungiblePositionManager"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "SwapRouter02",
+   "main": "src-port/SwapRouter02/contracts/SwapRouter02.sol",
+   "import_paths": [
+    "src-port/SwapRouter02"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "StandInERC20",
+   "main": "standins/StandInERC20.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "ReplayRouter",
+   "main": "standins/ReplayRouter.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ]
+  }
+ ]
+}

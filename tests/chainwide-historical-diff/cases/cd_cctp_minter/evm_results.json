@@ -1,0 +1,894 @@
+{
+ "iterations": 1,
+ "skips": {},
+ "skip_details": {},
+ "results": {
+  "0": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "LocalTokenMessengerAdded",
+     "args": [
+      "\u00ab10000\u00bb"
+     ]
+    }
+   ]
+  },
+  "1": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "PauserChanged",
+     "args": [
+      "\u00ab10001\u00bb"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "RescuerChanged",
+     "args": [
+      "\u00ab10002\u00bb"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "SetBurnLimitPerMessage",
+     "args": [
+      "\u00ab10003\u00bb",
+      0
+     ]
+    }
+   ]
+  },
+  "4": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      1,
+      "0x000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "SetTokenController",
+     "args": [
+      "\u00ab2\u00bb"
+     ]
+    }
+   ]
+  },
+  "6": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferStarted",
+     "args": [
+      "\u00abC\u00bb",
+      "\u00ab1\u00bb"
+     ]
+    }
+   ]
+  },
+  "7": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferred",
+     "args": [
+      "\u00abC\u00bb",
+      "\u00ab1\u00bb"
+     ]
+    }
+   ]
+  },
+  "8": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "SetBurnLimitPerMessage",
+     "args": [
+      "\u00ab10003\u00bb",
+      1000000
+     ]
+    }
+   ]
+  },
+  "9": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "SetBurnLimitPerMessage",
+     "args": [
+      "\u00ab10003\u00bb",
+      1000000000000
+     ]
+    }
+   ]
+  },
+  "10": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      3,
+      "0x000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831"
+     ]
+    }
+   ]
+  },
+  "11": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      2,
+      "0x0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85"
+     ]
+    }
+   ]
+  },
+  "12": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      6,
+      "0x000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+     ]
+    }
+   ]
+  },
+  "13": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      4,
+      "0x487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d"
+     ]
+    }
+   ]
+  },
+  "14": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      7,
+      "0x0000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359"
+     ]
+    }
+   ]
+  },
+  "15": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      5,
+      "0xc6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61"
+     ]
+    }
+   ]
+  },
+  "16": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      8,
+      "0x3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+     ]
+    }
+   ]
+  },
+  "17": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairUnlinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      8,
+      "0x3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+     ]
+    }
+   ]
+  },
+  "18": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      10,
+      "0x000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6"
+     ]
+    }
+   ]
+  },
+  "19": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      8,
+      "0x3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+     ]
+    }
+   ]
+  },
+  "20": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "TokenPairLinked",
+     "args": [
+      "\u00ab10003\u00bb",
+      9,
+      "0xbae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b"
+     ]
+    }
+   ]
+  }
+ },
+ "snapshots": {
+  "24": {
+   "localTokenMessenger()": [
+    "\u00ab10000\u00bb"
+   ],
+   "owner()": [
+    "\u00ab1\u00bb"
+   ],
+   "paused()": [
+    false
+   ],
+   "pauser()": [
+    "\u00ab10001\u00bb"
+   ],
+   "pendingOwner()": [
+    "\u00abZ\u00bb"
+   ],
+   "rescuer()": [
+    "\u00ab10002\u00bb"
+   ],
+   "tokenController()": [
+    "\u00ab2\u00bb"
+   ]
+  },
+  "28": {
+   "localTokenMessenger()": [
+    "\u00ab10000\u00bb"
+   ],
+   "owner()": [
+    "\u00ab1\u00bb"
+   ],
+   "paused()": [
+    false
+   ],
+   "pauser()": [
+    "\u00ab10001\u00bb"
+   ],
+   "pendingOwner()": [
+    "\u00abZ\u00bb"
+   ],
+   "rescuer()": [
+    "\u00ab10002\u00bb"
+   ],
+   "tokenController()": [
+    "\u00ab2\u00bb"
+   ]
+  }
+ },
+ "probes": {
+  "0": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "1": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "2": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "3": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "4": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "5": {
+   "ok": true,
+   "ret": [
+    1000000000000
+   ]
+  },
+  "6": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "7": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "8": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "9": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "10": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "11": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "13": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "14": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "15": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "16": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "17": {
+   "ok": true,
+   "ret": [
+    "\u00ab10003\u00bb"
+   ]
+  },
+  "18": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "19": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "20": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "21": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "22": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "23": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "24": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "25": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "26": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "27": {
+   "ok": true,
+   "ret": [
+    "\u00abZ\u00bb"
+   ]
+  },
+  "28": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "29": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "30": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "31": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "32": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  },
+  "33": {
+   "ok": true,
+   "ret": [
+    0
+   ]
+  }
+ },
+ "storage_delta": {
+  "0": {
+   "localTokenMessenger": [
+    "\u00abZ\u00bb",
+    "\u00ab10000\u00bb"
+   ]
+  },
+  "1": {
+   "_pauser": [
+    "\u00abZ\u00bb",
+    "\u00ab10001\u00bb"
+   ]
+  },
+  "2": {
+   "_rescuer": [
+    "\u00abZ\u00bb",
+    "\u00ab10002\u00bb"
+   ]
+  },
+  "5": {
+   "_tokenController": [
+    "\u00ab0\u00bb",
+    "\u00ab2\u00bb"
+   ]
+  },
+  "6": {
+   "_pendingOwner": [
+    "\u00abZ\u00bb",
+    "\u00ab1\u00bb"
+   ]
+  },
+  "7": {
+   "_owner": [
+    "\u00abC\u00bb",
+    "\u00ab1\u00bb"
+   ],
+   "_pendingOwner": [
+    "\u00ab1\u00bb",
+    "\u00abZ\u00bb"
+   ]
+  }
+ },
+ "storage": {
+  "scalars": {
+   "_tokenController": "\u00ab2\u00bb",
+   "_owner": "\u00ab1\u00bb",
+   "_pendingOwner": "\u00abZ\u00bb",
+   "_pauser": "\u00ab10001\u00bb",
+   "paused": false,
+   "_rescuer": "\u00ab10002\u00bb",
+   "localTokenMessenger": "\u00ab10000\u00bb"
+  },
+  "maps": {
+   "burnLimitsPerMessage": {
+    "\u00ab10003\u00bb": 1000000000000
+   },
+   "remoteTokensToLocalTokens": {
+    "0x0b1fb05c2c13c71fd2a5f51c6fab5b1ff6ef12c19e4389a386f89797ed002068": "\u00ab10003\u00bb",
+    "0x311dbbbd51eae66b02c2aa3048eb915541b5d434a987ee5e35fd323083413fca": "\u00ab10003\u00bb",
+    "0x3c63e800e8fc483db9bb3390458904dea2e35435d40ff8951f5e6844b7f50f2f": "\u00ab10003\u00bb",
+    "0x43629778d95b6c827c5f80c8de3778df726c416a402572eb607602b3d6288688": "\u00ab10003\u00bb",
+    "0x7a6661599c8060efcccd23f80f2d5c5c90374c5f4a19c97d1bf48c2f5fb7ab57": "\u00ab10003\u00bb",
+    "0x88c863225900093a9e722b0342907bf3491d6e79ae613ed0a39067d0ff4fc1d6": "\u00ab10003\u00bb",
+    "0x99383da06f63b41d0576f3e4f133e398f0cc5681d0ab6bd3598b697033d6c718": "\u00ab10003\u00bb",
+    "0xab8e71e0476c148fcf5610e58c23748f9a9aab6b41eff5512e8c5ecf497d2d65": "\u00ab10003\u00bb",
+    "0xd289892d016534d15fed0f4c73fcd6a2fac21565dd00d5520202b42a71b0a944": "\u00ab10003\u00bb",
+    "0xdc8550f87eac0f625e3409eba9addf455e4b36b50bc7e5fdaa90333955b1cb13": "\u00ab10003\u00bb"
+   },
+   "__declared__": [
+    "burnLimitsPerMessage",
+    "remoteTokensToLocalTokens"
+   ]
+  },
+  "probe_key_evidence": {
+   "version": 1,
+   "integers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    1000000,
+    1000000000000
+   ],
+   "bytes": [
+    "0x000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6",
+    "0x0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85",
+    "0x0000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359",
+    "0x000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "0x000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831",
+    "0x000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+    "0x0b1fb05c2c13c71fd2a5f51c6fab5b1ff6ef12c19e4389a386f89797ed002068",
+    "0x311dbbbd51eae66b02c2aa3048eb915541b5d434a987ee5e35fd323083413fca",
+    "0x3c63e800e8fc483db9bb3390458904dea2e35435d40ff8951f5e6844b7f50f2f",
+    "0x3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef",
+    "0x43629778d95b6c827c5f80c8de3778df726c416a402572eb607602b3d6288688",
+    "0x487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d",
+    "0x7a6661599c8060efcccd23f80f2d5c5c90374c5f4a19c97d1bf48c2f5fb7ab57",
+    "0x88c863225900093a9e722b0342907bf3491d6e79ae613ed0a39067d0ff4fc1d6",
+    "0x99383da06f63b41d0576f3e4f133e398f0cc5681d0ab6bd3598b697033d6c718",
+    "0xab8e71e0476c148fcf5610e58c23748f9a9aab6b41eff5512e8c5ecf497d2d65",
+    "0xbae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b",
+    "0xc6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61",
+    "0xd289892d016534d15fed0f4c73fcd6a2fac21565dd00d5520202b42a71b0a944",
+    "0xdc8550f87eac0f625e3409eba9addf455e4b36b50bc7e5fdaa90333955b1cb13"
+   ],
+   "strings": []
+  },
+  "writes": {
+   "0": {
+    "n": 1,
+    "names": [
+     "localTokenMessenger"
+    ],
+    "unattributed": 0
+   },
+   "1": {
+    "n": 1,
+    "names": [
+     "paused"
+    ],
+    "unattributed": 0
+   },
+   "2": {
+    "n": 1,
+    "names": [
+     "_rescuer"
+    ],
+    "unattributed": 0
+   },
+   "3": {
+    "n": 1,
+    "names": [
+     "burnLimitsPerMessage[\u00ab10003\u00bb]"
+    ],
+    "unattributed": 0
+   },
+   "4": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x43629778d95b6c827c5f80c8de3778df726c416a402572eb607602b3d6288688]"
+    ],
+    "unattributed": 0
+   },
+   "5": {
+    "n": 1,
+    "names": [
+     "_tokenController"
+    ],
+    "unattributed": 0
+   },
+   "6": {
+    "n": 1,
+    "names": [
+     "_pendingOwner"
+    ],
+    "unattributed": 0
+   },
+   "7": {
+    "n": 2,
+    "names": [
+     "_owner",
+     "_pendingOwner"
+    ],
+    "unattributed": 0
+   },
+   "8": {
+    "n": 1,
+    "names": [
+     "burnLimitsPerMessage[\u00ab10003\u00bb]"
+    ],
+    "unattributed": 0
+   },
+   "9": {
+    "n": 1,
+    "names": [
+     "burnLimitsPerMessage[\u00ab10003\u00bb]"
+    ],
+    "unattributed": 0
+   },
+   "10": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x99383da06f63b41d0576f3e4f133e398f0cc5681d0ab6bd3598b697033d6c718]"
+    ],
+    "unattributed": 0
+   },
+   "11": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0xab8e71e0476c148fcf5610e58c23748f9a9aab6b41eff5512e8c5ecf497d2d65]"
+    ],
+    "unattributed": 0
+   },
+   "12": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x3c63e800e8fc483db9bb3390458904dea2e35435d40ff8951f5e6844b7f50f2f]"
+    ],
+    "unattributed": 0
+   },
+   "13": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x311dbbbd51eae66b02c2aa3048eb915541b5d434a987ee5e35fd323083413fca]"
+    ],
+    "unattributed": 0
+   },
+   "14": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x0b1fb05c2c13c71fd2a5f51c6fab5b1ff6ef12c19e4389a386f89797ed002068]"
+    ],
+    "unattributed": 0
+   },
+   "15": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0xdc8550f87eac0f625e3409eba9addf455e4b36b50bc7e5fdaa90333955b1cb13]"
+    ],
+    "unattributed": 0
+   },
+   "16": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0xd289892d016534d15fed0f4c73fcd6a2fac21565dd00d5520202b42a71b0a944]"
+    ],
+    "unattributed": 0
+   },
+   "17": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0xd289892d016534d15fed0f4c73fcd6a2fac21565dd00d5520202b42a71b0a944]"
+    ],
+    "unattributed": 0
+   },
+   "18": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x7a6661599c8060efcccd23f80f2d5c5c90374c5f4a19c97d1bf48c2f5fb7ab57]"
+    ],
+    "unattributed": 0
+   },
+   "19": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0xd289892d016534d15fed0f4c73fcd6a2fac21565dd00d5520202b42a71b0a944]"
+    ],
+    "unattributed": 0
+   },
+   "20": {
+    "n": 1,
+    "names": [
+     "remoteTokensToLocalTokens[0x88c863225900093a9e722b0342907bf3491d6e79ae613ed0a39067d0ff4fc1d6]"
+    ],
+    "unattributed": 0
+   }
+  },
+  "blind_slots": {},
+  "blind_slot_count": 0,
+  "blind_slot_groups": {},
+  "raw_slots": {},
+  "coverage": {
+   "burnLimitsPerMessage": {
+    "slots_read": 9,
+    "written_slots_read": 1
+   },
+   "remoteTokensToLocalTokens": {
+    "slots_read": 21,
+    "written_slots_read": 10
+   },
+   "_tokenController": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_owner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_pendingOwner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_pauser": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_rescuer": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "localTokenMessenger": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   }
+  }
+ },
+ "block_ts": {
+  "0": 1677628331,
+  "1": 1677628355,
+  "2": 1677628367,
+  "3": 1677628391,
+  "4": 1677628403,
+  "5": 1680015311,
+  "6": 1680015323,
+  "7": 1680036119,
+  "8": 1680875867,
+  "9": 1682015099,
+  "10": 1686586235,
+  "11": 1692731615,
+  "12": 1696452371,
+  "13": 1699997219,
+  "14": 1701098531,
+  "15": 1710274655,
+  "16": 1729700999,
+  "17": 1730490179,
+  "18": 1732203671,
+  "19": 1733263343,
+  "20": 1734112427
+ },
+ "block_no": {
+  "0": 8,
+  "1": 10,
+  "2": 12,
+  "3": 14,
+  "4": 16,
+  "5": 18,
+  "6": 20,
+  "7": 22,
+  "8": 24,
+  "9": 26,
+  "10": 28,
+  "11": 30,
+  "12": 32,
+  "13": 34,
+  "14": 36,
+  "15": 38,
+  "16": 40,
+  "17": 42,
+  "18": 44,
+  "19": 46,
+  "20": 48
+ },
+ "time_base": 1677628331,
+ "deployment_time": 1677628319,
+ "probe_time": 1771565328
+}

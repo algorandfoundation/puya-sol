@@ -1,0 +1,158 @@
+{
+ "storage": [
+  {
+   "astId": 120,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_owner",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_address"
+  },
+  {
+   "astId": 233,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_pendingOwner",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_address"
+  },
+  {
+   "astId": 349,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_balances",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_mapping(t_address,t_uint256)"
+  },
+  {
+   "astId": 355,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_allowances",
+   "offset": 0,
+   "slot": "3",
+   "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))"
+  },
+  {
+   "astId": 357,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_totalSupply",
+   "offset": 0,
+   "slot": "4",
+   "type": "t_uint256"
+  },
+  {
+   "astId": 359,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_name",
+   "offset": 0,
+   "slot": "5",
+   "type": "t_string_storage"
+  },
+  {
+   "astId": 361,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_symbol",
+   "offset": 0,
+   "slot": "6",
+   "type": "t_string_storage"
+  },
+  {
+   "astId": 2325,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_nameFallback",
+   "offset": 0,
+   "slot": "7",
+   "type": "t_string_storage"
+  },
+  {
+   "astId": 2327,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_versionFallback",
+   "offset": 0,
+   "slot": "8",
+   "type": "t_string_storage"
+  },
+  {
+   "astId": 1065,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_nonces",
+   "offset": 0,
+   "slot": "9",
+   "type": "t_mapping(t_address,t_struct(Counter)1303_storage)"
+  },
+  {
+   "astId": 1073,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "_PERMIT_TYPEHASH_DEPRECATED_SLOT",
+   "offset": 0,
+   "slot": "10",
+   "type": "t_bytes32"
+  },
+  {
+   "astId": 17,
+   "contract": "contracts/USDe.sol:USDe",
+   "label": "minter",
+   "offset": 0,
+   "slot": "11",
+   "type": "t_address"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_bytes32": {
+   "encoding": "inplace",
+   "label": "bytes32",
+   "numberOfBytes": "32"
+  },
+  "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => mapping(address => uint256))",
+   "numberOfBytes": "32",
+   "value": "t_mapping(t_address,t_uint256)"
+  },
+  "t_mapping(t_address,t_struct(Counter)1303_storage)": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => struct Counters.Counter)",
+   "numberOfBytes": "32",
+   "value": "t_struct(Counter)1303_storage"
+  },
+  "t_mapping(t_address,t_uint256)": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => uint256)",
+   "numberOfBytes": "32",
+   "value": "t_uint256"
+  },
+  "t_string_storage": {
+   "encoding": "bytes",
+   "label": "string",
+   "numberOfBytes": "32"
+  },
+  "t_struct(Counter)1303_storage": {
+   "encoding": "inplace",
+   "label": "struct Counters.Counter",
+   "members": [
+    {
+     "astId": 1302,
+     "contract": "contracts/USDe.sol:USDe",
+     "label": "_value",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_uint256"
+    }
+   ],
+   "numberOfBytes": "32"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  }
+ }
+}

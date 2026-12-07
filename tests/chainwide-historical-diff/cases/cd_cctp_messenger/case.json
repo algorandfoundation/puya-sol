@@ -1,0 +1,712 @@
+{
+ "tag": "cd_cctp_messenger",
+ "host": "eth.blockscout.com",
+ "address": "0xbd3fa81b58ba92a82136038b25adec7066af3155",
+ "solc_settings": {
+  "optimizer": {
+   "enabled": true,
+   "runs": 100000
+  },
+  "viaIR": null,
+  "evmVersion": "istanbul"
+ },
+ "name": "TokenMessenger",
+ "compiler_version": "0.7.6+commit.7338295f",
+ "creation": {
+  "creator": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+  "hash": "0xaf94ec105c07f68d4542207a1d12471921a41cffe02efe92242d8713bd17e628",
+  "ts": 1677628295,
+  "block": 16730029
+ },
+ "ctor_args_hex": "0000000000000000000000000a992d191deec32afe36203ad87d7d289a738f810000000000000000000000000000000000000000000000000000000000000000",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "_messageTransmitter",
+     "type": "address"
+    },
+    {
+     "internalType": "uint32",
+     "name": "_messageBodyVersion",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint64",
+     "name": "nonce",
+     "type": "uint64"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "burnToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "depositor",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "mintRecipient",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "destinationDomain",
+     "type": "uint32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "destinationTokenMessenger",
+     "type": "bytes32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "destinationCaller",
+     "type": "bytes32"
+    }
+   ],
+   "name": "DepositForBurn",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localMinter",
+     "type": "address"
+    }
+   ],
+   "name": "LocalMinterAdded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localMinter",
+     "type": "address"
+    }
+   ],
+   "name": "LocalMinterRemoved",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "mintRecipient",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "mintToken",
+     "type": "address"
+    }
+   ],
+   "name": "MintAndWithdraw",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferStarted",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferred",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "domain",
+     "type": "uint32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "tokenMessenger",
+     "type": "bytes32"
+    }
+   ],
+   "name": "RemoteTokenMessengerAdded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "domain",
+     "type": "uint32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "tokenMessenger",
+     "type": "bytes32"
+    }
+   ],
+   "name": "RemoteTokenMessengerRemoved",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newRescuer",
+     "type": "address"
+    }
+   ],
+   "name": "RescuerChanged",
+   "type": "event"
+  },
+  {
+   "inputs": [],
+   "name": "acceptOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newLocalMinter",
+     "type": "address"
+    }
+   ],
+   "name": "addLocalMinter",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "domain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "tokenMessenger",
+     "type": "bytes32"
+    }
+   ],
+   "name": "addRemoteTokenMessenger",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint32",
+     "name": "destinationDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "mintRecipient",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "address",
+     "name": "burnToken",
+     "type": "address"
+    }
+   ],
+   "name": "depositForBurn",
+   "outputs": [
+    {
+     "internalType": "uint64",
+     "name": "_nonce",
+     "type": "uint64"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint32",
+     "name": "destinationDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "mintRecipient",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "address",
+     "name": "burnToken",
+     "type": "address"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "destinationCaller",
+     "type": "bytes32"
+    }
+   ],
+   "name": "depositForBurnWithCaller",
+   "outputs": [
+    {
+     "internalType": "uint64",
+     "name": "nonce",
+     "type": "uint64"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "sender",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes",
+     "name": "messageBody",
+     "type": "bytes"
+    }
+   ],
+   "name": "handleReceiveMessage",
+   "outputs": [
+    {
+     "internalType": "bool",
+     "name": "",
+     "type": "bool"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "localMessageTransmitter",
+   "outputs": [
+    {
+     "internalType": "contract IMessageTransmitter",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "localMinter",
+   "outputs": [
+    {
+     "internalType": "contract ITokenMinter",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "messageBodyVersion",
+   "outputs": [
+    {
+     "internalType": "uint32",
+     "name": "",
+     "type": "uint32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "owner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pendingOwner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "",
+     "type": "uint32"
+    }
+   ],
+   "name": "remoteTokenMessengers",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "removeLocalMinter",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "domain",
+     "type": "uint32"
+    }
+   ],
+   "name": "removeRemoteTokenMessenger",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes",
+     "name": "originalMessage",
+     "type": "bytes"
+    },
+    {
+     "internalType": "bytes",
+     "name": "originalAttestation",
+     "type": "bytes"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "newDestinationCaller",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "newMintRecipient",
+     "type": "bytes32"
+    }
+   ],
+   "name": "replaceDepositForBurn",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "contract IERC20",
+     "name": "tokenContract",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "to",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    }
+   ],
+   "name": "rescueERC20",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "rescuer",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "transferOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newRescuer",
+     "type": "address"
+    }
+   ],
+   "name": "updateRescuer",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  }
+ ],
+ "txns": [
+  {
+   "hash": "0xb3f0cb2fe27bf10d038e17642e15b6cc68e988e6d0b02161a5f27770b0c4aca6",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0x2ab6004500000000000000000000000065cbcdbe95567a8f9519242f9c52f65e8067021b",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628307,
+   "block": 16730030,
+   "txindex": 25
+  },
+  {
+   "hash": "0xa8cfe3934eddbd7b1d752dd8a999a0d5c44899b8d5c3ad85f6522ccab545dab5",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0x8197beb9000000000000000000000000c4922d64a24675e16e1586e3e3aa56c06fabe907",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628379,
+   "block": 16730036,
+   "txindex": 13
+  },
+  {
+   "hash": "0xeb0d769515e212549a81d9fd64d5f915cc7a49381b5ddc8a95ce84c3bad2ca34",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0xda87e4480000000000000000000000000000000000000000000000000000000000000001000000000000000000000000684e3bb8522083676adf3219fdd0cbf9d1c2aa13",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628415,
+   "block": 16730039,
+   "txindex": 23
+  },
+  {
+   "hash": "0xe8212e16d39eabf6167d677a30709b4c9a95afa7dfc0aac0c2ecbc0dd14b231c",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0xf79fd08e0000000000000000000000000000000000000000000000000000000000000001",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677630695,
+   "block": 16730225,
+   "txindex": 34
+  },
+  {
+   "hash": "0x1e372b3eae23751d594bde55aea85085c59e3f0a67903adcf70469eb6640555c",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0xda87e44800000000000000000000000000000000000000000000000000000000000000010000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677630947,
+   "block": 16730246,
+   "txindex": 2
+  },
+  {
+   "hash": "0x4a6da42067709a22f511ce562b20dcde752fcb3b573408a0e3d9ffb3df276412",
+   "from": "0xb6ab73b6a141db9e01b9847b0d792b430999bc54",
+   "input": "0xf2fde38b0000000000000000000000006b0b72e63764101fc4d5bd914b107987041578c4",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680015299,
+   "block": 16926557,
+   "txindex": 32
+  },
+  {
+   "hash": "0xd1463bbbaf640754429c3a4b87e273c3da98dc095abd35a482a5bcc5b9a891f2",
+   "from": "0x6b0b72e63764101fc4d5bd914b107987041578c4",
+   "input": "0x79ba5097",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680036071,
+   "block": 16928268,
+   "txindex": 0
+  },
+  {
+   "hash": "0xa183c85d35ef4e5569c0f00ed27d3415ce8c14b8d69a84f5f840bb7fae6bac6f",
+   "from": "0x1645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+   "input": "0x6fd3504e000000000000000000000000000000000000000000000000000000000000271000000000000000000000000000000000000000000000000000000000000000010000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680880739,
+   "block": 16997448,
+   "txindex": 13
+  },
+  {
+   "hash": "0x322b6b313ecaeac6570f59790e6d272868934094b1b3327cdb621fcb366820a3",
+   "from": "0x1645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+   "input": "0x6fd3504e000000000000000000000000000000000000000000000000000000000000001600000000000000000000000000000000000000000000000000000000000000010000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1681831679,
+   "block": 17074444,
+   "txindex": 19
+  },
+  {
+   "hash": "0xa27834c97f58fb589456e128377768058ee4e4bdc6994f77857a6f94ea729082",
+   "from": "0x1645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+   "input": "0x29a78e33000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000001a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001f26414439c8d03fc4b9ca912cefd5cb508c960500000000000000000000000000000000000000000000000000000000000000f80000000000000000000000010000000000000001000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af31550000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000000160000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000000000000000000000082f9dbc02e67a95abc6e276697f699d0015ca6050fb42471d1efd10e9a127e5e432c3e90db95a393409707f50018e47901e31539ea8df5cb756d96a3a5964b9e3a1b1bd1d1e4f09e6862357e839bc6154a3407a81a43c3b2c857a1930f6e02e48751188382f9ee9ad32024ca243ba6eb70107365ebdec51ee6c11701e53f07249daa1b000000000000000000000000000000000000000000000000000000000000",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1681833803,
+   "block": 17074619,
+   "txindex": 26
+  },
+  {
+   "hash": "0xeea0e8d0eca22565ebea8fc410a1a69e5cb5ebe25f29fa54ce3829a015aa756f",
+   "from": "0x1645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+   "input": "0x6fd3504e000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1682003879,
+   "block": 17088536,
+   "txindex": 51
+  },
+  {
+   "hash": "0xa1f7ba0aeca11aa8c29298fe0a4ee662f682f76926032a7162e96a32696c240d",
+   "from": "0x1645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+   "input": "0x29a78e33000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000001a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001f26414439c8d03fc4b9ca912cefd5cb508c960500000000000000000000000000000000000000000000000000000000000000f80000000000000000000000010000000000000003000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af31550000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000000010000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47000000000000000000000000000000000000000000000000000000000000000000000000000000823fac1d0b2587ef17a8e78bebacee83b901d28cdccf662327f767efcebe6bdb3813bfc3bbd2affab5dcf5990010f7d0b99bbac685edab990ee023b9dc7175dca61ba62b93587a2fe7a0da2666df8ea3ccc91dbffab117a1f961a930ba47013e7a2a42cf8fae5b204a67172650be79fe79f5ab9edc79674f87b1b75a2c5f902acff31b000000000000000000000000000000000000000000000000000000000000",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1682004719,
+   "block": 17088605,
+   "txindex": 110
+  }
+ ],
+ "pragma_relaxed_from": "0.7.6+commit.7338295f",
+ "arg_deps": [
+  {
+   "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "dir": "deps/argdep_a0b86991"
+  },
+  {
+   "addr": "0xc4922d64a24675e16e1586e3e3aa56c06fabe907",
+   "dir": "deps/argdep_c4922d64"
+  }
+ ],
+ "ctor_deps": [
+  {
+   "addr": "0x0a992d191deec32afe36203ad87d7d289a738f81",
+   "dir": "deps/ctordep_0a992d19"
+  }
+ ],
+ "derived_from": {
+  "case": "cctp_messenger",
+  "txns": 12
+ }
+}

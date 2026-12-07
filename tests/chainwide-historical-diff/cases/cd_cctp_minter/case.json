@@ -1,0 +1,912 @@
+{
+ "tag": "cd_cctp_minter",
+ "host": "eth.blockscout.com",
+ "address": "0xc4922d64a24675e16e1586e3e3aa56c06fabe907",
+ "solc_settings": {
+  "optimizer": {
+   "enabled": true,
+   "runs": 100000
+  },
+  "viaIR": null,
+  "evmVersion": "istanbul"
+ },
+ "name": "TokenMinter",
+ "compiler_version": "0.7.6+commit.7338295f",
+ "creation": {
+  "creator": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+  "hash": "0xda61d937f33cd5ede30fdecca84bf593cfbfb5bf7eff8a0a154f5083adb8592a",
+  "ts": 1677628319,
+  "block": 16730031
+ },
+ "ctor_args_hex": "0000000000000000000000003e6ec8b95763a740692dd28a5bba0ac7a2f14209",
+ "abi": [
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "_tokenController",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localTokenMessenger",
+     "type": "address"
+    }
+   ],
+   "name": "LocalTokenMessengerAdded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localTokenMessenger",
+     "type": "address"
+    }
+   ],
+   "name": "LocalTokenMessengerRemoved",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferStarted",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferred",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [],
+   "name": "Pause",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newAddress",
+     "type": "address"
+    }
+   ],
+   "name": "PauserChanged",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newRescuer",
+     "type": "address"
+    }
+   ],
+   "name": "RescuerChanged",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "token",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "burnLimitPerMessage",
+     "type": "uint256"
+    }
+   ],
+   "name": "SetBurnLimitPerMessage",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "tokenController",
+     "type": "address"
+    }
+   ],
+   "name": "SetTokenController",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "remoteToken",
+     "type": "bytes32"
+    }
+   ],
+   "name": "TokenPairLinked",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "localToken",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "indexed": false,
+     "internalType": "bytes32",
+     "name": "remoteToken",
+     "type": "bytes32"
+    }
+   ],
+   "name": "TokenPairUnlinked",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [],
+   "name": "Unpause",
+   "type": "event"
+  },
+  {
+   "inputs": [],
+   "name": "acceptOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newLocalTokenMessenger",
+     "type": "address"
+    }
+   ],
+   "name": "addLocalTokenMessenger",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "burnToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "burnAmount",
+     "type": "uint256"
+    }
+   ],
+   "name": "burn",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "name": "burnLimitsPerMessage",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "remoteToken",
+     "type": "bytes32"
+    }
+   ],
+   "name": "getLocalToken",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "localToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "remoteToken",
+     "type": "bytes32"
+    }
+   ],
+   "name": "linkTokenPair",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "localTokenMessenger",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint32",
+     "name": "sourceDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "burnToken",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "address",
+     "name": "to",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    }
+   ],
+   "name": "mint",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "mintToken",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "owner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pause",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "paused",
+   "outputs": [
+    {
+     "internalType": "bool",
+     "name": "",
+     "type": "bool"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pauser",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pendingOwner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "name": "remoteTokensToLocalTokens",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "removeLocalTokenMessenger",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "contract IERC20",
+     "name": "tokenContract",
+     "type": "address"
+    },
+    {
+     "internalType": "address",
+     "name": "to",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "amount",
+     "type": "uint256"
+    }
+   ],
+   "name": "rescueERC20",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "rescuer",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "localToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint256",
+     "name": "burnLimitPerMessage",
+     "type": "uint256"
+    }
+   ],
+   "name": "setMaxBurnAmountPerMessage",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newTokenController",
+     "type": "address"
+    }
+   ],
+   "name": "setTokenController",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "tokenController",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "transferOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "localToken",
+     "type": "address"
+    },
+    {
+     "internalType": "uint32",
+     "name": "remoteDomain",
+     "type": "uint32"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "remoteToken",
+     "type": "bytes32"
+    }
+   ],
+   "name": "unlinkTokenPair",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "unpause",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "_newPauser",
+     "type": "address"
+    }
+   ],
+   "name": "updatePauser",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newRescuer",
+     "type": "address"
+    }
+   ],
+   "name": "updateRescuer",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  }
+ ],
+ "txns": [
+  {
+   "hash": "0x9bca1692f335b7400a7e716c253b1eed26f8b72372cf35bd3bb76234245a0b2d",
+   "from": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+   "input": "0x36a816da000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628331,
+   "block": 16730032,
+   "txindex": 27
+  },
+  {
+   "hash": "0x49d1297324f6ceb152e07a98fb6090daf9941dc2f63d42cd393efd4998c03f6e",
+   "from": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+   "input": "0x554bab3c000000000000000000000000817ae4109dc0f21e437b94c899962690514ba09f",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628355,
+   "block": 16730034,
+   "txindex": 15
+  },
+  {
+   "hash": "0x3dc4407328d2d3e561e8102f82c7af84678a844cfd422eb23953a505f816419c",
+   "from": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+   "input": "0x2ab6004500000000000000000000000096d16c491ada31f609ec72ae33018b8b7e80eb41",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628367,
+   "block": 16730035,
+   "txindex": 13
+  },
+  {
+   "hash": "0x1ac797e3872cf043873918d97efc0f49b05e3d6eb74aecbcb55bdb6a9edd9532",
+   "from": "0x3e6ec8b95763a740692dd28a5bba0ac7a2f14209",
+   "input": "0x7235ea0c000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000000",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628391,
+   "block": 16730037,
+   "txindex": 16
+  },
+  {
+   "hash": "0xf036b671838a8b457febb476fb622bf3042599d46d34cae68db02a9973960587",
+   "from": "0x3e6ec8b95763a740692dd28a5bba0ac7a2f14209",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000001000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1677628403,
+   "block": 16730038,
+   "txindex": 15
+  },
+  {
+   "hash": "0xb1d8aca0e4b9fb017f16451d5796869a4acc7a71e4e5f9a2d6a388dcc4d29b20",
+   "from": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+   "input": "0xe102baab0000000000000000000000008a9a13a106cb89e15410b2ab4488135155032169",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680015311,
+   "block": 16926558,
+   "txindex": 63
+  },
+  {
+   "hash": "0x093f053991bfbb20e168d6f43436542e323c87fd2c5a1238d334edb0358161d9",
+   "from": "0x75d0a45a9834ef77d0ad76e97432008f758bd212",
+   "input": "0xf2fde38b00000000000000000000000001430aa44f14007c8d5ddc011fa63dcce7878dc8",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680015323,
+   "block": 16926559,
+   "txindex": 27
+  },
+  {
+   "hash": "0x8c698f7fbe424d13acc2741f55601eb9b5d4cd5f0a5da040f386836c4b63f3c2",
+   "from": "0x01430aa44f14007c8d5ddc011fa63dcce7878dc8",
+   "input": "0x79ba5097",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680036119,
+   "block": 16928271,
+   "txindex": 27
+  },
+  {
+   "hash": "0xe1241dae2f7a51a53b9ec24e833db60a36d7f836b675e4f5f35eb5b5db3e3370",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x7235ea0c000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000f4240",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1680875867,
+   "block": 16997051,
+   "txindex": 8
+  },
+  {
+   "hash": "0x08b635c88808ad8f125a66e8f399da64c91b5d06fb05b992d5357393a2d66b49",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x7235ea0c000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000000000000000000000000000000000e8d4a51000",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1682015099,
+   "block": 17089444,
+   "txindex": 24
+  },
+  {
+   "hash": "0x3139ee168df4968a2e6e3222e1f0f7fa333211ea7a2c4bad44e6ab0ee214f9a0",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000003000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1686586235,
+   "block": 17465066,
+   "txindex": 0
+  },
+  {
+   "hash": "0xba4b11b64a28084d0b8a33b1be0af272913cfd7af01a5514602066af3020d3fa",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000000020000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1692731615,
+   "block": 17972266,
+   "txindex": 1
+  },
+  {
+   "hash": "0x471fcd314cef60fb84f3eacd2f9b04770e900124670e593e88eb98c5e119c917",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000006000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1696452371,
+   "block": 18279628,
+   "txindex": 0
+  },
+  {
+   "hash": "0xcbef33ef760a1bd92c06630076bff0ae7408b8f1e86489998de0c951c8311e64",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000004487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1699997219,
+   "block": 18572819,
+   "txindex": 2
+  },
+  {
+   "hash": "0x5b28e5a78d691df4e0668ec93cf8834b457651fd9ac8b4fd08c50a3f1f13ba99",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000000070000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1701098531,
+   "block": 18663842,
+   "txindex": 2
+  },
+  {
+   "hash": "0x912902068a05b2d4f939799b7f917234b4491a93088ab81b9fbe0d39660b1232",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000005c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1710274655,
+   "block": 19421332,
+   "txindex": 11
+  },
+  {
+   "hash": "0x3c8ceb85e27a6467aaa36dfb64ad20e4ed550fa967ecf2db28d0b92bf63d4dd9",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000000083f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1729700999,
+   "block": 21029493,
+   "txindex": 89
+  },
+  {
+   "hash": "0x01533a870280c61c454f85b460870c156aa543fcb5423193c343a9b25a580431",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x11b35fa4000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000000083f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1730490179,
+   "block": 21094963,
+   "txindex": 0
+  },
+  {
+   "hash": "0xc44e695bfcbac75820802339f0c6f1d382b6e4644e9b2adcaaca64122b862fdc",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1732203671,
+   "block": 21237064,
+   "txindex": 3
+  },
+  {
+   "hash": "0x66ed59e43793912751d7d479e98da7cd3aa25fd4df537cc97a226943eabeb373",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb4800000000000000000000000000000000000000000000000000000000000000083f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1733263343,
+   "block": 21324829,
+   "txindex": 19
+  },
+  {
+   "hash": "0xb5312041609624494ff1a648ab0ff2320b6edf263d2be5fa0abe66be4afc1400",
+   "from": "0x8a9a13a106cb89e15410b2ab4488135155032169",
+   "input": "0x2b2b90e1000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000000009bae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1734112427,
+   "block": 21395210,
+   "txindex": 0
+  },
+  {
+   "hash": "0xc5f4d0a0cab4c69ae77a635d360428a7a085adf6594346fb16be9df67877df72",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759676015,
+   "block": 23512292,
+   "txindex": 59
+  },
+  {
+   "hash": "0x67ea9725c19746f86a8fe96bf74a6821f580761494743e1ead05b0f560499a8e",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759690823,
+   "block": 23513518,
+   "txindex": 60
+  },
+  {
+   "hash": "0x565c2e933d67dea2fc912053f7e0cda9cff171fde7e0adeb0d03651dcb2db479",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759696787,
+   "block": 23514014,
+   "txindex": 67
+  },
+  {
+   "hash": "0xfec0163fa05b0a6a4c8a047179b81d954819d5ba49e5d6f91e2e0f22b96ff77a",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759697591,
+   "block": 23514081,
+   "txindex": 132
+  },
+  {
+   "hash": "0x71b94cdefc1944cc2e84fa06dcb5e2586975ea5901f4fb554b2796a89978d1e4",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759701671,
+   "block": 23514420,
+   "txindex": 123
+  },
+  {
+   "hash": "0xe5134f16c6b2801b32100d6a1949c516fe252d8a30cae61790846577760d2cbf",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759757459,
+   "block": 23519040,
+   "txindex": 37
+  },
+  {
+   "hash": "0x64959902235d138256e8708ecd07039d66c6ff4879bf4aa6d5d0babe36ac3ea1",
+   "from": "0xc4921230d34547cdaf02a2503d80005a06d7e907",
+   "input": "0x",
+   "value": 629687000000000,
+   "hist_ok": false,
+   "ts": 1759762547,
+   "block": 23519461,
+   "txindex": 236
+  },
+  {
+   "hash": "0xad658168c425a5035e514c5395e95a54362a316f69ca6adb92cab2c295eb1f9b",
+   "from": "0x000004176c16e44720e8d92dbf0c7bb50c7e0000",
+   "input": "0x",
+   "value": 10000000000,
+   "hist_ok": false,
+   "ts": 1771565327,
+   "block": 24495975,
+   "txindex": 188
+  }
+ ],
+ "pragma_relaxed_from": "0.7.6+commit.7338295f",
+ "fetch_coverage": {
+  "internal": {
+   "parents_selected": 1,
+   "parents_processed": 1,
+   "parent_traces_unavailable": 0,
+   "calls_into_target": 0,
+   "max_parents": 200,
+   "max_calls": 400
+  },
+  "script_direct_trace_limit": null
+ },
+ "derived_from": {
+  "case": "cctp_minter",
+  "txns": 29
+ }
+}

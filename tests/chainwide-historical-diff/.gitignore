@@ -1,0 +1,41 @@
+# fetched chain data + per-leg replay artifacts (re-fetchable; can be large).
+# The INPUTS of four small cases are tracked so CI can run the oracle lane
+# (ci_oracle_lane.py): selftest, pol, vanry and eul.
+cases/*
+!cases/selftest/
+!cases/pol/
+!cases/vanry/
+!cases/eul/
+# Chainwide-diff oracle cases: short histories cut from the fetched cctp / pm_ctfexchange cases;
+# inputs only.
+!cases/cd_cctp_minter/
+!cases/cd_cctp_messenger/
+!cases/cd_cctp_transmitter/
+!cases/cd_pm_ctfexchange/
+# ConditionalTokens (Polygon): its first direct calls, fetched over RPC (fetch_rpc.py); inputs only.
+!cases/cd_pm_ctf/
+# SP1 verifier cases (README "SP1 verifier cases"): inputs only.
+!cases/zk_sp1_gateway/
+!cases/zk_sp1_groth16_joint/
+!cases/zk_sp1_groth16_controls/
+!cases/zk_sp1_plonk_joint/
+!cases/zk_sp1_plonk_controls/
+# Validation-lane cases (oracle_lane.sh: permit2 and usde in its `cases` step,
+# zk_worldid_impl and zk_privacypools_entry in `children`): inputs only.
+!cases/permit2/
+!cases/usde/
+!cases/zk_worldid_impl/
+!cases/zk_privacypools_entry/
+# Its verified source keeps its dependencies under node_modules/ (ignored repo-wide).
+!cases/zk_privacypools_entry/src/__ext__/node_modules/
+cases/*/out_*/
+cases/*/avm_results*.json
+cases/*/report*.json
+cases/*/evm_compile.json
+cases/*/*.localnet.json
+cases/*/__pycache__/
+joint_config_upgtest.json
+joint_config_upgtest_gen.json
+.npm_ext/
+# Uniswap V2 oracle replay outputs (univ2/run.sh)
+univ2/out/

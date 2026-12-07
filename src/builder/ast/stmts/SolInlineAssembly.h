@@ -1,0 +1,21 @@
+#pragma once
+
+#include "builder/ast/SolStatement.h"
+
+namespace puyasol::builder
+{
+
+/// Inline assembly block — delegates to AssemblyBuilder.
+/// Reads function-level params/return type from the enclosing FunctionContext.
+class SolInlineAssembly: public SolStatement
+{
+public:
+	SolInlineAssembly(BlockContext& _blk, solidity::frontend::InlineAssembly const& _node, awst::SourceLocation _loc)
+		: SolStatement(_blk, std::move(_loc)), m_node(_node) {}
+	std::vector<std::shared_ptr<awst::Statement>> toAwst() override;
+
+private:
+	solidity::frontend::InlineAssembly const& m_node;
+};
+
+} // namespace puyasol::builder

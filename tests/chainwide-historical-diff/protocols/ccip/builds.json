@@ -1,0 +1,861 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "Router",
+   "main": "src-avm/Router_0x80226fc0/src/v0.8/ccip/Router.sol",
+   "import_paths": [
+    "src-avm/Router_0x80226fc0"
+   ],
+   "remappings": [
+    "ds-test/=foundry-lib/forge-std/lib/ds-test/src/",
+    "forge-std/=foundry-lib/forge-std/src/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "hardhat/=node_modules/hardhat/",
+    "@eth-optimism/=node_modules/@eth-optimism/",
+    "@scroll-tech/=node_modules/@scroll-tech/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ],
+   "contract": "Router",
+   "dropped_flags": [
+    "--transient-boxes"
+   ]
+  },
+  {
+   "name": "OnRamp2.0",
+   "main": "src-avm/OnRamp_0xc3423f3f/contracts/onRamp/OnRamp.sol",
+   "import_paths": [
+    "src-avm/OnRamp_0xc3423f3f"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "contract": "OnRamp",
+   "dropped_flags": [
+    "--split-forward",
+    "--outline",
+    "_getReceipts",
+    "--outline",
+    "_parseExtraArgsWithDefaults",
+    "--outline",
+    "_lockOrBurnSingleToken",
+    "--outline",
+    "_mergeCCVLists",
+    "--outline",
+    "_resolveUserOrDefaultCCVs",
+    "--outline",
+    "_distributeFees",
+    "--outline",
+    "_validateDestChainAddress",
+    "--outline",
+    "_getCCVsForPool"
+   ]
+  },
+  {
+   "name": "OffRamp2.0",
+   "main": "src-avm/OffRamp_0x408428bc/contracts/offRamp/OffRamp.sol",
+   "import_paths": [
+    "src-avm/OffRamp_0x408428bc"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "contract": "OffRamp",
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "FeeQuoter2.0",
+   "main": "src-avm/FeeQuoter_0x93669cf8/contracts/FeeQuoter.sol",
+   "import_paths": [
+    "src-avm/FeeQuoter_0x93669cf8"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "contract": "FeeQuoter",
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "VerifierResolver",
+   "main": "src-avm/VersionedVerifierResolver_0x2caafd3b/contracts/ccvs/VersionedVerifierResolver.sol",
+   "import_paths": [
+    "src-avm/VersionedVerifierResolver_0x2caafd3b"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "VersionedVerifierResolver"
+  },
+  {
+   "name": "CommitteeVerifier",
+   "main": "src-avm/CommitteeVerifier_0x7bce1a32/contracts/ccvs/CommitteeVerifier.sol",
+   "import_paths": [
+    "src-avm/CommitteeVerifier_0x7bce1a32"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "CommitteeVerifier"
+  },
+  {
+   "name": "ExecutorProxy",
+   "main": "src-avm/Proxy_0x6608d995/contracts/Proxy.sol",
+   "import_paths": [
+    "src-avm/Proxy_0x6608d995"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "Proxy"
+  },
+  {
+   "name": "Executor",
+   "main": "src-avm/Executor_0x05ceb5f0/contracts/executor/Executor.sol",
+   "import_paths": [
+    "src-avm/Executor_0x05ceb5f0"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "Executor"
+  },
+  {
+   "name": "ARMProxy",
+   "main": "src-avm/ARMProxy_0x411de17f/ARMProxy.sol",
+   "import_paths": [
+    "src-avm/ARMProxy_0x411de17f"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "ARMProxy"
+  },
+  {
+   "name": "RMN2.1",
+   "main": "src-avm/RMN_0x0b047953/contracts/rmn/RMN.sol",
+   "import_paths": [
+    "src-avm/RMN_0x0b047953"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/forge-std/src/",
+    "@chainlink/policy-management/=node_modules/@chainlink/ace/packages/policy-management/src/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "@openzeppelin/contracts@4.8.3/=node_modules/@openzeppelin/contracts-4.8.3/",
+    "@openzeppelin/contracts@5.3.0/=node_modules/@openzeppelin/contracts-5.3.0/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "RMN"
+  },
+  {
+   "name": "TokenAdminRegistry",
+   "main": "src-avm/TokenAdminRegistry_0xb22764f9/src/v0.8/ccip/tokenAdminRegistry/TokenAdminRegistry.sol",
+   "import_paths": [
+    "src-avm/TokenAdminRegistry_0xb22764f9"
+   ],
+   "remappings": [
+    ":@arbitrum/=node_modules/@arbitrum/",
+    ":@chainlink/=node_modules/@chainlink/",
+    ":@eth-optimism/=node_modules/@eth-optimism/",
+    ":@openzeppelin/=node_modules/@openzeppelin/",
+    ":@scroll-tech/=node_modules/@scroll-tech/",
+    ":forge-std/=src/v0.8/vendor/forge-std/src/",
+    ":hardhat/=node_modules/hardhat/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "TokenAdminRegistry"
+  },
+  {
+   "name": "RMN-start",
+   "main": "src-avm/RMNRemote_0xe8464c35/contracts/rmn/RMNRemote.sol",
+   "import_paths": [
+    "src-avm/RMNRemote_0xe8464c35"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/chainlink-evm/contracts/src/v0.8/vendor/forge-std/src/",
+    "@shared/=node_modules/chainlink-evm/contracts/src/v0.8/shared/",
+    "@keystone/=node_modules/chainlink-evm/contracts/src/v0.8/keystone/",
+    "@vendor/=node_modules/chainlink-evm/contracts/src/v0.8/vendor/",
+    "chainlink-evm/=node_modules/chainlink-evm/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "RMNRemote"
+  },
+  {
+   "name": "pool_gho",
+   "main": "src-avm/UpgradeableLockReleaseTokenPool_0x2ce40070/src/v0.8/ccip/pools/GHO/UpgradeableLockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/UpgradeableLockReleaseTokenPool_0x2ce40070"
+   ],
+   "remappings": [
+    ":@aave-gho-core/=foundry-lib/gho-core/src/contracts/",
+    ":@aave/=foundry-lib/gho-core/lib/aave-token/",
+    ":@aave/core-v3/=foundry-lib/gho-core/lib/aave-v3-core/",
+    ":@aave/periphery-v3/=foundry-lib/gho-core/lib/aave-v3-periphery/",
+    ":@arbitrum/=node_modules/@arbitrum/",
+    ":@eth-optimism/=node_modules/@eth-optimism/",
+    ":@openzeppelin/=node_modules/@openzeppelin/",
+    ":@scroll-tech/=node_modules/@scroll-tech/",
+    ":@zksync/=node_modules/@zksync/",
+    ":aave-address-book/=foundry-lib/gho-core/lib/aave-address-book/src/",
+    ":aave-helpers/=foundry-lib/gho-core/lib/aave-stk-v1-5/lib/aave-helpers/",
+    ":aave-stk-v1-5/=foundry-lib/gho-core/lib/aave-stk-v1-5/",
+    ":aave-token/=foundry-lib/gho-core/lib/aave-token/contracts/",
+    ":aave-v3-core/=foundry-lib/gho-core/lib/aave-v3-core/",
+    ":aave-v3-periphery/=foundry-lib/gho-core/lib/aave-v3-periphery/contracts/",
+    ":ds-test/=foundry-lib/solidity-utils/lib/forge-std/lib/ds-test/src/",
+    ":erc4626-tests/=foundry-lib/gho-core/lib/aave-stk-v1-5/lib/openzeppelin-contracts/lib/erc4626-tests/",
+    ":eth-gas-reporter/=foundry-lib/gho-core/node_modules/eth-gas-reporter/",
+    ":forge-std/=src/v0.8/vendor/forge-std/src/",
+    ":gho-core/=foundry-lib/gho-core/",
+    ":hardhat-deploy/=foundry-lib/gho-core/node_modules/hardhat-deploy/",
+    ":hardhat/=node_modules/hardhat/",
+    ":openzeppelin-contracts/=foundry-lib/gho-core/lib/openzeppelin-contracts/",
+    ":safety-module/=foundry-lib/gho-core/lib/safety-module/contracts/",
+    ":solidity-utils/=foundry-lib/solidity-utils/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "UpgradeableLockReleaseTokenPool",
+   "dropped_flags": [
+    "--proxy-adaptation"
+   ]
+  },
+  {
+   "name": "pool_SiloedLockReleaseTokenPool_0b012ac22c",
+   "main": "src-avm/SiloedLockReleaseTokenPool_0x011ef1fe/src/v0.8/ccip/pools/SiloedLockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/SiloedLockReleaseTokenPool_0x011ef1fe"
+   ],
+   "remappings": [
+    "forge-std/=src/v0.8/vendor/forge-std/src/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@arbitrum/=node_modules/@arbitrum/",
+    "hardhat/=node_modules/hardhat/",
+    "@eth-optimism/=node_modules/@eth-optimism/",
+    "@scroll-tech/=node_modules/@scroll-tech/",
+    "@zksync/=node_modules/@zksync/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reentrant-calls"
+   ],
+   "contract": "SiloedLockReleaseTokenPool",
+   "dropped_flags": [
+    "--split-forward"
+   ]
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_24ad8d10b4",
+   "main": "src-avm/LockReleaseTokenPool_0x0577eccc/src/v0.8/ccip/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x0577eccc"
+   ],
+   "remappings": [
+    "@arbitrum/=node_modules/@arbitrum/",
+    "@eth-optimism/=node_modules/@eth-optimism/",
+    "@matterlabs/=node_modules/@matterlabs/",
+    "@offchainlabs/=node_modules/@offchainlabs/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@scroll-tech/=node_modules/@scroll-tech/",
+    "@zksync/=node_modules/@zksync/",
+    "forge-std/=src/v0.8/vendor/forge-std/src/",
+    "hardhat/=node_modules/hardhat/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_2fdd4967da",
+   "main": "src-avm/LockReleaseTokenPool_0x05ddab21/node_modules/@chainlink/contracts-ccip/contracts/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x05ddab21"
+   ],
+   "remappings": [
+    "@chainlink/contracts-ccip/=node_modules/@chainlink/contracts-ccip/",
+    "@chainlink/contracts/=node_modules/@chainlink/contracts/",
+    "forge-std/=lib/forge-std/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_4b91ac3d72",
+   "main": "src-avm/LockReleaseTokenPool_0x0c31b5dc/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x0c31b5dc"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_774d7d4eae",
+   "main": "src-avm/BurnMintTokenPool_0x1689c22e/src/v0.8/ccip/pools/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x1689c22e"
+   ],
+   "remappings": [
+    "forge-std/=src/v0.8/vendor/forge-std/src/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@arbitrum/=node_modules/@arbitrum/",
+    "hardhat/=node_modules/hardhat/",
+    "@eth-optimism/=node_modules/@eth-optimism/",
+    "@scroll-tech/=node_modules/@scroll-tech/",
+    "@zksync/=node_modules/@zksync/",
+    "@chainlink/=node_modules/@chainlink/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_404de0bb92",
+   "main": "src-avm/BurnMintTokenPool_0x17be5d73/@chainlink/contracts-ccip/contracts/pools/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x17be5d73"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_74b12fa6f3",
+   "main": "src-avm/LockReleaseTokenPool_0x1b7492c3/src/v0.8/ccip/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x1b7492c3"
+   ],
+   "remappings": [
+    "forge-std/=src/v0.8/vendor/forge-std/src/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@arbitrum/=node_modules/@arbitrum/",
+    "hardhat/=node_modules/hardhat/",
+    "@eth-optimism/=node_modules/@eth-optimism/",
+    "@scroll-tech/=node_modules/@scroll-tech/",
+    "@zksync/=node_modules/@zksync/",
+    "@chainlink/=node_modules/@chainlink/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_39737b8b0f",
+   "main": "src-avm/LockReleaseTokenPool_0x20b79d39/contracts/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x20b79d39"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_828a730fd9",
+   "main": "src-avm/BurnMintTokenPool_0x390735d3/contracts/pools/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x390735d3"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_c2d77740d8",
+   "main": "src-avm/BurnMintTokenPool_0x3d430e13/node_modules/chainlink/contracts/src/v0.8/ccip/pools/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x3d430e13"
+   ],
+   "remappings": [
+    "@chainlink/contracts/=node_modules/chainlink/contracts/src/v0.8/",
+    "chainlink/=node_modules/chainlink/",
+    "forge-std/=node_modules/forge-std/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_db233e0cfc",
+   "main": "src-avm/LockReleaseTokenPool_0x3ec718a2/node_modules/chainlink/contracts/src/v0.8/ccip/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x3ec718a2"
+   ],
+   "remappings": [
+    ":@chainlink/contracts/=node_modules/chainlink/contracts/src/v0.8/",
+    ":chainlink/=node_modules/chainlink/",
+    ":forge-std/=node_modules/forge-std/src/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_fb16251b12",
+   "main": "src-avm/LockReleaseTokenPool_0x41993c72/contracts/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x41993c72"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_a7028d5a8c",
+   "main": "src-avm/BurnMintTokenPool_0x58e53cad/contracts/TokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x58e53cad"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_ce75809c1e",
+   "main": "src-avm/BurnMintTokenPool_0x6d2764e4/contracts/pools/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0x6d2764e4"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "pool_LockReleaseTokenPool_1949a430df",
+   "main": "src-avm/LockReleaseTokenPool_0x6e571f9a/contracts/pools/LockReleaseTokenPool.sol",
+   "import_paths": [
+    "src-avm/LockReleaseTokenPool_0x6e571f9a"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "LockReleaseTokenPool"
+  },
+  {
+   "name": "pool_BurnMintTokenPool_cbe0856f9e",
+   "main": "src-avm/BurnMintTokenPool_0xd08f8146/BurnMintTokenPool.sol",
+   "import_paths": [
+    "src-avm/BurnMintTokenPool_0xd08f8146"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ],
+   "contract": "BurnMintTokenPool"
+  },
+  {
+   "name": "Router2",
+   "main": "src-avm/Router_0x3237c0d7/contracts/Router.sol",
+   "import_paths": [
+    "src-avm/Router_0x3237c0d7"
+   ],
+   "remappings": [
+    "forge-std/=node_modules/@chainlink/contracts/src/v0.8/vendor/forge-std/src/",
+    "@chainlink/=node_modules/@chainlink/contracts/src/v0.8/"
+   ],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--delegatable",
+    "--delegate-calls",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--delegate-routes",
+    "--reuse-delegate-copies",
+    "--reentrant-calls"
+   ],
+   "contract": "Router",
+   "dropped_flags": [
+    "--transient-boxes"
+   ]
+  },
+  {
+   "name": "StandInToken",
+   "main": "standins/StandInToken.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ]
+  },
+  {
+   "name": "ReplayActor",
+   "main": "standins/ReplayActor.sol",
+   "import_paths": [
+    "standins"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--xchain-template",
+    "0c8014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--storage-hash",
+    "sha256",
+    "--reentrant-calls"
+   ]
+  }
+ ]
+}

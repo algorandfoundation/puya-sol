@@ -1,0 +1,3 @@
+#pragma version 10
+// The clear-state program of the ghost-creator helper (ghostHelperClear in SolNewExpression.cpp).
+pushint 1

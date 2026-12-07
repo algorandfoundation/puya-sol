@@ -1,0 +1,73 @@
+{
+ "storage": [
+  {
+   "astId": 2209,
+   "contract": "prepared.sol:TokenMessenger",
+   "label": "_owner",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_address"
+  },
+  {
+   "astId": 2305,
+   "contract": "prepared.sol:TokenMessenger",
+   "label": "_pendingOwner",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_address"
+  },
+  {
+   "astId": 3250,
+   "contract": "prepared.sol:TokenMessenger",
+   "label": "_rescuer",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_address"
+  },
+  {
+   "astId": 3402,
+   "contract": "prepared.sol:TokenMessenger",
+   "label": "localMinter",
+   "offset": 0,
+   "slot": "3",
+   "type": "t_contract(ITokenMinter)55"
+  },
+  {
+   "astId": 3406,
+   "contract": "prepared.sol:TokenMessenger",
+   "label": "remoteTokenMessengers",
+   "offset": 0,
+   "slot": "4",
+   "type": "t_mapping(t_uint32,t_bytes32)"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_bytes32": {
+   "encoding": "inplace",
+   "label": "bytes32",
+   "numberOfBytes": "32"
+  },
+  "t_contract(ITokenMinter)55": {
+   "encoding": "inplace",
+   "label": "contract ITokenMinter",
+   "numberOfBytes": "20"
+  },
+  "t_mapping(t_uint32,t_bytes32)": {
+   "encoding": "mapping",
+   "key": "t_uint32",
+   "label": "mapping(uint32 => bytes32)",
+   "numberOfBytes": "32",
+   "value": "t_bytes32"
+  },
+  "t_uint32": {
+   "encoding": "inplace",
+   "label": "uint32",
+   "numberOfBytes": "4"
+  }
+ }
+}

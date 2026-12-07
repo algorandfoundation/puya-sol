@@ -1,0 +1,191 @@
+{
+ "address": "0xc3c6dddac8829b233dc6536ec024775a57b0af2a",
+ "name": "SP1Verifier",
+ "compiler_version": "v0.8.20+commit.a1b79de6",
+ "abi": [
+  {
+   "inputs": [],
+   "name": "InvalidExitCode",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "InvalidProof",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "InvalidVkRoot",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes4",
+     "name": "received",
+     "type": "bytes4"
+    },
+    {
+     "internalType": "bytes4",
+     "name": "expected",
+     "type": "bytes4"
+    }
+   ],
+   "name": "WrongVerifierSelector",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "VERIFIER_HASH",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "VERSION",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "",
+     "type": "string"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "VK_ROOT",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes",
+     "name": "proof",
+     "type": "bytes"
+    },
+    {
+     "internalType": "uint256[]",
+     "name": "public_inputs",
+     "type": "uint256[]"
+    }
+   ],
+   "name": "Verify",
+   "outputs": [
+    {
+     "internalType": "bool",
+     "name": "success",
+     "type": "bool"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes",
+     "name": "publicValues",
+     "type": "bytes"
+    }
+   ],
+   "name": "hashPublicValues",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "programVKey",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes",
+     "name": "publicValues",
+     "type": "bytes"
+    },
+    {
+     "internalType": "bytes",
+     "name": "proofBytes",
+     "type": "bytes"
+    }
+   ],
+   "name": "verifyProof",
+   "outputs": [],
+   "stateMutability": "view",
+   "type": "function"
+  }
+ ],
+ "solc_settings": {
+  "evmVersion": "shanghai",
+  "libraries": {},
+  "metadata": {
+   "appendCBOR": true,
+   "bytecodeHash": "ipfs",
+   "useLiteralContent": false
+  },
+  "optimizer": {
+   "enabled": true,
+   "runs": 200
+  },
+  "outputSelection": {
+   "*": {
+    "": [
+     "*"
+    ],
+    "*": [
+     "*"
+    ]
+   }
+  },
+  "remappings": [
+   "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+   "ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+   "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+   "forge-std/=lib/forge-std/src/",
+   "openzeppelin-contracts/=lib/openzeppelin-contracts/"
+  ],
+  "viaIR": false
+ },
+ "ctor_args_hex": "",
+ "ctor_deps": [],
+ "multifile": {
+  "main": "src/v6.1.0/SP1VerifierPlonk.sol",
+  "files": [
+   "src/ISP1Verifier.sol",
+   "src/v6.1.0/PlonkVerifier.sol",
+   "src/v6.1.0/SP1VerifierPlonk.sol"
+  ],
+  "remappings": [
+   "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+   "ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+   "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+   "forge-std/=lib/forge-std/src/",
+   "openzeppelin-contracts/=lib/openzeppelin-contracts/"
+  ]
+ }
+}

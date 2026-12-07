@@ -1,0 +1,140 @@
+{
+ "storage": [
+  {
+   "astId": 2481,
+   "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+   "label": "scopeToPool",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_mapping(t_uint256,t_contract(IPrivacyPool)4211)"
+  },
+  {
+   "astId": 2488,
+   "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+   "label": "assetConfig",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_mapping(t_contract(IERC20)1599,t_struct(AssetConfig)3778_storage)"
+  },
+  {
+   "astId": 2493,
+   "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+   "label": "associationSets",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_array(t_struct(AssociationSetData)3794_storage)dyn_storage"
+  }
+ ],
+ "types": {
+  "t_array(t_struct(AssociationSetData)3794_storage)dyn_storage": {
+   "base": "t_struct(AssociationSetData)3794_storage",
+   "encoding": "dynamic_array",
+   "label": "struct IEntrypoint.AssociationSetData[]",
+   "numberOfBytes": "32"
+  },
+  "t_contract(IERC20)1599": {
+   "encoding": "inplace",
+   "label": "contract IERC20",
+   "numberOfBytes": "20"
+  },
+  "t_contract(IPrivacyPool)4211": {
+   "encoding": "inplace",
+   "label": "contract IPrivacyPool",
+   "numberOfBytes": "20"
+  },
+  "t_mapping(t_contract(IERC20)1599,t_struct(AssetConfig)3778_storage)": {
+   "encoding": "mapping",
+   "key": "t_contract(IERC20)1599",
+   "label": "mapping(contract IERC20 => struct IEntrypoint.AssetConfig)",
+   "numberOfBytes": "32",
+   "value": "t_struct(AssetConfig)3778_storage"
+  },
+  "t_mapping(t_uint256,t_contract(IPrivacyPool)4211)": {
+   "encoding": "mapping",
+   "key": "t_uint256",
+   "label": "mapping(uint256 => contract IPrivacyPool)",
+   "numberOfBytes": "32",
+   "value": "t_contract(IPrivacyPool)4211"
+  },
+  "t_string_storage": {
+   "encoding": "bytes",
+   "label": "string",
+   "numberOfBytes": "32"
+  },
+  "t_struct(AssetConfig)3778_storage": {
+   "encoding": "inplace",
+   "label": "struct IEntrypoint.AssetConfig",
+   "members": [
+    {
+     "astId": 3771,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "pool",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_contract(IPrivacyPool)4211"
+    },
+    {
+     "astId": 3773,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "minimumDepositAmount",
+     "offset": 0,
+     "slot": "1",
+     "type": "t_uint256"
+    },
+    {
+     "astId": 3775,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "vettingFeeBPS",
+     "offset": 0,
+     "slot": "2",
+     "type": "t_uint256"
+    },
+    {
+     "astId": 3777,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "maxRelayFeeBPS",
+     "offset": 0,
+     "slot": "3",
+     "type": "t_uint256"
+    }
+   ],
+   "numberOfBytes": "128"
+  },
+  "t_struct(AssociationSetData)3794_storage": {
+   "encoding": "inplace",
+   "label": "struct IEntrypoint.AssociationSetData",
+   "members": [
+    {
+     "astId": 3789,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "root",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_uint256"
+    },
+    {
+     "astId": 3791,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "ipfsCID",
+     "offset": 0,
+     "slot": "1",
+     "type": "t_string_storage"
+    },
+    {
+     "astId": 3793,
+     "contract": "src/contracts/Entrypoint.sol:Entrypoint",
+     "label": "timestamp",
+     "offset": 0,
+     "slot": "2",
+     "type": "t_uint256"
+    }
+   ],
+   "numberOfBytes": "96"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  }
+ }
+}

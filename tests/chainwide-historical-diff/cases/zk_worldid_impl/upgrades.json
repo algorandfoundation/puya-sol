@@ -1,0 +1,499 @@
+{
+ "address": "0x163b09b4fe21177c455d850bd815b6d583732432",
+ "upgrades": [
+  {
+   "hash": "0xbc6dd9dd3571edc961320fe8ed9f582bfcabcee126ffd096f427ccd730700644",
+   "impl": "0x31b0e17db1d02b079177698df2ed7037fc1d0b2c",
+   "block": 17662099,
+   "txindex": 106,
+   "ts": 1688977931,
+   "dir": "upgrade_0",
+   "sender": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "init_calldata": [
+    "0x3659cfe600000000000000000000000031b0e17db1d02b079177698df2ed7037fc1d0b2c"
+   ],
+   "name": "WorldIDRouterImplV1",
+   "compiler_version": "0.8.19+commit.7dd6d404",
+   "abi": [
+    {
+     "inputs": [],
+     "stateMutability": "nonpayable",
+     "type": "constructor"
+    },
+    {
+     "inputs": [],
+     "name": "CannotRenounceOwnership",
+     "type": "error"
+    },
+    {
+     "inputs": [],
+     "name": "ExpiredRoot",
+     "type": "error"
+    },
+    {
+     "inputs": [],
+     "name": "GroupIsDisabled",
+     "type": "error"
+    },
+    {
+     "inputs": [],
+     "name": "ImplementationNotInitialized",
+     "type": "error"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      }
+     ],
+     "name": "NoSuchGroup",
+     "type": "error"
+    },
+    {
+     "inputs": [],
+     "name": "NonExistentRoot",
+     "type": "error"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": false,
+       "internalType": "address",
+       "name": "previousAdmin",
+       "type": "address"
+      },
+      {
+       "indexed": false,
+       "internalType": "address",
+       "name": "newAdmin",
+       "type": "address"
+      }
+     ],
+     "name": "AdminChanged",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "beacon",
+       "type": "address"
+      }
+     ],
+     "name": "BeaconUpgraded",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      },
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "identityManager",
+       "type": "address"
+      }
+     ],
+     "name": "GroupAdded",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      }
+     ],
+     "name": "GroupDisabled",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": false,
+       "internalType": "contract IWorldID",
+       "name": "initialGroupIdentityManager",
+       "type": "address"
+      }
+     ],
+     "name": "GroupIdentityManagerRouterImplInitialized",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      },
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "oldIdentityManager",
+       "type": "address"
+      },
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "newIdentityManager",
+       "type": "address"
+      }
+     ],
+     "name": "GroupUpdated",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": false,
+       "internalType": "uint8",
+       "name": "version",
+       "type": "uint8"
+      }
+     ],
+     "name": "Initialized",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "previousOwner",
+       "type": "address"
+      },
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "newOwner",
+       "type": "address"
+      }
+     ],
+     "name": "OwnershipTransferStarted",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "previousOwner",
+       "type": "address"
+      },
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "newOwner",
+       "type": "address"
+      }
+     ],
+     "name": "OwnershipTransferred",
+     "type": "event"
+    },
+    {
+     "anonymous": false,
+     "inputs": [
+      {
+       "indexed": true,
+       "internalType": "address",
+       "name": "implementation",
+       "type": "address"
+      }
+     ],
+     "name": "Upgraded",
+     "type": "event"
+    },
+    {
+     "inputs": [],
+     "name": "acceptOwnership",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "contract IWorldID",
+       "name": "groupIdentityManager",
+       "type": "address"
+      }
+     ],
+     "name": "addGroup",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      }
+     ],
+     "name": "disableGroup",
+     "outputs": [
+      {
+       "internalType": "contract IWorldID",
+       "name": "oldTarget",
+       "type": "address"
+      }
+     ],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [],
+     "name": "groupCount",
+     "outputs": [
+      {
+       "internalType": "uint256",
+       "name": "count",
+       "type": "uint256"
+      }
+     ],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "contract IWorldID",
+       "name": "initialGroupIdentityManager",
+       "type": "address"
+      }
+     ],
+     "name": "initialize",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [],
+     "name": "owner",
+     "outputs": [
+      {
+       "internalType": "address",
+       "name": "",
+       "type": "address"
+      }
+     ],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [],
+     "name": "pendingOwner",
+     "outputs": [
+      {
+       "internalType": "address",
+       "name": "",
+       "type": "address"
+      }
+     ],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [],
+     "name": "proxiableUUID",
+     "outputs": [
+      {
+       "internalType": "bytes32",
+       "name": "",
+       "type": "bytes32"
+      }
+     ],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [],
+     "name": "renounceOwnership",
+     "outputs": [],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "uint256",
+       "name": "groupNumber",
+       "type": "uint256"
+      }
+     ],
+     "name": "routeFor",
+     "outputs": [
+      {
+       "internalType": "contract IWorldID",
+       "name": "",
+       "type": "address"
+      }
+     ],
+     "stateMutability": "view",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "address",
+       "name": "newOwner",
+       "type": "address"
+      }
+     ],
+     "name": "transferOwnership",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      },
+      {
+       "internalType": "contract IWorldID",
+       "name": "newTargetAddress",
+       "type": "address"
+      }
+     ],
+     "name": "updateGroup",
+     "outputs": [
+      {
+       "internalType": "contract IWorldID",
+       "name": "oldTarget",
+       "type": "address"
+      }
+     ],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "address",
+       "name": "newImplementation",
+       "type": "address"
+      }
+     ],
+     "name": "upgradeTo",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "address",
+       "name": "newImplementation",
+       "type": "address"
+      },
+      {
+       "internalType": "bytes",
+       "name": "data",
+       "type": "bytes"
+      }
+     ],
+     "name": "upgradeToAndCall",
+     "outputs": [],
+     "stateMutability": "payable",
+     "type": "function"
+    },
+    {
+     "inputs": [
+      {
+       "internalType": "uint256",
+       "name": "root",
+       "type": "uint256"
+      },
+      {
+       "internalType": "uint256",
+       "name": "groupId",
+       "type": "uint256"
+      },
+      {
+       "internalType": "uint256",
+       "name": "signalHash",
+       "type": "uint256"
+      },
+      {
+       "internalType": "uint256",
+       "name": "nullifierHash",
+       "type": "uint256"
+      },
+      {
+       "internalType": "uint256",
+       "name": "externalNullifierHash",
+       "type": "uint256"
+      },
+      {
+       "internalType": "uint256[8]",
+       "name": "proof",
+       "type": "uint256[8]"
+      }
+     ],
+     "name": "verifyProof",
+     "outputs": [],
+     "stateMutability": "nonpayable",
+     "type": "function"
+    }
+   ],
+   "ctor_args_hex": "",
+   "multifile": {
+    "main": "src/WorldIDRouterImplV1.sol",
+    "files": [
+     "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/interfaces/draft-IERC1822Upgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/proxy/ERC1967/ERC1967UpgradeUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/proxy/beacon/IBeaconUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+     "lib/openzeppelin-contracts-upgradeable/contracts/utils/StorageSlotUpgradeable.sol",
+     "src/WorldIDRouterImplV1.sol",
+     "src/abstract/WorldIDImpl.sol",
+     "src/interfaces/IBaseWorldID.sol",
+     "src/interfaces/IWorldID.sol",
+     "src/interfaces/IWorldIDGroups.sol",
+     "src/utils/CheckInitialized.sol"
+    ],
+    "remappings": [
+     "@zk-kit/=lib/zk-kit/packages/",
+     "contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+     "ds-test/=lib/ds-test/src/",
+     "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+     "forge-std/=lib/forge-std/src/",
+     "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+     "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+     "openzeppelin/=lib/openzeppelin-contracts/contracts/",
+     "semaphore/=lib/semaphore/packages/contracts/contracts/",
+     "solmate/=lib/solmate/src/",
+     "zk-kit/=lib/zk-kit/"
+    ]
+   }
+  }
+ ]
+}

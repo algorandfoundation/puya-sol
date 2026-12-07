@@ -1,0 +1,165 @@
+{
+ "storage": [
+  {
+   "astId": 2412,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "locked",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_uint256"
+  },
+  {
+   "astId": 4116,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "admins",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_mapping(t_address,t_uint256)"
+  },
+  {
+   "astId": 4121,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "operators",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_mapping(t_address,t_uint256)"
+  },
+  {
+   "astId": 4484,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "paused",
+   "offset": 0,
+   "slot": "3",
+   "type": "t_bool"
+  },
+  {
+   "astId": 4430,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "nonces",
+   "offset": 0,
+   "slot": "4",
+   "type": "t_mapping(t_address,t_uint256)"
+  },
+  {
+   "astId": 4700,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "registry",
+   "offset": 0,
+   "slot": "5",
+   "type": "t_mapping(t_uint256,t_struct(OutcomeToken)4692_storage)"
+  },
+  {
+   "astId": 4543,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "proxyFactory",
+   "offset": 0,
+   "slot": "6",
+   "type": "t_address"
+  },
+  {
+   "astId": 4546,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "safeFactory",
+   "offset": 0,
+   "slot": "7",
+   "type": "t_address"
+  },
+  {
+   "astId": 5101,
+   "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+   "label": "orderStatus",
+   "offset": 0,
+   "slot": "8",
+   "type": "t_mapping(t_bytes32,t_struct(OrderStatus)3475_storage)"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_bool": {
+   "encoding": "inplace",
+   "label": "bool",
+   "numberOfBytes": "1"
+  },
+  "t_bytes32": {
+   "encoding": "inplace",
+   "label": "bytes32",
+   "numberOfBytes": "32"
+  },
+  "t_mapping(t_address,t_uint256)": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => uint256)",
+   "numberOfBytes": "32",
+   "value": "t_uint256"
+  },
+  "t_mapping(t_bytes32,t_struct(OrderStatus)3475_storage)": {
+   "encoding": "mapping",
+   "key": "t_bytes32",
+   "label": "mapping(bytes32 => struct OrderStatus)",
+   "numberOfBytes": "32",
+   "value": "t_struct(OrderStatus)3475_storage"
+  },
+  "t_mapping(t_uint256,t_struct(OutcomeToken)4692_storage)": {
+   "encoding": "mapping",
+   "key": "t_uint256",
+   "label": "mapping(uint256 => struct OutcomeToken)",
+   "numberOfBytes": "32",
+   "value": "t_struct(OutcomeToken)4692_storage"
+  },
+  "t_struct(OrderStatus)3475_storage": {
+   "encoding": "inplace",
+   "label": "struct OrderStatus",
+   "members": [
+    {
+     "astId": 3472,
+     "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+     "label": "isFilledOrCancelled",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_bool"
+    },
+    {
+     "astId": 3474,
+     "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+     "label": "remaining",
+     "offset": 0,
+     "slot": "1",
+     "type": "t_uint256"
+    }
+   ],
+   "numberOfBytes": "64"
+  },
+  "t_struct(OutcomeToken)4692_storage": {
+   "encoding": "inplace",
+   "label": "struct OutcomeToken",
+   "members": [
+    {
+     "astId": 4689,
+     "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+     "label": "complement",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_uint256"
+    },
+    {
+     "astId": 4691,
+     "contract": "src/exchange/CTFExchange.sol:CTFExchange",
+     "label": "conditionId",
+     "offset": 0,
+     "slot": "1",
+     "type": "t_bytes32"
+    }
+   ],
+   "numberOfBytes": "64"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  }
+ }
+}

@@ -1,0 +1,1021 @@
+{
+ "meta": {
+  "ctor_args": [
+   0,
+   {
+    "__addr__": 10004
+   },
+   8192,
+   0
+  ],
+  "dep_ctors": [],
+  "ctor_inputs": [
+   {
+    "internalType": "uint32",
+    "name": "_localDomain",
+    "type": "uint32"
+   },
+   {
+    "internalType": "address",
+    "name": "_attester",
+    "type": "address"
+   },
+   {
+    "internalType": "uint32",
+    "name": "_maxMessageBodySize",
+    "type": "uint32"
+   },
+   {
+    "internalType": "uint32",
+    "name": "_version",
+    "type": "uint32"
+   }
+  ],
+  "getters": [
+   {
+    "sig": "attesterManager()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getNumEnabledAttesters()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "localDomain()",
+    "outputs": [
+     {
+      "internalType": "uint32",
+      "name": "",
+      "type": "uint32"
+     }
+    ]
+   },
+   {
+    "sig": "maxMessageBodySize()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "nextAvailableNonce()",
+    "outputs": [
+     {
+      "internalType": "uint64",
+      "name": "",
+      "type": "uint64"
+     }
+    ]
+   },
+   {
+    "sig": "owner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "paused()",
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "sig": "pauser()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "pendingOwner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "rescuer()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "signatureThreshold()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "version()",
+    "outputs": [
+     {
+      "internalType": "uint32",
+      "name": "",
+      "type": "uint32"
+     }
+    ]
+   }
+  ],
+  "snapshot_at": [
+   11
+  ],
+  "probes": [
+   {
+    "sig": "getEnabledAttester(uint256)",
+    "args": [
+     2
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": 3
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "getEnabledAttester(uint256)",
+    "args": [
+     1
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3,
+    "from_event": true
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "10001"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 1,
+    "from_event": true
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "10002"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 2,
+    "from_event": true
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "10003"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4,
+    "from_event": true
+   },
+   {
+    "sig": "isEnabledAttester(address)",
+    "args": [
+     {
+      "__addr__": "0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5,
+    "from_event": true
+   }
+  ],
+  "fns": {
+   "acceptOwnership()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "attesterManager()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "disableAttester(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "attester",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "enableAttester(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newAttester",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "getEnabledAttester(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "index",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getNumEnabledAttesters()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "isEnabledAttester(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "attester",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "localDomain()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint32",
+      "name": "",
+      "type": "uint32"
+     }
+    ]
+   },
+   "maxMessageBodySize()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "nextAvailableNonce()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint64",
+      "name": "",
+      "type": "uint64"
+     }
+    ]
+   },
+   "owner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "pause()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "paused()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "pauser()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "pendingOwner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "receiveMessage(bytes,bytes)": {
+    "inputs": [
+     {
+      "internalType": "bytes",
+      "name": "message",
+      "type": "bytes"
+     },
+     {
+      "internalType": "bytes",
+      "name": "attestation",
+      "type": "bytes"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "success",
+      "type": "bool"
+     }
+    ]
+   },
+   "replaceMessage(bytes,bytes,bytes,bytes32)": {
+    "inputs": [
+     {
+      "internalType": "bytes",
+      "name": "originalMessage",
+      "type": "bytes"
+     },
+     {
+      "internalType": "bytes",
+      "name": "originalAttestation",
+      "type": "bytes"
+     },
+     {
+      "internalType": "bytes",
+      "name": "newMessageBody",
+      "type": "bytes"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "newDestinationCaller",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": []
+   },
+   "rescueERC20(address,address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "contract IERC20",
+      "name": "tokenContract",
+      "type": "address"
+     },
+     {
+      "internalType": "address",
+      "name": "to",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "amount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "rescuer()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "sendMessage(uint32,bytes32,bytes)": {
+    "inputs": [
+     {
+      "internalType": "uint32",
+      "name": "destinationDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "recipient",
+      "type": "bytes32"
+     },
+     {
+      "internalType": "bytes",
+      "name": "messageBody",
+      "type": "bytes"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint64",
+      "name": "",
+      "type": "uint64"
+     }
+    ]
+   },
+   "sendMessageWithCaller(uint32,bytes32,bytes32,bytes)": {
+    "inputs": [
+     {
+      "internalType": "uint32",
+      "name": "destinationDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "recipient",
+      "type": "bytes32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "destinationCaller",
+      "type": "bytes32"
+     },
+     {
+      "internalType": "bytes",
+      "name": "messageBody",
+      "type": "bytes"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint64",
+      "name": "",
+      "type": "uint64"
+     }
+    ]
+   },
+   "setMaxMessageBodySize(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "newMaxMessageBodySize",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "setSignatureThreshold(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "newSignatureThreshold",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "signatureThreshold()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "transferOwnership(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newOwner",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "unpause()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "updateAttesterManager(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newAttesterManager",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "updatePauser(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_newPauser",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "updateRescuer(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newRescuer",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "usedNonces(bytes32)": {
+    "inputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "version()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint32",
+      "name": "",
+      "type": "uint32"
+     }
+    ]
+   }
+  },
+  "n": 12
+ },
+ "calls": [
+  {
+   "i": 0,
+   "hash": "0x8d57978427620722de8b4668dd4cb0aea78b9c6a2d517b4ab8934f6530b67412",
+   "ts": 1677628271,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updatePauser(address)",
+   "args": [
+    {
+     "__addr__": 10000
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 1,
+   "hash": "0x11ad531804edc6d6d8e5655d09a32adbb5fab7aa1034da74c6409472e1902138",
+   "ts": 1677628283,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updateRescuer(address)",
+   "args": [
+    {
+     "__addr__": 10001
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 2,
+   "hash": "0x3b36bf8a22e677c99a21ee3bfe1bfe844a8463e253a4b90deb97b9bc1f56ad55",
+   "ts": 1677633515,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "enableAttester(address)",
+   "args": [
+    {
+     "__addr__": 10002
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 3,
+   "hash": "0x76197d00ecaf4aef1680b4f2ab391c19867ad4d44e50f37be258aea83936e63b",
+   "ts": 1677633515,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "setSignatureThreshold(uint256)",
+   "args": [
+    2
+   ],
+   "skip": null
+  },
+  {
+   "i": 4,
+   "hash": "0xb6b7b744348845f9b9a8c03b57b7240f919e0b3a17213bb66e03b5e1c9d9350d",
+   "ts": 1677633515,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updateAttesterManager(address)",
+   "args": [
+    {
+     "__addr__": 10003
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 5,
+   "hash": "0xb09fbec7a0f15c0acc6a71edf7628ee9d96cb0e16eba43ba893c4253d346e6cb",
+   "ts": 1680015287,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "transferOwnership(address)",
+   "args": [
+    {
+     "__addr__": 0
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 6,
+   "hash": "0x9d0a59f84d9c9263ab92242a7a1b904bb20dd6003da1a7baadb68e4512247e8d",
+   "ts": 1680036131,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "acceptOwnership()",
+   "args": [],
+   "skip": null
+  },
+  {
+   "i": 7,
+   "hash": "0x862a24a15d27833c6c8d24b645d5969f3843b3c96e8a8b135db1f3cec23b982a",
+   "ts": 1680894083,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "receiveMessage(bytes,bytes)",
+   "args": [
+    {
+     "__b__": "00000000000000010000000000000000000000000000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e0000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000027100000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47"
+    },
+    {
+     "__b__": "bc2c070f8494f6d558867b901170d54254b6a98837bf8bb34e4181425a1f1262716cb2e206167ef4d3c98ab8c067ea8d5f0d36f96bac144f4413cd257fa1e0ee1bbde5043211691af3cd47020f7cb3ccbd548ce9afcd2e27f78b3f1d62d9d1372b1d4d97d468f5f8e4324761f82af6bfa5e667eb66d8597f2437071b07ec3617d51b"
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 8,
+   "hash": "0xd2d72b0b0c9b05d7be7f3c986f57a84f0d1d104d86d5d52acdb7b387bf1952c5",
+   "ts": 1681901123,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "receiveMessage(bytes,bytes)",
+   "args": [
+    {
+     "__b__": "00000000000000010000000000000000000000010000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e000000000000000000000000725efda82634351deae8ca28f05df5a58938d5f600000000000000000000000000000000000000000000000000000000000000010000000000000000000000009744ae566c64b6b6f7f9a4dd50f7496df6fef990"
+    },
+    {
+     "__b__": "ec65a947a09f601c7f893925df854f5310ce66e82c83eb63a31bb13ee59f870e4fda82679ebc4ad6aaa37403bde0074b937e1b3667c47d998ff4fa272472fd1c1cfbd19e585e5a95d7f1e1920f3fe43bb59bf2b3b10b6bc76b8bd49744797961bf3c46cf65e1da4ebb25abeb42184e1b7a827672556f878c6ce90391a446d799411c"
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 9,
+   "hash": "0xb91d3ef89a90a126a49df76952c9b9dccbb2286a2f950a9d178e55e1d64a126a",
+   "ts": 1681983203,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 3
+   },
+   "sig": "receiveMessage(bytes,bytes)",
+   "args": [
+    {
+     "__b__": "00000000000000010000000000000000000000020000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e000000000000000000000000f7cb9e767247144d89bcf36614d56c33fd4db56200000000000000000000000000000000000000000000000000000000000000010000000000000000000000000bff79f395a73817df1d3c80d78bb3c57fbbc2ed"
+    },
+    {
+     "__b__": "6153bc9c154338db5ed946d942c648b9daa9483d50cb8427bb480658ab2a62d4509ec7e7cd280bd8c7862fe95b643d664e9b8f4fbad5274bb36908f891512dac1b82fb122009e5553ddce3129ffe5540e3c02035d171a93ae673ed6ecca396b64152ad0c1f84dd500a81f93b56907a0539b6d9885e414b7b4721f6df9d68c8baa61b"
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 10,
+   "hash": "0xcc1a6e1bb79c33f10cb0c04bcd73d3be31c252e74d9940c9be49b14c3e809e9e",
+   "ts": 1681991891,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 3
+   },
+   "sig": "receiveMessage(bytes,bytes)",
+   "args": [
+    {
+     "__b__": "00000000000000010000000000000000000000030000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e000000000000000000000000f7cb9e767247144d89bcf36614d56c33fd4db56200000000000000000000000000000000000000000000000000000000000000010000000000000000000000000bff79f395a73817df1d3c80d78bb3c57fbbc2ed"
+    },
+    {
+     "__b__": "d0d744a50f56bac46c200873974a5c9f860e501a79532e07ea5b6b27777a189a07060801110285934ececc2f26181a714e817cf4479ed8182d178d3f31dde4fc1c0f8bf94abfb0ff18d602b3b78a3961f8497e0c0b7aa64eabffc45ed61fa2bc0d1a6e339f42201a3aad95277750935b50e720b5a035d8b2aa927bc99229fb1fcd1c"
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 11,
+   "hash": "0x6907314c70fdda13d9e735a75d04c9df719e3f335fa88793063a9f256b80c529",
+   "ts": 1682407511,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "receiveMessage(bytes,bytes)",
+   "args": [
+    {
+     "__b__": "000000000000000100000000000000000000000e0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af3155000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e0000000000000000000000000195b198088e464103e3840f52a1fa9ea81de84b00000000000000000000000000000000000000000000000000000000000000010000000000000000000000009744ae566c64b6b6f7f9a4dd50f7496df6fef990"
+    },
+    {
+     "__b__": "e82123eb9f04edeb65bfa391bc3655229133c18c8c12e1523a3042eb294f43700f7a64d858ae683c612d8556b80ecd0a9515b43783f9df3a95d9928600bd2f9b1bcf3cfd52c87d194925da32039a2c07829fb3dcefedf9359f1bb5a49d5c1ba3b7454efce4f4149216c93b73422496b13ff6ea2d35b09a8494cbdeecb761c9c86a1b"
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  }
+ ]
+}

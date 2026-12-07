@@ -1,0 +1,764 @@
+{
+ "meta": {
+  "ctor_args": [],
+  "dep_ctors": [],
+  "ctor_inputs": [],
+  "getters": [
+   {
+    "sig": "groupCount()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "count",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "owner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "pendingOwner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "proxiableUUID()",
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   }
+  ],
+  "snapshot_at": [
+   8
+  ],
+  "probes": [
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     1
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     306944577707480548205141373204555581423479880310511826685878021116594091199
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     376905414767926323894126388572643288075880417613556195901654821703996561512
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     432941084476078871223496996803222378591307255616754031999687057624451060650
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     827670353250561109379943851927548564059009289444729017498898104484128035372
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     1551221877948942142222695885835353601841600915246448991494230396373142101949
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     1966261502906605918039350207199118366880647997820265209363625535377845193957
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     3589596459736728766186187348453317089425065279829748673534379605493802417166
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     4288703172376329799236302187649815382096347756863979970686628998277722397917
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     4516882923793276644344101473643138315575334990261357120104126343109611071221
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     5168340939527594755753092931120360956415501044041129588760674598282002102499
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     9101435395630357346371078874533699942658387193144093234094358322072739114759
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     11323168753591377379360969303829077771434952582848201315725174820289799132185
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     13160348926550504595676601129358716714989884794442750687369896436373637130356
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     14181883012012330901543838041232863960544196102495599589787365795280476862760
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     15079175753265011128700287402947911634426689609495589962674789936905558964464
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     15194286380406453143925519863928352927005584003279701538604102702328689590719
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     16084240343991986053629887133237841725900568455828600272253673412904017593218
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     16345248672014511627640425791572560870298042932281318631153981189463871247024
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     16385461913276845341630876056157291659051102822994231611374406210999414760339
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     17091295783970788452253783475963328805548520341610556736854326541966392836976
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     17404919522806508512968595540598100641870788071939699809681606105481264075438
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     19712042974173761645424291807608084504499233044618834200544418651864382145807
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "routeFor(uint256)",
+    "args": [
+     21701553937676604785802397318714955762427056975780279410523790298841041696516
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   }
+  ],
+  "fns": {
+   "acceptOwnership()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "addGroup(address)": {
+    "inputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "groupIdentityManager",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "disableGroup(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "groupId",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "oldTarget",
+      "type": "address"
+     }
+    ]
+   },
+   "groupCount()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "count",
+      "type": "uint256"
+     }
+    ]
+   },
+   "initialize(address)": {
+    "inputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "initialGroupIdentityManager",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "owner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "pendingOwner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "proxiableUUID()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "renounceOwnership()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "routeFor(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "groupNumber",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "transferOwnership(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newOwner",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "updateGroup(uint256,address)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "groupId",
+      "type": "uint256"
+     },
+     {
+      "internalType": "contract IWorldID",
+      "name": "newTargetAddress",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract IWorldID",
+      "name": "oldTarget",
+      "type": "address"
+     }
+    ]
+   },
+   "upgradeTo(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newImplementation",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "upgradeToAndCall(address,bytes)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newImplementation",
+      "type": "address"
+     },
+     {
+      "internalType": "bytes",
+      "name": "data",
+      "type": "bytes"
+     }
+    ],
+    "outputs": []
+   },
+   "verifyProof(uint256,uint256,uint256,uint256,uint256,uint256[8])": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "groupId",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "root",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "signalHash",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "nullifierHash",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "externalNullifierHash",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256[8]",
+      "name": "proof",
+      "type": "uint256[8]"
+     }
+    ],
+    "outputs": []
+   }
+  },
+  "n": 9
+ },
+ "calls": [
+  {
+   "i": 0,
+   "hash": "0xe9a04219f30615a95b77bcb3a04e3d62ad456573302a541bc3a5086be55dc9d6#proxy-constructor-initializer",
+   "ts": 1688036939,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "initialize(address)",
+   "args": [
+    {
+     "__addr__": 10000
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 1,
+   "hash": "0x6530c1d8a19f8d089d082a0036de853a10c1051c7b1e342c28063372152b4c70",
+   "ts": 1688036963,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addGroup(address)",
+   "args": [
+    {
+     "__addr__": 10001
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 2,
+   "hash": "0x471bc755f597bae6ded539d1d070b76c24a7522b4d1ebd5a84bc9c3516c6ac96",
+   "ts": 1688671295,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updateGroup(uint256,address)",
+   "args": [
+    1,
+    {
+     "__addr__": 10002
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 3,
+   "hash": "0xbc6dd9dd3571edc961320fe8ed9f582bfcabcee126ffd096f427ccd730700644",
+   "ts": 1688977931,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "upgradeTo(address)",
+   "args": [
+    {
+     "__addr__": 10003
+    }
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 4,
+   "hash": "0xc444715b8ada761c84dd468bddc5958edb24f1b819b1503c21c6933ddb52064a",
+   "ts": 1727900555,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addGroup(address)",
+   "args": [
+    {
+     "__addr__": 10004
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 5,
+   "hash": "0xd8736e46343ae4a9a67093850d2f17ed4bd2b99343f53f21577287f43cd16c1e",
+   "ts": 1728919607,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addGroup(address)",
+   "args": [
+    {
+     "__addr__": 10005
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 6,
+   "hash": "0xa394b8b96ea1a2dda01f259c93d864112915b5bd91b6d236c2c4c22de4cb2392",
+   "ts": 1735729643,
+   "hist_ok": false,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "verifyProof(uint256,uint256,uint256,uint256,uint256,uint256[8])",
+   "args": [
+    13160348926550504595676601129358716714989884794442750687369896436373637130356,
+    1,
+    432941084476078871223496996803222378591307255616754031999687057624451060650,
+    4288703172376329799236302187649815382096347756863979970686628998277722397917,
+    376905414767926323894126388572643288075880417613556195901654821703996561512,
+    [
+     5168340939527594755753092931120360956415501044041129588760674598282002102499,
+     15194286380406453143925519863928352927005584003279701538604102702328689590719,
+     1551221877948942142222695885835353601841600915246448991494230396373142101949,
+     3589596459736728766186187348453317089425065279829748673534379605493802417166,
+     19712042974173761645424291807608084504499233044618834200544418651864382145807,
+     16084240343991986053629887133237841725900568455828600272253673412904017593218,
+     17091295783970788452253783475963328805548520341610556736854326541966392836976,
+     14181883012012330901543838041232863960544196102495599589787365795280476862760
+    ]
+   ],
+   "skip": null
+  },
+  {
+   "i": 7,
+   "hash": "0x089f10b54c477ade031fb38e8b46de1c27e6aa1ded3efb85e1cdf965cd9b2278",
+   "ts": 1735731395,
+   "hist_ok": false,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "verifyProof(uint256,uint256,uint256,uint256,uint256,uint256[8])",
+   "args": [
+    9101435395630357346371078874533699942658387193144093234094358322072739114759,
+    1,
+    432941084476078871223496996803222378591307255616754031999687057624451060650,
+    17404919522806508512968595540598100641870788071939699809681606105481264075438,
+    306944577707480548205141373204555581423479880310511826685878021116594091199,
+    [
+     4516882923793276644344101473643138315575334990261357120104126343109611071221,
+     21701553937676604785802397318714955762427056975780279410523790298841041696516,
+     11323168753591377379360969303829077771434952582848201315725174820289799132185,
+     827670353250561109379943851927548564059009289444729017498898104484128035372,
+     16385461913276845341630876056157291659051102822994231611374406210999414760339,
+     15079175753265011128700287402947911634426689609495589962674789936905558964464,
+     16345248672014511627640425791572560870298042932281318631153981189463871247024,
+     1966261502906605918039350207199118366880647997820265209363625535377845193957
+    ]
+   ],
+   "skip": null
+  },
+  {
+   "i": 8,
+   "hash": "0xfae96edc81b79e38396fdfe6a2313ae420d1a7379494461fd4107632e739214e",
+   "ts": 1742902199,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "transferOwnership(address)",
+   "args": [
+    {
+     "__addr__": 10006
+    }
+   ],
+   "skip": null
+  }
+ ]
+}

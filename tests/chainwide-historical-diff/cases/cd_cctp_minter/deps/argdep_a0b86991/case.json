@@ -1,0 +1,117 @@
+{
+ "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+ "name": "StubERC20",
+ "compiler_version": "0.8.x",
+ "abi": [
+  {
+   "type": "constructor",
+   "inputs": []
+  },
+  {
+   "type": "function",
+   "name": "__load",
+   "inputs": [
+    {
+     "type": "bytes32[]",
+     "name": "w"
+    },
+    {
+     "type": "uint256[]",
+     "name": "lens"
+    }
+   ],
+   "outputs": [],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "__seek",
+   "inputs": [
+    {
+     "type": "uint256",
+     "name": "k"
+    }
+   ],
+   "outputs": [],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "decimals",
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "uint8",
+     "name": ""
+    }
+   ],
+   "stateMutability": "view"
+  },
+  {
+   "type": "function",
+   "name": "approve",
+   "inputs": [
+    {
+     "type": "address",
+     "name": "s"
+    },
+    {
+     "type": "uint256",
+     "name": "v"
+    }
+   ],
+   "outputs": [
+    {
+     "type": "bool",
+     "name": ""
+    }
+   ],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "setApprovalForAll",
+   "inputs": [
+    {
+     "type": "address",
+     "name": "op"
+    },
+    {
+     "type": "bool",
+     "name": "ok"
+    }
+   ],
+   "outputs": [],
+   "stateMutability": "nonpayable"
+  },
+  {
+   "type": "function",
+   "name": "mint",
+   "inputs": [
+    {
+     "type": "address",
+     "name": "to"
+    },
+    {
+     "type": "uint256",
+     "name": "value"
+    }
+   ],
+   "outputs": [
+    {
+     "type": "bool",
+     "name": ""
+    }
+   ],
+   "stateMutability": "nonpayable"
+  }
+ ],
+ "ctor_args_hex": "",
+ "ctor_deps": [],
+ "stub": true,
+ "stub_for": {
+  "name": "USDC",
+  "symbol": "USDC",
+  "decimals": 6
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "address": "0x6a87efd4e6b2db1ed73129a8b9c51aaa583d49e3",
+ "name": "SP1Verifier",
+ "compiler_version": "0.8.20+commit.a1b79de6",
+ "abi": [
+  {
+   "inputs": [],
+   "name": "InvalidProof",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "ProofInvalid",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "PublicInputNotInField",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes4",
+     "name": "received",
+     "type": "bytes4"
+    },
+    {
+     "internalType": "bytes4",
+     "name": "expected",
+     "type": "bytes4"
+    }
+   ],
+   "name": "WrongVerifierSelector",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "VERIFIER_HASH",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "VERSION",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "",
+     "type": "string"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256[8]",
+     "name": "proof",
+     "type": "uint256[8]"
+    },
+    {
+     "internalType": "uint256[2]",
+     "name": "input",
+     "type": "uint256[2]"
+    }
+   ],
+   "name": "Verify",
+   "outputs": [],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256[8]",
+     "name": "proof",
+     "type": "uint256[8]"
+    }
+   ],
+   "name": "compressProof",
+   "outputs": [
+    {
+     "internalType": "uint256[4]",
+     "name": "compressed",
+     "type": "uint256[4]"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes",
+     "name": "publicValues",
+     "type": "bytes"
+    }
+   ],
+   "name": "hashPublicValues",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256[4]",
+     "name": "compressedProof",
+     "type": "uint256[4]"
+    },
+    {
+     "internalType": "uint256[2]",
+     "name": "input",
+     "type": "uint256[2]"
+    }
+   ],
+   "name": "verifyCompressedProof",
+   "outputs": [],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "programVKey",
+     "type": "bytes32"
+    },
+    {
+     "internalType": "bytes",
+     "name": "publicValues",
+     "type": "bytes"
+    },
+    {
+     "internalType": "bytes",
+     "name": "proofBytes",
+     "type": "bytes"
+    }
+   ],
+   "name": "verifyProof",
+   "outputs": [],
+   "stateMutability": "view",
+   "type": "function"
+  }
+ ],
+ "solc_settings": {
+  "evmVersion": "paris",
+  "libraries": {},
+  "metadata": {
+   "bytecodeHash": "ipfs"
+  },
+  "optimizer": {
+   "enabled": true,
+   "runs": 200
+  },
+  "remappings": [
+   ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+   ":ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+   ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+   ":forge-std/=lib/forge-std/src/",
+   ":openzeppelin-contracts/=lib/openzeppelin-contracts/"
+  ]
+ },
+ "ctor_args_hex": "",
+ "ctor_deps": [],
+ "multifile": {
+  "main": "src/v3.0.0/SP1VerifierGroth16.sol",
+  "files": [
+   "src/ISP1Verifier.sol",
+   "src/v3.0.0/Groth16Verifier.sol",
+   "src/v3.0.0/SP1VerifierGroth16.sol"
+  ],
+  "remappings": [
+   "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+   "ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+   "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+   "forge-std/=lib/forge-std/src/",
+   "openzeppelin-contracts/=lib/openzeppelin-contracts/"
+  ]
+ }
+}

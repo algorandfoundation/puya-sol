@@ -1,0 +1,12 @@
+{
+ "creator": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
+ "senders": {
+  "0xded0000e32f8f40414d3ab3a830f735a3553e18e": 0,
+  "0xc3dad7baee0b285a7fba6104a264aca16594aad8": 1
+ },
+ "args": {
+  "0xe780809121774d06ad9b0eeec620ff4b3913ced1": 10000,
+  "0xcafef00d348adbd57c37d1b77e0619c6244c6878": 10001
+ },
+ "deps": {}
+}

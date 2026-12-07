@@ -1,0 +1,10 @@
+{
+ "creator": "0x4df6f457ae69c9310fa34c4b64f15582ea6e1fc8",
+ "senders": {
+  "0x3f86c3a4d4857a6f92999f214e2ed3ae7bb852c1": 0
+ },
+ "args": {
+  "0x2ef848af24eb23e8ea67184b6391b0c5a1775ed5": 10000
+ },
+ "deps": {}
+}

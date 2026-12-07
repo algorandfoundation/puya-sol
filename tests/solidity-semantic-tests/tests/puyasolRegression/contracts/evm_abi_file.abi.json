@@ -1,0 +1,494 @@
+{
+ "AbiBase": [
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "code",
+     "type": "uint256"
+    },
+    {
+     "internalType": "string",
+     "name": "reason",
+     "type": "string"
+    }
+   ],
+   "name": "Refused",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "slot",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "value",
+     "type": "uint256"
+    }
+   ],
+   "name": "Stored",
+   "type": "event"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "value",
+     "type": "uint256"
+    }
+   ],
+   "name": "store",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "stored",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  }
+ ],
+ "AbiShapes": [
+  {
+   "inputs": [
+    {
+     "internalType": "bytes32",
+     "name": "seed",
+     "type": "bytes32"
+    },
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "internalType": "struct AbiShapes.Point",
+     "name": "origin",
+     "type": "tuple"
+    }
+   ],
+   "stateMutability": "payable",
+   "type": "constructor"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "code",
+     "type": "uint256"
+    },
+    {
+     "internalType": "string",
+     "name": "reason",
+     "type": "string"
+    }
+   ],
+   "name": "Refused",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "slot",
+     "type": "uint256"
+    },
+    {
+     "indexed": false,
+     "internalType": "uint256",
+     "name": "value",
+     "type": "uint256"
+    }
+   ],
+   "name": "Stored",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "string",
+     "name": "label",
+     "type": "string"
+    },
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "indexed": false,
+     "internalType": "struct AbiShapes.Point",
+     "name": "last",
+     "type": "tuple"
+    }
+   ],
+   "name": "Walked",
+   "type": "event"
+  },
+  {
+   "stateMutability": "payable",
+   "type": "fallback"
+  },
+  {
+   "inputs": [],
+   "name": "SEED",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "a",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "b",
+     "type": "uint256"
+    }
+   ],
+   "name": "add",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "internalType": "struct AbiShapes.Point",
+     "name": "a",
+     "type": "tuple"
+    },
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "internalType": "struct AbiShapes.Point",
+     "name": "b",
+     "type": "tuple"
+    }
+   ],
+   "name": "add",
+   "outputs": [
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "internalType": "struct AbiShapes.Point",
+     "name": "sum",
+     "type": "tuple"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "components": [
+      {
+       "internalType": "string",
+       "name": "label",
+       "type": "string"
+      },
+      {
+       "components": [
+        {
+         "internalType": "int64",
+         "name": "x",
+         "type": "int64"
+        },
+        {
+         "internalType": "int64",
+         "name": "y",
+         "type": "int64"
+        }
+       ],
+       "internalType": "struct AbiShapes.Point[]",
+       "name": "points",
+       "type": "tuple[]"
+      }
+     ],
+     "internalType": "struct AbiShapes.Path",
+     "name": "path",
+     "type": "tuple"
+    }
+   ],
+   "name": "describe",
+   "outputs": [
+    {
+     "internalType": "string",
+     "name": "label",
+     "type": "string"
+    },
+    {
+     "internalType": "uint256",
+     "name": "count",
+     "type": "uint256"
+    },
+    {
+     "components": [
+      {
+       "internalType": "int64",
+       "name": "x",
+       "type": "int64"
+      },
+      {
+       "internalType": "int64",
+       "name": "y",
+       "type": "int64"
+      }
+     ],
+     "internalType": "struct AbiShapes.Point",
+     "name": "last",
+     "type": "tuple"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "bytes",
+     "name": "data",
+     "type": "bytes"
+    },
+    {
+     "internalType": "uint8[3]",
+     "name": "triple",
+     "type": "uint8[3]"
+    },
+    {
+     "internalType": "contract IThing",
+     "name": "thing",
+     "type": "address"
+    }
+   ],
+   "name": "echo",
+   "outputs": [
+    {
+     "internalType": "bytes",
+     "name": "",
+     "type": "bytes"
+    },
+    {
+     "internalType": "uint8[3]",
+     "name": "",
+     "type": "uint8[3]"
+    },
+    {
+     "internalType": "contract IThing",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "code",
+     "type": "uint256"
+    }
+   ],
+   "name": "fail",
+   "outputs": [],
+   "stateMutability": "pure",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    },
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "name": "grid",
+   "outputs": [
+    {
+     "internalType": "int64",
+     "name": "x",
+     "type": "int64"
+    },
+    {
+     "internalType": "int64",
+     "name": "y",
+     "type": "int64"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "mode",
+   "outputs": [
+    {
+     "internalType": "enum AbiShapes.Mode",
+     "name": "",
+     "type": "uint8"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "enum AbiShapes.Mode",
+     "name": "next",
+     "type": "uint8"
+    }
+   ],
+   "name": "setMode",
+   "outputs": [
+    {
+     "internalType": "enum AbiShapes.Mode",
+     "name": "previous",
+     "type": "uint8"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "value",
+     "type": "uint256"
+    }
+   ],
+   "name": "store",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "stored",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "",
+     "type": "uint256"
+    }
+   ],
+   "name": "trail",
+   "outputs": [
+    {
+     "internalType": "int64",
+     "name": "x",
+     "type": "int64"
+    },
+    {
+     "internalType": "int64",
+     "name": "y",
+     "type": "int64"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "stateMutability": "payable",
+   "type": "receive"
+  }
+ ]
+}

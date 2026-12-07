@@ -1,0 +1,7137 @@
+{
+ "meta": {
+  "ctor_args": [
+   {
+    "__dep__": "0x2791bca1f2de4661ed88a30c99a7a9449aa84174"
+   },
+   {
+    "__dep__": "0x4d97dcd97ec945f40cf65f87097ace5ea0476045"
+   },
+   {
+    "__dep__": "0xab45c5a4b0c941a2f231c04c3f49182e1a254052"
+   },
+   {
+    "__dep__": "0xaacfeea03eb1561c4e67d661e40682bd20e3541b"
+   }
+  ],
+  "dep_ctors": [
+   {
+    "addr": "0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
+    "dir": "deps/dep_2791bca1",
+    "name": "StubERC20",
+    "args": []
+   },
+   {
+    "addr": "0xaacfeea03eb1561c4e67d661e40682bd20e3541b",
+    "dir": "deps/dep_aacfeea0",
+    "name": "StubERC20",
+    "args": []
+   },
+   {
+    "addr": "0xab45c5a4b0c941a2f231c04c3f49182e1a254052",
+    "dir": "deps/dep_ab45c5a4",
+    "name": "StubERC20",
+    "args": []
+   },
+   {
+    "addr": "0x4d97dcd97ec945f40cf65f87097ace5ea0476045",
+    "dir": "deps/dep_4d97dcd9",
+    "name": "StubERC20",
+    "args": []
+   }
+  ],
+  "ctor_inputs": [
+   {
+    "internalType": "address",
+    "name": "_collateral",
+    "type": "address"
+   },
+   {
+    "internalType": "address",
+    "name": "_ctf",
+    "type": "address"
+   },
+   {
+    "internalType": "address",
+    "name": "_proxyFactory",
+    "type": "address"
+   },
+   {
+    "internalType": "address",
+    "name": "_safeFactory",
+    "type": "address"
+   }
+  ],
+  "getters": [
+   {
+    "sig": "domainSeparator()",
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   {
+    "sig": "getCollateral()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getCtf()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getMaxFeeRate()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "getPolyProxyFactoryImplementation()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getProxyFactory()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getSafeFactory()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "getSafeFactoryImplementation()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "parentCollectionId()",
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   {
+    "sig": "paused()",
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "sig": "proxyFactory()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "safeFactory()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   }
+  ],
+  "snapshot_at": [
+   7
+  ],
+  "probes": [
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     136363
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     2769999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     2770000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     9999995
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     10000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     11159999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     11160000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     11250000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     11363636
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     12000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     24000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     28823529
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     29999999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     30000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     39567272
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     43396666
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     46166600
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     50727200
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     58823500
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     300000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     470000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     500000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     539000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     1100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     3551878200
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     4553690000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     4700000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     5000000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     142134309414
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getComplement(uint256)",
+    "args": [
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     136363
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     2769999
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     2770000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     9999995
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     10000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     11159999
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     11160000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     11250000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     11363636
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     12000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     24000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     28823529
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     29999999
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     30000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     39567272
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     43396666
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     46166600
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     50727200
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     58823500
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     300000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     470000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     500000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     539000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     1100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     3551878200
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     4553690000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     4700000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     5000000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     142134309414
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getConditionId(uint256)",
+    "args": [
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      189836423754,
+      {
+       "__addr__": 10001
+      },
+      {
+       "__addr__": 10002
+      },
+      {
+       "__addr__": "Z"
+      },
+      65818619657568813474341868652308942079804919287380422192892211131408793125422,
+      10000000,
+      11363636,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "a5bac35c46d61a41a867862b6d1d924f04bfef594060f3fbc6c7fef23ef535dc3cb1bc64d28d8b317ea0b18c6c4a3a474fa352bcdf1aeba892b65185ed6c613b1b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      190427885535,
+      {
+       "__addr__": 10003
+      },
+      {
+       "__addr__": 10004
+      },
+      {
+       "__addr__": "Z"
+      },
+      65818619657568813474341868652308942079804919287380422192892211131408793125422,
+      30000000,
+      24000000,
+      0,
+      0,
+      0,
+      1,
+      2,
+      {
+       "__b__": "c2c940fe0255d8330f76d693f67e666e90be6f3cbbe522590184cebbd1f8fced743528494e536ce40c2a4408baff4fd2afe461fe4f0c9c00bb0244d7a55f6eff1b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      518620266549,
+      {
+       "__addr__": 10005
+      },
+      {
+       "__addr__": 10006
+      },
+      {
+       "__addr__": "Z"
+      },
+      7499310772839000939827460818108209122328490677343888452292252718053799772723,
+      12000000,
+      100000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "19d9e0df938ba369702cf3853aa288c74ed0d3966ba694bee19dfc5e57b2221d545a1622a1bfffdc0bd2498c622888692c31d03557a51212e5f1ff0f2f8f7c7c1c"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      142134309414,
+      {
+       "__addr__": 10007
+      },
+      {
+       "__addr__": 10008
+      },
+      {
+       "__addr__": "Z"
+      },
+      80842897032421863068904294259184211620480611515975055424063236856134499439265,
+      11160000,
+      50727200,
+      0,
+      0,
+      0,
+      0,
+      1,
+      {
+       "__b__": "f2815ae1c6ef285fdee57e663d93f8211246c31d6ccadff789be93ac5e02787657cab88c4c481652dadee09e3d2ba10dfebd4d35320f18aac6b3e59722027d671b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      1591418015509,
+      {
+       "__addr__": 10009
+      },
+      {
+       "__addr__": 10010
+      },
+      {
+       "__addr__": "Z"
+      },
+      35135409348165296533425769152169889177123033197141413836854440313087551126988,
+      3551878200,
+      4553690000,
+      0,
+      0,
+      0,
+      0,
+      1,
+      {
+       "__b__": "85eb2849685ff2be95730379edd2d50ca665ca2bb4376d1140c0fce5bf32977c2561a616db2ef1f020e6a2c1d8cc331a62931599f81c8926e671a14bcb022dd61b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      1092525227351,
+      {
+       "__addr__": 10011
+      },
+      {
+       "__addr__": 10012
+      },
+      {
+       "__addr__": "Z"
+      },
+      9002767896513307433373760038953934858769604991808707205317638291339294953989,
+      2770000,
+      46166600,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "9f00f8f812c0a399758a82184aadcd7de1ccc4b34d1c554d86c3e0c8f65e2a60235c14e709a07fa9a1c7228659dd0047ae9b7f290f5ced95b92e4f23e2800e611b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      515100562771,
+      {
+       "__addr__": 10013
+      },
+      {
+       "__addr__": 10014
+      },
+      {
+       "__addr__": "Z"
+      },
+      40526823457244896112861646472576725802005102379004751361133752242752737276689,
+      470000000,
+      500000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "e248199197faa594de74c0804188bd0827541fcb102c13542b98b1ecf2ce24d3577b0f00c8d2819ae0fd79bdde23be744c478ca6097f3abbeda2d27d2630a4ec1b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      552188295202,
+      {
+       "__addr__": 10015
+      },
+      {
+       "__addr__": 10016
+      },
+      {
+       "__addr__": "Z"
+      },
+      26123139076199609978522847027495726840275308007885498317455055187418797035383,
+      30000000,
+      58823500,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "898099e1e86c099e2cac98e74b8aeef5f2d3d9d1de73919e82a1dcf3b207b52d2b6f1560d1193b16397239584b016bd7bacba05c63644d8a3b910dbc6a7e64101b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      1020804658395,
+      {
+       "__addr__": 10017
+      },
+      {
+       "__addr__": 10018
+      },
+      {
+       "__addr__": "Z"
+      },
+      101816010996196886619009744418883592340857425486409910131450672434879405150269,
+      539000000,
+      1100000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "0913d9e8ea4af246ff387af68c4862f05e9f971850c279e1ad65ef683d2bb5d5158859ff0025fb58edd6785ca7b2625d4b336c4ee860328d0f8bd0a5495bc7981c"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      1000754720769,
+      {
+       "__addr__": 10019
+      },
+      {
+       "__addr__": 10020
+      },
+      {
+       "__addr__": "Z"
+      },
+      82605074636298019650875866528882317585922531397163514824755769999593709272661,
+      4700000000,
+      5000000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "9fcedeca5af95741b455dc10110cc59ffab0338a31f88e1715a1277ffa79d82b012acf00e8a31c2a75023159df24fb1ab3910918563132fce5200922a078ec391c"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))",
+    "args": [
+     [
+      880705432498,
+      {
+       "__addr__": 10019
+      },
+      {
+       "__addr__": 10020
+      },
+      {
+       "__addr__": "Z"
+      },
+      54663117294022528385601661991520131323669248856526706218963217967937304019396,
+      300000000,
+      5000000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "fedc9ba6772c8a9962668b01a9e01edf03b701a87b3e2db3d2f3b340891f559e2ae1d0ad27c51dc87a3d5b75eab76bca347c970d6ef7d791476ba5e33135fb081b"
+      }
+     ]
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     65818619657568813474341868652308942079804919287380422192892211131408793125422
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     10000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     11363636
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     190427885535
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     30000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     24000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     518620266549
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     7499310772839000939827460818108209122328490677343888452292252718053799772723
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     12000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     9999995
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     11250000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 0
+     },
+     136363
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     65818619657568813474341868652308942079804919287380422192892211131408793125422
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     10000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     11363636
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     190427885535
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     30000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     24000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     518620266549
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     7499310772839000939827460818108209122328490677343888452292252718053799772723
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     12000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     9999995
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     11250000
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10001
+     },
+     136363
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10002
+     },
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "isValidNonce(address,uint256)",
+    "args": [
+     {
+      "__addr__": 10002
+     },
+     65818619657568813474341868652308942079804919287380422192892211131408793125422
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": "Z"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10004
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10005
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10006
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10007
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10008
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10009
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10010
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10011
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10012
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10013
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10014
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10015
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10016
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10017
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10018
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10019
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": 10020
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     136363
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     2769999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     2770000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     9999995
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     10000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     11159999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     11160000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     11250000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     11363636
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     12000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     24000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     28823529
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     29999999
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     30000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     39567272
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     43396666
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     46166600
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     50727200
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     58823500
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     300000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     470000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     500000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     539000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     1100000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     3551878200
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     4553690000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     4700000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     5000000000
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     142134309414
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "registry(uint256)",
+    "args": [
+     189836423754
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "admins(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "getPolyProxyWalletAddress(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "getSafeAddress(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "isAdmin(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "isOperator(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "nonces(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "operators(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   }
+  ],
+  "fns": {
+   "addAdmin(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "admin_",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "addOperator(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "operator_",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "admins(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "cancelOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "order",
+      "type": "tuple"
+     }
+    ],
+    "outputs": []
+   },
+   "cancelOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[])": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order[]",
+      "name": "orders",
+      "type": "tuple[]"
+     }
+    ],
+    "outputs": []
+   },
+   "domainSeparator()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "fillOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),uint256)": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "order",
+      "type": "tuple"
+     },
+     {
+      "internalType": "uint256",
+      "name": "fillAmount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "fillOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256[])": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order[]",
+      "name": "orders",
+      "type": "tuple[]"
+     },
+     {
+      "internalType": "uint256[]",
+      "name": "fillAmounts",
+      "type": "uint256[]"
+     }
+    ],
+    "outputs": []
+   },
+   "getCollateral()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getComplement(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "token",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "getConditionId(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "token",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "getCtf()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getMaxFeeRate()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "getOrderStatus(bytes32)": {
+    "inputs": [
+     {
+      "internalType": "bytes32",
+      "name": "orderHash",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": [
+     {
+      "components": [
+       {
+        "internalType": "bool",
+        "name": "isFilledOrCancelled",
+        "type": "bool"
+       },
+       {
+        "internalType": "uint256",
+        "name": "remaining",
+        "type": "uint256"
+       }
+      ],
+      "internalType": "struct OrderStatus",
+      "name": "",
+      "type": "tuple"
+     }
+    ]
+   },
+   "getPolyProxyFactoryImplementation()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getPolyProxyWalletAddress(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_addr",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getProxyFactory()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getSafeAddress(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_addr",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getSafeFactory()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "getSafeFactoryImplementation()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "hashOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "order",
+      "type": "tuple"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "incrementNonce()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "isAdmin(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "usr",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "isOperator(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "usr",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "isValidNonce(address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "usr",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "nonce",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "takerOrder",
+      "type": "tuple"
+     },
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order[]",
+      "name": "makerOrders",
+      "type": "tuple[]"
+     },
+     {
+      "internalType": "uint256",
+      "name": "takerFillAmount",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256[]",
+      "name": "makerFillAmounts",
+      "type": "uint256[]"
+     }
+    ],
+    "outputs": []
+   },
+   "nonces(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "onERC1155BatchReceived(address,address,uint256[],uint256[],bytes)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     },
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256[]",
+      "name": "",
+      "type": "uint256[]"
+     },
+     {
+      "internalType": "uint256[]",
+      "name": "",
+      "type": "uint256[]"
+     },
+     {
+      "internalType": "bytes",
+      "name": "",
+      "type": "bytes"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes4",
+      "name": "",
+      "type": "bytes4"
+     }
+    ]
+   },
+   "onERC1155Received(address,address,uint256,uint256,bytes)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     },
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes",
+      "name": "",
+      "type": "bytes"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bytes4",
+      "name": "",
+      "type": "bytes4"
+     }
+    ]
+   },
+   "operators(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "orderStatus(bytes32)": {
+    "inputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "isFilledOrCancelled",
+      "type": "bool"
+     },
+     {
+      "internalType": "uint256",
+      "name": "remaining",
+      "type": "uint256"
+     }
+    ]
+   },
+   "parentCollectionId()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "pauseTrading()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "paused()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "proxyFactory()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "registerToken(uint256,uint256,bytes32)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "token",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": []
+   },
+   "registry(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "conditionId",
+      "type": "bytes32"
+     }
+    ]
+   },
+   "removeAdmin(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "admin",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "removeOperator(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "operator",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "renounceAdminRole()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "renounceOperatorRole()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "safeFactory()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "setProxyFactory(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_newProxyFactory",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "setSafeFactory(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_newSafeFactory",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "supportsInterface(bytes4)": {
+    "inputs": [
+     {
+      "internalType": "bytes4",
+      "name": "interfaceId",
+      "type": "bytes4"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "unpauseTrading()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "validateComplement(uint256,uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "token",
+      "type": "uint256"
+     },
+     {
+      "internalType": "uint256",
+      "name": "complement",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "validateOrder((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))": {
+    "inputs": [
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "order",
+      "type": "tuple"
+     }
+    ],
+    "outputs": []
+   },
+   "validateOrderSignature(bytes32,(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes))": {
+    "inputs": [
+     {
+      "internalType": "bytes32",
+      "name": "orderHash",
+      "type": "bytes32"
+     },
+     {
+      "components": [
+       {
+        "internalType": "uint256",
+        "name": "salt",
+        "type": "uint256"
+       },
+       {
+        "internalType": "address",
+        "name": "maker",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "internalType": "address",
+        "name": "taker",
+        "type": "address"
+       },
+       {
+        "internalType": "uint256",
+        "name": "tokenId",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "makerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "takerAmount",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "expiration",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "nonce",
+        "type": "uint256"
+       },
+       {
+        "internalType": "uint256",
+        "name": "feeRateBps",
+        "type": "uint256"
+       },
+       {
+        "internalType": "enum Side",
+        "name": "side",
+        "type": "uint8"
+       },
+       {
+        "internalType": "enum SignatureType",
+        "name": "signatureType",
+        "type": "uint8"
+       },
+       {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+       }
+      ],
+      "internalType": "struct Order",
+      "name": "order",
+      "type": "tuple"
+     }
+    ],
+    "outputs": []
+   },
+   "validateTokenId(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "tokenId",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   }
+  },
+  "n": 8
+ },
+ "calls": [
+  {
+   "i": 0,
+   "hash": "0x8dedda12c2ee8a8893c436e726bb0112d542455e3db12bddb9a5cd097d8a6d16",
+   "ts": 1664228339,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addAdmin(address)",
+   "args": [
+    {
+     "__addr__": 10000
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 1,
+   "hash": "0x2f62b1db98a1173317d27d8ea06fc8c657b456b4c7c16b0c4955a06d70d9ee3a",
+   "ts": 1664228339,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addOperator(address)",
+   "args": [
+    {
+     "__addr__": 10000
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 2,
+   "hash": "0xde6e10751f2a3679109c25a571f210858da0812d6635e2702f61da15d5c5a71a",
+   "ts": 1664228339,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "renounceAdminRole()",
+   "args": [],
+   "skip": null
+  },
+  {
+   "i": 3,
+   "hash": "0xd72ab141b88df1474314236aba992a768a2ccb16d5d79380020ea82679ac41fd",
+   "ts": 1670434869,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])",
+   "args": [
+    [
+     189836423754,
+     {
+      "__addr__": 10001
+     },
+     {
+      "__addr__": 10002
+     },
+     {
+      "__addr__": "Z"
+     },
+     65818619657568813474341868652308942079804919287380422192892211131408793125422,
+     10000000,
+     11363636,
+     0,
+     0,
+     0,
+     0,
+     2,
+     {
+      "__b__": "a5bac35c46d61a41a867862b6d1d924f04bfef594060f3fbc6c7fef23ef535dc3cb1bc64d28d8b317ea0b18c6c4a3a474fa352bcdf1aeba892b65185ed6c613b1b"
+     }
+    ],
+    [
+     [
+      190427885535,
+      {
+       "__addr__": 10003
+      },
+      {
+       "__addr__": 10004
+      },
+      {
+       "__addr__": "Z"
+      },
+      65818619657568813474341868652308942079804919287380422192892211131408793125422,
+      30000000,
+      24000000,
+      0,
+      0,
+      0,
+      1,
+      2,
+      {
+       "__b__": "c2c940fe0255d8330f76d693f67e666e90be6f3cbbe522590184cebbd1f8fced743528494e536ce40c2a4408baff4fd2afe461fe4f0c9c00bb0244d7a55f6eff1b"
+      }
+     ],
+     [
+      518620266549,
+      {
+       "__addr__": 10005
+      },
+      {
+       "__addr__": 10006
+      },
+      {
+       "__addr__": "Z"
+      },
+      7499310772839000939827460818108209122328490677343888452292252718053799772723,
+      12000000,
+      100000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "19d9e0df938ba369702cf3853aa288c74ed0d3966ba694bee19dfc5e57b2221d545a1622a1bfffdc0bd2498c622888692c31d03557a51212e5f1ff0f2f8f7c7c1c"
+      }
+     ]
+    ],
+    9999995,
+    [
+     11250000,
+     136363
+    ]
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 4,
+   "hash": "0xad94377764cb609d4e9ec139921d916d298eafeea99e8ab6df43ca3fb08a1f7a",
+   "ts": 1671029554,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])",
+   "args": [
+    [
+     142134309414,
+     {
+      "__addr__": 10007
+     },
+     {
+      "__addr__": 10008
+     },
+     {
+      "__addr__": "Z"
+     },
+     80842897032421863068904294259184211620480611515975055424063236856134499439265,
+     11160000,
+     50727200,
+     0,
+     0,
+     0,
+     0,
+     1,
+     {
+      "__b__": "f2815ae1c6ef285fdee57e663d93f8211246c31d6ccadff789be93ac5e02787657cab88c4c481652dadee09e3d2ba10dfebd4d35320f18aac6b3e59722027d671b"
+     }
+    ],
+    [
+     [
+      1591418015509,
+      {
+       "__addr__": 10009
+      },
+      {
+       "__addr__": 10010
+      },
+      {
+       "__addr__": "Z"
+      },
+      35135409348165296533425769152169889177123033197141413836854440313087551126988,
+      3551878200,
+      4553690000,
+      0,
+      0,
+      0,
+      0,
+      1,
+      {
+       "__b__": "85eb2849685ff2be95730379edd2d50ca665ca2bb4376d1140c0fce5bf32977c2561a616db2ef1f020e6a2c1d8cc331a62931599f81c8926e671a14bcb022dd61b"
+      }
+     ]
+    ],
+    11159999,
+    [
+     39567272
+    ]
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 5,
+   "hash": "0xd1eb39a1006f2adb8fefe91f31e5eb2b00da4ca199a9253ff3b3192791494581",
+   "ts": 1671232919,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])",
+   "args": [
+    [
+     1092525227351,
+     {
+      "__addr__": 10011
+     },
+     {
+      "__addr__": 10012
+     },
+     {
+      "__addr__": "Z"
+     },
+     9002767896513307433373760038953934858769604991808707205317638291339294953989,
+     2770000,
+     46166600,
+     0,
+     0,
+     0,
+     0,
+     2,
+     {
+      "__b__": "9f00f8f812c0a399758a82184aadcd7de1ccc4b34d1c554d86c3e0c8f65e2a60235c14e709a07fa9a1c7228659dd0047ae9b7f290f5ced95b92e4f23e2800e611b"
+     }
+    ],
+    [
+     [
+      515100562771,
+      {
+       "__addr__": 10013
+      },
+      {
+       "__addr__": 10014
+      },
+      {
+       "__addr__": "Z"
+      },
+      40526823457244896112861646472576725802005102379004751361133752242752737276689,
+      470000000,
+      500000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "e248199197faa594de74c0804188bd0827541fcb102c13542b98b1ecf2ce24d3577b0f00c8d2819ae0fd79bdde23be744c478ca6097f3abbeda2d27d2630a4ec1b"
+      }
+     ]
+    ],
+    2769999,
+    [
+     43396666
+    ]
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 6,
+   "hash": "0x853a532ce6efe780c0f38fa4748d1f1fa90f0fea752991102df1a7907c7ec078",
+   "ts": 1671313108,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])",
+   "args": [
+    [
+     552188295202,
+     {
+      "__addr__": 10015
+     },
+     {
+      "__addr__": 10016
+     },
+     {
+      "__addr__": "Z"
+     },
+     26123139076199609978522847027495726840275308007885498317455055187418797035383,
+     30000000,
+     58823500,
+     0,
+     0,
+     0,
+     0,
+     2,
+     {
+      "__b__": "898099e1e86c099e2cac98e74b8aeef5f2d3d9d1de73919e82a1dcf3b207b52d2b6f1560d1193b16397239584b016bd7bacba05c63644d8a3b910dbc6a7e64101b"
+     }
+    ],
+    [
+     [
+      1020804658395,
+      {
+       "__addr__": 10017
+      },
+      {
+       "__addr__": 10018
+      },
+      {
+       "__addr__": "Z"
+      },
+      101816010996196886619009744418883592340857425486409910131450672434879405150269,
+      539000000,
+      1100000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "0913d9e8ea4af246ff387af68c4862f05e9f971850c279e1ad65ef683d2bb5d5158859ff0025fb58edd6785ca7b2625d4b336c4ee860328d0f8bd0a5495bc7981c"
+      }
+     ]
+    ],
+    29999999,
+    [
+     28823529
+    ]
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  },
+  {
+   "i": 7,
+   "hash": "0x4d4a7817fa553d541473064af506b3ba842b0aa0aeebb4bfee8bd608e686abb9",
+   "ts": 1671740887,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "matchOrders((uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes),(uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint8,bytes)[],uint256,uint256[])",
+   "args": [
+    [
+     1000754720769,
+     {
+      "__addr__": 10019
+     },
+     {
+      "__addr__": 10020
+     },
+     {
+      "__addr__": "Z"
+     },
+     82605074636298019650875866528882317585922531397163514824755769999593709272661,
+     4700000000,
+     5000000000,
+     0,
+     0,
+     0,
+     0,
+     2,
+     {
+      "__b__": "9fcedeca5af95741b455dc10110cc59ffab0338a31f88e1715a1277ffa79d82b012acf00e8a31c2a75023159df24fb1ab3910918563132fce5200922a078ec391c"
+     }
+    ],
+    [
+     [
+      880705432498,
+      {
+       "__addr__": 10019
+      },
+      {
+       "__addr__": 10020
+      },
+      {
+       "__addr__": "Z"
+      },
+      54663117294022528385601661991520131323669248856526706218963217967937304019396,
+      300000000,
+      5000000000,
+      0,
+      0,
+      0,
+      0,
+      2,
+      {
+       "__b__": "fedc9ba6772c8a9962668b01a9e01edf03b701a87b3e2db3d2f3b340891f559e2ae1d0ad27c51dc87a3d5b75eab76bca347c970d6ef7d791476ba5e33135fb081b"
+      }
+     ]
+    ],
+    4700000000,
+    [
+     300000000
+    ]
+   ],
+   "skip": "closed-world:local-revert-but-hist-ok"
+  }
+ ]
+}

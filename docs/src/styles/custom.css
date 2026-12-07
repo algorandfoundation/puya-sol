@@ -1,0 +1,16 @@
+/* Accent: a cool teal, for light and dark themes. */
+:root {
+  --sl-color-accent-low: #0b2e2c;
+  --sl-color-accent: #14a39a;
+  --sl-color-accent-high: #b8efe9;
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #c9f2ed;
+  --sl-color-accent: #0e7c75;
+  --sl-color-accent-high: #0a3b38;
+}
+/* Wide tables (CLI reference) wrap instead of forcing a scroll. */
+.sl-markdown-content table code { white-space: nowrap; }
+/* Diagrams keep their natural size (readable text) and scroll when wider than the column. */
+pre.mermaid { overflow-x: auto; justify-content: flex-start !important; }
+pre.mermaid svg { max-width: none !important; flex-shrink: 0; margin: 0 auto; }

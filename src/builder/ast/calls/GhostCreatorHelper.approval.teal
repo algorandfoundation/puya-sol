@@ -1,0 +1,35 @@
+#pragma version 10
+// The ghost-creator helper, embedded as bytes in SolNewExpression.cpp (ghostHelperProgram). Its escrow becomes
+// the creator of a delegatable child: the creation approves; its creator calls it (NoOp) to have the escrow rekeyed
+// to the calling application, and deletes it afterwards. Written with its constant block and labels spelled out, so
+// that it assembles to exactly the embedded bytes (framework/test_embedded_programs.py checks it).
+intcblock 0 1
+txn ApplicationID
+bz ok                            // the creation approves
+txn Sender
+global CreatorAddress
+==
+assert                           // only the creator calls or deletes it
+txn OnCompletion
+pushint 5                        // DeleteApplication
+==
+bnz ok
+txn OnCompletion
+intc_0                           // NoOp
+==
+assert
+itxn_begin                       // a zero payment from its own escrow that rekeys it to the caller
+intc_1                           // pay
+itxn_field TypeEnum
+global CurrentApplicationAddress
+itxn_field Receiver
+intc_0
+itxn_field Amount
+global CallerApplicationAddress
+itxn_field RekeyTo
+intc_0
+itxn_field Fee
+itxn_submit
+ok:
+intc_1
+return

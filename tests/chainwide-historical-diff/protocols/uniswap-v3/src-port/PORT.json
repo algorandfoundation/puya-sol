@@ -1,0 +1,775 @@
+{
+ "UniswapV3Factory/contracts/NoDelegateCall.sol": [
+  "unchecked: constructor",
+  "unchecked: function checkNotDelegateCall"
+ ],
+ "UniswapV3Factory/contracts/UniswapV3Factory.sol": [
+  "unchecked: constructor",
+  "unchecked: function createPool",
+  "unchecked: function setOwner",
+  "unchecked: function enableFeeAmount"
+ ],
+ "UniswapV3Factory/contracts/UniswapV3Pool.sol": [
+  "conversion: int256(amount).toInt128()... x2",
+  "unchecked: constructor",
+  "unchecked: function checkTicks",
+  "unchecked: function _blockTimestamp",
+  "unchecked: function balance0",
+  "unchecked: function balance1",
+  "unchecked: function snapshotCumulativesInside",
+  "unchecked: function observe",
+  "unchecked: function increaseObservationCardinalityNext",
+  "unchecked: function initialize",
+  "unchecked: function _modifyPosition",
+  "unchecked: function _updatePosition",
+  "unchecked: function mint",
+  "unchecked: function collect",
+  "unchecked: function burn",
+  "unchecked: function swap",
+  "unchecked: function flash",
+  "unchecked: function setFeeProtocol",
+  "unchecked: function collectProtocol"
+ ],
+ "UniswapV3Factory/contracts/UniswapV3PoolDeployer.sol": [
+  "deploy: new UniswapV3Pool{salt}() -> new UniswapV3Pool() (the AVM has no salted creation)",
+  "unchecked: function deploy"
+ ],
+ "UniswapV3Factory/contracts/interfaces/IERC20Minimal.sol": [],
+ "UniswapV3Factory/contracts/interfaces/IUniswapV3Factory.sol": [],
+ "UniswapV3Factory/contracts/interfaces/IUniswapV3Pool.sol": [],
+ "UniswapV3Factory/contracts/interfaces/IUniswapV3PoolDeployer.sol": [],
+ "UniswapV3Factory/contracts/interfaces/callback/IUniswapV3FlashCallback.sol": [],
+ "UniswapV3Factory/contracts/interfaces/callback/IUniswapV3MintCallback.sol": [],
+ "UniswapV3Factory/contracts/interfaces/callback/IUniswapV3SwapCallback.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [],
+ "UniswapV3Factory/contracts/interfaces/pool/IUniswapV3PoolState.sol": [],
+ "UniswapV3Factory/contracts/libraries/BitMath.sol": [
+  "unchecked: function mostSignificantBit",
+  "unchecked: function leastSignificantBit"
+ ],
+ "UniswapV3Factory/contracts/libraries/FixedPoint128.sol": [],
+ "UniswapV3Factory/contracts/libraries/FixedPoint96.sol": [],
+ "UniswapV3Factory/contracts/libraries/FullMath.sol": [
+  "conversion: -denominator & denominator... x1",
+  "unchecked: function mulDiv",
+  "unchecked: function mulDivRoundingUp"
+ ],
+ "UniswapV3Factory/contracts/libraries/LiquidityMath.sol": [
+  "unchecked: function addDelta"
+ ],
+ "UniswapV3Factory/contracts/libraries/LowGasSafeMath.sol": [
+  "unchecked: function add",
+  "unchecked: function sub",
+  "unchecked: function mul",
+  "unchecked: function add",
+  "unchecked: function sub"
+ ],
+ "UniswapV3Factory/contracts/libraries/Oracle.sol": [
+  "conversion: int56(tick) * delta... x1",
+  "conversion: ((atOrAfter.tickCumulative - beforeOrAt.... x1",
+  "unchecked: function transform",
+  "unchecked: function initialize",
+  "unchecked: function write",
+  "unchecked: function grow",
+  "unchecked: function lte",
+  "unchecked: function binarySearch",
+  "unchecked: function getSurroundingObservations",
+  "unchecked: function observeSingle",
+  "unchecked: function observe"
+ ],
+ "UniswapV3Factory/contracts/libraries/Position.sol": [
+  "unchecked: function get",
+  "unchecked: function update"
+ ],
+ "UniswapV3Factory/contracts/libraries/SafeCast.sol": [
+  "unchecked: function toUint160",
+  "unchecked: function toInt128",
+  "unchecked: function toInt256"
+ ],
+ "UniswapV3Factory/contracts/libraries/SqrtPriceMath.sol": [
+  "unchecked: function getNextSqrtPriceFromAmount0RoundingUp",
+  "unchecked: function getNextSqrtPriceFromAmount1RoundingDown",
+  "unchecked: function getNextSqrtPriceFromInput",
+  "unchecked: function getNextSqrtPriceFromOutput",
+  "unchecked: function getAmount0Delta",
+  "unchecked: function getAmount1Delta",
+  "unchecked: function getAmount0Delta",
+  "unchecked: function getAmount1Delta"
+ ],
+ "UniswapV3Factory/contracts/libraries/SwapMath.sol": [
+  "unchecked: function computeSwapStep"
+ ],
+ "UniswapV3Factory/contracts/libraries/Tick.sol": [
+  "unchecked: function tickSpacingToMaxLiquidityPerTick",
+  "unchecked: function getFeeGrowthInside",
+  "unchecked: function update",
+  "unchecked: function clear",
+  "unchecked: function cross"
+ ],
+ "UniswapV3Factory/contracts/libraries/TickBitmap.sol": [
+  "conversion: uint8(tick % 256)... x1",
+  "conversion: int24(bitPos - BitMath.mostSignificantBi... x1",
+  "conversion: int24(bitPos))... x1",
+  "conversion: int24(BitMath.leastSignificantBit(masked... x1",
+  "conversion: int24(type(uint8).max - bitPos)... x1",
+  "unchecked: function position",
+  "unchecked: function flipTick",
+  "unchecked: function nextInitializedTickWithinOneWord"
+ ],
+ "UniswapV3Factory/contracts/libraries/TickMath.sol": [
+  "conversion: uint256(MAX_TICK)... x1",
+  "unchecked: function getSqrtRatioAtTick",
+  "unchecked: function getTickAtSqrtRatio"
+ ],
+ "UniswapV3Factory/contracts/libraries/TransferHelper.sol": [
+  "unchecked: function safeTransfer"
+ ],
+ "UniswapV3Factory/contracts/libraries/UnsafeMath.sol": [
+  "unchecked: function divRoundingUp"
+ ],
+ "UniswapV3Pool/contracts/NoDelegateCall.sol": [
+  "unchecked: constructor",
+  "unchecked: function checkNotDelegateCall"
+ ],
+ "UniswapV3Pool/contracts/UniswapV3Pool.sol": [
+  "conversion: int256(amount).toInt128()... x2",
+  "unchecked: constructor",
+  "unchecked: function checkTicks",
+  "unchecked: function _blockTimestamp",
+  "unchecked: function balance0",
+  "unchecked: function balance1",
+  "unchecked: function snapshotCumulativesInside",
+  "unchecked: function observe",
+  "unchecked: function increaseObservationCardinalityNext",
+  "unchecked: function initialize",
+  "unchecked: function _modifyPosition",
+  "unchecked: function _updatePosition",
+  "unchecked: function mint",
+  "unchecked: function collect",
+  "unchecked: function burn",
+  "unchecked: function swap",
+  "unchecked: function flash",
+  "unchecked: function setFeeProtocol",
+  "unchecked: function collectProtocol"
+ ],
+ "UniswapV3Pool/contracts/interfaces/IERC20Minimal.sol": [],
+ "UniswapV3Pool/contracts/interfaces/IUniswapV3Factory.sol": [],
+ "UniswapV3Pool/contracts/interfaces/IUniswapV3Pool.sol": [],
+ "UniswapV3Pool/contracts/interfaces/IUniswapV3PoolDeployer.sol": [],
+ "UniswapV3Pool/contracts/interfaces/callback/IUniswapV3FlashCallback.sol": [],
+ "UniswapV3Pool/contracts/interfaces/callback/IUniswapV3MintCallback.sol": [],
+ "UniswapV3Pool/contracts/interfaces/callback/IUniswapV3SwapCallback.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [],
+ "UniswapV3Pool/contracts/interfaces/pool/IUniswapV3PoolState.sol": [],
+ "UniswapV3Pool/contracts/libraries/BitMath.sol": [
+  "unchecked: function mostSignificantBit",
+  "unchecked: function leastSignificantBit"
+ ],
+ "UniswapV3Pool/contracts/libraries/FixedPoint128.sol": [],
+ "UniswapV3Pool/contracts/libraries/FixedPoint96.sol": [],
+ "UniswapV3Pool/contracts/libraries/FullMath.sol": [
+  "conversion: -denominator & denominator... x1",
+  "unchecked: function mulDiv",
+  "unchecked: function mulDivRoundingUp"
+ ],
+ "UniswapV3Pool/contracts/libraries/LiquidityMath.sol": [
+  "unchecked: function addDelta"
+ ],
+ "UniswapV3Pool/contracts/libraries/LowGasSafeMath.sol": [
+  "unchecked: function add",
+  "unchecked: function sub",
+  "unchecked: function mul",
+  "unchecked: function add",
+  "unchecked: function sub"
+ ],
+ "UniswapV3Pool/contracts/libraries/Oracle.sol": [
+  "conversion: int56(tick) * delta... x1",
+  "conversion: ((atOrAfter.tickCumulative - beforeOrAt.... x1",
+  "unchecked: function transform",
+  "unchecked: function initialize",
+  "unchecked: function write",
+  "unchecked: function grow",
+  "unchecked: function lte",
+  "unchecked: function binarySearch",
+  "unchecked: function getSurroundingObservations",
+  "unchecked: function observeSingle",
+  "unchecked: function observe"
+ ],
+ "UniswapV3Pool/contracts/libraries/Position.sol": [
+  "unchecked: function get",
+  "unchecked: function update"
+ ],
+ "UniswapV3Pool/contracts/libraries/SafeCast.sol": [
+  "unchecked: function toUint160",
+  "unchecked: function toInt128",
+  "unchecked: function toInt256"
+ ],
+ "UniswapV3Pool/contracts/libraries/SqrtPriceMath.sol": [
+  "unchecked: function getNextSqrtPriceFromAmount0RoundingUp",
+  "unchecked: function getNextSqrtPriceFromAmount1RoundingDown",
+  "unchecked: function getNextSqrtPriceFromInput",
+  "unchecked: function getNextSqrtPriceFromOutput",
+  "unchecked: function getAmount0Delta",
+  "unchecked: function getAmount1Delta",
+  "unchecked: function getAmount0Delta",
+  "unchecked: function getAmount1Delta"
+ ],
+ "UniswapV3Pool/contracts/libraries/SwapMath.sol": [
+  "unchecked: function computeSwapStep"
+ ],
+ "UniswapV3Pool/contracts/libraries/Tick.sol": [
+  "unchecked: function tickSpacingToMaxLiquidityPerTick",
+  "unchecked: function getFeeGrowthInside",
+  "unchecked: function update",
+  "unchecked: function clear",
+  "unchecked: function cross"
+ ],
+ "UniswapV3Pool/contracts/libraries/TickBitmap.sol": [
+  "conversion: uint8(tick % 256)... x1",
+  "conversion: int24(bitPos - BitMath.mostSignificantBi... x1",
+  "conversion: int24(bitPos))... x1",
+  "conversion: int24(BitMath.leastSignificantBit(masked... x1",
+  "conversion: int24(type(uint8).max - bitPos)... x1",
+  "unchecked: function position",
+  "unchecked: function flipTick",
+  "unchecked: function nextInitializedTickWithinOneWord"
+ ],
+ "UniswapV3Pool/contracts/libraries/TickMath.sol": [
+  "conversion: uint256(MAX_TICK)... x1",
+  "unchecked: function getSqrtRatioAtTick",
+  "unchecked: function getTickAtSqrtRatio"
+ ],
+ "UniswapV3Pool/contracts/libraries/TransferHelper.sol": [
+  "unchecked: function safeTransfer"
+ ],
+ "UniswapV3Pool/contracts/libraries/UnsafeMath.sol": [
+  "unchecked: function divRoundingUp"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/drafts/IERC20Permit.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/introspection/ERC165.sol": [
+  "unchecked: constructor",
+  "unchecked: function supportsInterface",
+  "unchecked: function _registerInterface"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/introspection/IERC165.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/math/SafeMath.sol": [
+  "unchecked: function tryAdd",
+  "unchecked: function trySub",
+  "unchecked: function tryMul",
+  "unchecked: function tryDiv",
+  "unchecked: function tryMod",
+  "unchecked: function add",
+  "unchecked: function sub",
+  "unchecked: function mul",
+  "unchecked: function div",
+  "unchecked: function mod",
+  "unchecked: function sub",
+  "unchecked: function div",
+  "unchecked: function mod"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC20/IERC20.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC721/ERC721.sol": [
+  "unchecked: constructor",
+  "unchecked: function balanceOf",
+  "unchecked: function ownerOf",
+  "unchecked: function name",
+  "unchecked: function symbol",
+  "unchecked: function tokenURI",
+  "unchecked: function baseURI",
+  "unchecked: function tokenOfOwnerByIndex",
+  "unchecked: function totalSupply",
+  "unchecked: function tokenByIndex",
+  "unchecked: function approve",
+  "unchecked: function getApproved",
+  "unchecked: function setApprovalForAll",
+  "unchecked: function isApprovedForAll",
+  "unchecked: function transferFrom",
+  "unchecked: function safeTransferFrom",
+  "unchecked: function safeTransferFrom",
+  "unchecked: function _safeTransfer",
+  "unchecked: function _exists",
+  "unchecked: function _isApprovedOrOwner",
+  "unchecked: function _safeMint",
+  "unchecked: function _safeMint",
+  "unchecked: function _mint",
+  "unchecked: function _burn",
+  "unchecked: function _transfer",
+  "unchecked: function _setTokenURI",
+  "unchecked: function _setBaseURI",
+  "unchecked: function _checkOnERC721Received",
+  "unchecked: function _approve"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC721/IERC721.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC721/IERC721Enumerable.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC721/IERC721Metadata.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/token/ERC721/IERC721Receiver.sol": [],
+ "NonfungiblePositionManager/@openzeppelin/contracts/utils/Address.sol": [
+  "unchecked: function isContract",
+  "unchecked: function sendValue",
+  "unchecked: function functionCall",
+  "unchecked: function functionCall",
+  "unchecked: function functionCallWithValue",
+  "unchecked: function functionCallWithValue",
+  "unchecked: function functionStaticCall",
+  "unchecked: function functionStaticCall",
+  "unchecked: function functionDelegateCall",
+  "unchecked: function functionDelegateCall",
+  "unchecked: function _verifyCallResult"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/utils/Context.sol": [
+  "conversion: return msg.sender;... x1",
+  "unchecked: function _msgSender",
+  "unchecked: function _msgData"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/utils/EnumerableMap.sol": [
+  "unchecked: function _set",
+  "unchecked: function _remove",
+  "unchecked: function _contains",
+  "unchecked: function _length",
+  "unchecked: function _at",
+  "unchecked: function _tryGet",
+  "unchecked: function _get",
+  "unchecked: function _get",
+  "unchecked: function set",
+  "unchecked: function remove",
+  "unchecked: function contains",
+  "unchecked: function length",
+  "unchecked: function at",
+  "unchecked: function tryGet",
+  "unchecked: function get",
+  "unchecked: function get"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/utils/EnumerableSet.sol": [
+  "unchecked: function _add",
+  "unchecked: function _remove",
+  "unchecked: function _contains",
+  "unchecked: function _length",
+  "unchecked: function _at",
+  "unchecked: function add",
+  "unchecked: function remove",
+  "unchecked: function contains",
+  "unchecked: function length",
+  "unchecked: function at",
+  "unchecked: function add",
+  "unchecked: function remove",
+  "unchecked: function contains",
+  "unchecked: function length",
+  "unchecked: function at",
+  "unchecked: function add",
+  "unchecked: function remove",
+  "unchecked: function contains",
+  "unchecked: function length",
+  "unchecked: function at"
+ ],
+ "NonfungiblePositionManager/@openzeppelin/contracts/utils/Strings.sol": [
+  "unchecked: function toString"
+ ],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/IUniswapV3Factory.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3MintCallback.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/libraries/FixedPoint128.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/libraries/FixedPoint96.sol": [],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/libraries/FullMath.sol": [
+  "conversion: -denominator & denominator... x1",
+  "unchecked: function mulDiv",
+  "unchecked: function mulDivRoundingUp"
+ ],
+ "NonfungiblePositionManager/@uniswap/v3-core/contracts/libraries/TickMath.sol": [
+  "conversion: uint256(MAX_TICK)... x1",
+  "unchecked: function getSqrtRatioAtTick",
+  "unchecked: function getTickAtSqrtRatio"
+ ],
+ "NonfungiblePositionManager/contracts/NonfungiblePositionManager.sol": [
+  "unchecked: constructor",
+  "unchecked: function positions",
+  "unchecked: function cachePoolKey",
+  "unchecked: function mint",
+  "unchecked: function tokenURI",
+  "unchecked: function increaseLiquidity",
+  "unchecked: function decreaseLiquidity",
+  "unchecked: function collect",
+  "unchecked: function burn",
+  "unchecked: function _getAndIncrementNonce",
+  "unchecked: function getApproved",
+  "unchecked: function _approve"
+ ],
+ "NonfungiblePositionManager/contracts/base/BlockTimestamp.sol": [
+  "unchecked: function _blockTimestamp"
+ ],
+ "NonfungiblePositionManager/contracts/base/ERC721Permit.sol": [
+  "unchecked: constructor",
+  "unchecked: function DOMAIN_SEPARATOR",
+  "unchecked: function permit"
+ ],
+ "NonfungiblePositionManager/contracts/base/LiquidityManagement.sol": [
+  "unchecked: function uniswapV3MintCallback",
+  "unchecked: function addLiquidity"
+ ],
+ "NonfungiblePositionManager/contracts/base/Multicall.sol": [
+  "unchecked: function multicall"
+ ],
+ "NonfungiblePositionManager/contracts/base/PeripheryImmutableState.sol": [
+  "unchecked: constructor"
+ ],
+ "NonfungiblePositionManager/contracts/base/PeripheryPayments.sol": [
+  "unchecked: receive",
+  "unchecked: function unwrapWETH9",
+  "unchecked: function sweepToken",
+  "unchecked: function refundETH",
+  "unchecked: function pay"
+ ],
+ "NonfungiblePositionManager/contracts/base/PeripheryValidation.sol": [],
+ "NonfungiblePositionManager/contracts/base/PoolInitializer.sol": [
+  "unchecked: function createAndInitializePoolIfNecessary"
+ ],
+ "NonfungiblePositionManager/contracts/base/SelfPermit.sol": [
+  "unchecked: function selfPermit",
+  "unchecked: function selfPermitIfNecessary",
+  "unchecked: function selfPermitAllowed",
+  "unchecked: function selfPermitAllowedIfNecessary"
+ ],
+ "NonfungiblePositionManager/contracts/interfaces/IERC721Permit.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/IMulticall.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/INonfungiblePositionManager.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/INonfungibleTokenPositionDescriptor.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/IPeripheryImmutableState.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/IPeripheryPayments.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/IPoolInitializer.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/ISelfPermit.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/external/IERC1271.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/external/IERC20PermitAllowed.sol": [],
+ "NonfungiblePositionManager/contracts/interfaces/external/IWETH9.sol": [],
+ "NonfungiblePositionManager/contracts/libraries/CallbackValidation.sol": [
+  "unchecked: function verifyCallback",
+  "unchecked: function verifyCallback"
+ ],
+ "NonfungiblePositionManager/contracts/libraries/ChainId.sol": [
+  "conversion: function get() internal pure returns... x1",
+  "unchecked: function get"
+ ],
+ "NonfungiblePositionManager/contracts/libraries/LiquidityAmounts.sol": [
+  "unchecked: function toUint128",
+  "unchecked: function getLiquidityForAmount0",
+  "unchecked: function getLiquidityForAmount1",
+  "unchecked: function getLiquidityForAmounts",
+  "unchecked: function getAmount0ForLiquidity",
+  "unchecked: function getAmount1ForLiquidity",
+  "unchecked: function getAmountsForLiquidity"
+ ],
+ "NonfungiblePositionManager/contracts/libraries/PoolAddress.sol": [
+  "computeAddress: CREATE2 formula -> factory.getPool",
+  "unchecked: function getPoolKey",
+  "unchecked: function computeAddress"
+ ],
+ "NonfungiblePositionManager/contracts/libraries/PositionKey.sol": [
+  "unchecked: function compute"
+ ],
+ "NonfungiblePositionManager/contracts/libraries/TransferHelper.sol": [
+  "unchecked: function safeTransferFrom",
+  "unchecked: function safeTransfer",
+  "unchecked: function safeApprove",
+  "unchecked: function safeTransferETH"
+ ],
+ "SwapRouter/@openzeppelin/contracts/drafts/IERC20Permit.sol": [],
+ "SwapRouter/@openzeppelin/contracts/token/ERC20/IERC20.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol": [],
+ "SwapRouter/@uniswap/v3-core/contracts/libraries/LowGasSafeMath.sol": [
+  "unchecked: function add",
+  "unchecked: function sub",
+  "unchecked: function mul",
+  "unchecked: function add",
+  "unchecked: function sub"
+ ],
+ "SwapRouter/@uniswap/v3-core/contracts/libraries/SafeCast.sol": [
+  "unchecked: function toUint160",
+  "unchecked: function toInt128",
+  "unchecked: function toInt256"
+ ],
+ "SwapRouter/@uniswap/v3-core/contracts/libraries/TickMath.sol": [
+  "conversion: uint256(MAX_TICK)... x1",
+  "unchecked: function getSqrtRatioAtTick",
+  "unchecked: function getTickAtSqrtRatio"
+ ],
+ "SwapRouter/contracts/SwapRouter.sol": [
+  "unchecked: function getPool",
+  "unchecked: function uniswapV3SwapCallback",
+  "unchecked: function exactInputInternal",
+  "unchecked: function exactInputSingle",
+  "unchecked: function exactInput",
+  "unchecked: function exactOutputInternal",
+  "unchecked: function exactOutputSingle",
+  "unchecked: function exactOutput"
+ ],
+ "SwapRouter/contracts/base/BlockTimestamp.sol": [
+  "unchecked: function _blockTimestamp"
+ ],
+ "SwapRouter/contracts/base/Multicall.sol": [
+  "unchecked: function multicall"
+ ],
+ "SwapRouter/contracts/base/PeripheryImmutableState.sol": [
+  "unchecked: constructor"
+ ],
+ "SwapRouter/contracts/base/PeripheryPayments.sol": [
+  "unchecked: receive",
+  "unchecked: function unwrapWETH9",
+  "unchecked: function sweepToken",
+  "unchecked: function refundETH",
+  "unchecked: function pay"
+ ],
+ "SwapRouter/contracts/base/PeripheryPaymentsWithFee.sol": [
+  "unchecked: function unwrapWETH9WithFee",
+  "unchecked: function sweepTokenWithFee"
+ ],
+ "SwapRouter/contracts/base/PeripheryValidation.sol": [],
+ "SwapRouter/contracts/base/SelfPermit.sol": [
+  "unchecked: function selfPermit",
+  "unchecked: function selfPermitIfNecessary",
+  "unchecked: function selfPermitAllowed",
+  "unchecked: function selfPermitAllowedIfNecessary"
+ ],
+ "SwapRouter/contracts/interfaces/IMulticall.sol": [],
+ "SwapRouter/contracts/interfaces/IPeripheryImmutableState.sol": [],
+ "SwapRouter/contracts/interfaces/IPeripheryPayments.sol": [],
+ "SwapRouter/contracts/interfaces/IPeripheryPaymentsWithFee.sol": [],
+ "SwapRouter/contracts/interfaces/ISelfPermit.sol": [],
+ "SwapRouter/contracts/interfaces/ISwapRouter.sol": [],
+ "SwapRouter/contracts/interfaces/external/IERC20PermitAllowed.sol": [],
+ "SwapRouter/contracts/interfaces/external/IWETH9.sol": [],
+ "SwapRouter/contracts/libraries/BytesLib.sol": [
+  "unchecked: function slice",
+  "unchecked: function toAddress",
+  "unchecked: function toUint24"
+ ],
+ "SwapRouter/contracts/libraries/CallbackValidation.sol": [
+  "unchecked: function verifyCallback",
+  "unchecked: function verifyCallback"
+ ],
+ "SwapRouter/contracts/libraries/Path.sol": [
+  "unchecked: function hasMultiplePools",
+  "unchecked: function decodeFirstPool",
+  "unchecked: function getFirstPool",
+  "unchecked: function skipToken"
+ ],
+ "SwapRouter/contracts/libraries/PoolAddress.sol": [
+  "computeAddress: CREATE2 formula -> factory.getPool",
+  "unchecked: function getPoolKey",
+  "unchecked: function computeAddress"
+ ],
+ "SwapRouter/contracts/libraries/TransferHelper.sol": [
+  "unchecked: function safeTransferFrom",
+  "unchecked: function safeTransfer",
+  "unchecked: function safeApprove",
+  "unchecked: function safeTransferETH"
+ ],
+ "SwapRouter02/@openzeppelin/contracts/drafts/IERC20Permit.sol": [],
+ "SwapRouter02/@openzeppelin/contracts/introspection/IERC165.sol": [],
+ "SwapRouter02/@openzeppelin/contracts/token/ERC20/IERC20.sol": [],
+ "SwapRouter02/@openzeppelin/contracts/token/ERC721/IERC721.sol": [],
+ "SwapRouter02/@openzeppelin/contracts/token/ERC721/IERC721Enumerable.sol": [],
+ "SwapRouter02/@openzeppelin/contracts/token/ERC721/IERC721Metadata.sol": [],
+ "SwapRouter02/@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol": [],
+ "SwapRouter02/@uniswap/v3-core/contracts/libraries/FullMath.sol": [
+  "conversion: -denominator & denominator... x1",
+  "unchecked: function mulDiv",
+  "unchecked: function mulDivRoundingUp"
+ ],
+ "SwapRouter02/@uniswap/v3-core/contracts/libraries/LowGasSafeMath.sol": [
+  "unchecked: function add",
+  "unchecked: function sub",
+  "unchecked: function mul",
+  "unchecked: function add",
+  "unchecked: function sub"
+ ],
+ "SwapRouter02/@uniswap/v3-core/contracts/libraries/SafeCast.sol": [
+  "unchecked: function toUint160",
+  "unchecked: function toInt128",
+  "unchecked: function toInt256"
+ ],
+ "SwapRouter02/@uniswap/v3-core/contracts/libraries/TickMath.sol": [
+  "conversion: uint256(MAX_TICK)... x1",
+  "unchecked: function getSqrtRatioAtTick",
+  "unchecked: function getTickAtSqrtRatio"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/BlockTimestamp.sol": [
+  "unchecked: function _blockTimestamp"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/Multicall.sol": [
+  "unchecked: function multicall"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/PeripheryImmutableState.sol": [
+  "unchecked: constructor"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/PeripheryPayments.sol": [
+  "unchecked: receive",
+  "unchecked: function unwrapWETH9",
+  "unchecked: function sweepToken",
+  "unchecked: function refundETH",
+  "unchecked: function pay"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/PeripheryPaymentsWithFee.sol": [
+  "unchecked: function unwrapWETH9WithFee",
+  "unchecked: function sweepTokenWithFee"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/PeripheryValidation.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/base/SelfPermit.sol": [
+  "unchecked: function selfPermit",
+  "unchecked: function selfPermitIfNecessary",
+  "unchecked: function selfPermitAllowed",
+  "unchecked: function selfPermitAllowedIfNecessary"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IERC721Permit.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IMulticall.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/INonfungiblePositionManager.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IPeripheryImmutableState.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IPeripheryPayments.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IPeripheryPaymentsWithFee.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/IPoolInitializer.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/ISelfPermit.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/external/IERC20PermitAllowed.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/interfaces/external/IWETH9.sol": [],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/BytesLib.sol": [
+  "unchecked: function slice",
+  "unchecked: function toAddress",
+  "unchecked: function toUint24"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/CallbackValidation.sol": [
+  "unchecked: function verifyCallback",
+  "unchecked: function verifyCallback"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/OracleLibrary.sol": [
+  "conversion: tickCumulativesDelta / secondsAgo... x1",
+  "conversion: tickCumulativesDelta % secondsAgo... x1",
+  "conversion: (tickCumulative - prevTickCumulative) / ... x1",
+  "conversion: int256(weightedTickData[i].weight)... x1",
+  "unchecked: function consult",
+  "unchecked: function getQuoteAtTick",
+  "unchecked: function getOldestObservationSecondsAgo",
+  "unchecked: function getBlockStartingTickAndLiquidity",
+  "unchecked: function getWeightedArithmeticMeanTick"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/Path.sol": [
+  "unchecked: function hasMultiplePools",
+  "unchecked: function numPools",
+  "unchecked: function decodeFirstPool",
+  "unchecked: function getFirstPool",
+  "unchecked: function skipToken"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/PoolAddress.sol": [
+  "computeAddress: CREATE2 formula -> factory.getPool",
+  "unchecked: function getPoolKey",
+  "unchecked: function computeAddress"
+ ],
+ "SwapRouter02/@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol": [
+  "unchecked: function safeTransferFrom",
+  "unchecked: function safeTransfer",
+  "unchecked: function safeApprove",
+  "unchecked: function safeTransferETH"
+ ],
+ "SwapRouter02/contracts/SwapRouter02.sol": [],
+ "SwapRouter02/contracts/V2SwapRouter.sol": [
+  "unchecked: function _swap",
+  "unchecked: function swapExactTokensForTokens",
+  "unchecked: function swapTokensForExactTokens"
+ ],
+ "SwapRouter02/contracts/V3SwapRouter.sol": [
+  "unchecked: function getPool",
+  "unchecked: function uniswapV3SwapCallback",
+  "unchecked: function exactInputInternal",
+  "unchecked: function exactInputSingle",
+  "unchecked: function exactInput",
+  "unchecked: function exactOutputInternal",
+  "unchecked: function exactOutputSingle",
+  "unchecked: function exactOutput"
+ ],
+ "SwapRouter02/contracts/base/ApproveAndCall.sol": [
+  "unchecked: function tryApprove",
+  "unchecked: function getApprovalType",
+  "unchecked: function approveMax",
+  "unchecked: function approveMaxMinusOne",
+  "unchecked: function approveZeroThenMax",
+  "unchecked: function approveZeroThenMaxMinusOne",
+  "unchecked: function callPositionManager",
+  "unchecked: function balanceOf",
+  "unchecked: function mint",
+  "unchecked: function increaseLiquidity"
+ ],
+ "SwapRouter02/contracts/base/ImmutableState.sol": [
+  "unchecked: constructor"
+ ],
+ "SwapRouter02/contracts/base/MulticallExtended.sol": [
+  "unchecked: function multicall",
+  "unchecked: function multicall"
+ ],
+ "SwapRouter02/contracts/base/OracleSlippage.sol": [
+  "conversion: (tickCumulative - prevTickCumulative) / ... x1",
+  "conversion: < maximumTickDivergence... x2",
+  "unchecked: function getBlockStartingAndCurrentTick",
+  "unchecked: function getPoolAddress",
+  "unchecked: function getSyntheticTicks",
+  "unchecked: function toInt24",
+  "unchecked: function getSyntheticTicks",
+  "unchecked: function checkOracleSlippage",
+  "unchecked: function checkOracleSlippage"
+ ],
+ "SwapRouter02/contracts/base/PeripheryPaymentsExtended.sol": [
+  "unchecked: function unwrapWETH9",
+  "unchecked: function wrapETH",
+  "unchecked: function sweepToken",
+  "unchecked: function pull"
+ ],
+ "SwapRouter02/contracts/base/PeripheryPaymentsWithFeeExtended.sol": [
+  "unchecked: function unwrapWETH9WithFee",
+  "unchecked: function sweepTokenWithFee"
+ ],
+ "SwapRouter02/contracts/base/PeripheryValidationExtended.sol": [
+  "conversion: require(blockhash(block.number - 1) == p... x1"
+ ],
+ "SwapRouter02/contracts/interfaces/IApproveAndCall.sol": [],
+ "SwapRouter02/contracts/interfaces/IImmutableState.sol": [],
+ "SwapRouter02/contracts/interfaces/IMulticallExtended.sol": [],
+ "SwapRouter02/contracts/interfaces/IOracleSlippage.sol": [],
+ "SwapRouter02/contracts/interfaces/IPeripheryPaymentsExtended.sol": [],
+ "SwapRouter02/contracts/interfaces/IPeripheryPaymentsWithFeeExtended.sol": [],
+ "SwapRouter02/contracts/interfaces/ISwapRouter02.sol": [],
+ "SwapRouter02/contracts/interfaces/IV2SwapRouter.sol": [],
+ "SwapRouter02/contracts/interfaces/IV3SwapRouter.sol": [],
+ "SwapRouter02/contracts/libraries/Constants.sol": [],
+ "SwapRouter02/contracts/libraries/UniswapV2Library.sol": [
+  "pairFor: CREATE2 formula -> factory.getPair",
+  "unchecked: function sortTokens",
+  "unchecked: function pairFor",
+  "unchecked: function getReserves",
+  "unchecked: function getAmountOut",
+  "unchecked: function getAmountIn",
+  "unchecked: function getAmountsIn"
+ ]
+}

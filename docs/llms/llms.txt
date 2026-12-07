@@ -1,0 +1,13 @@
+# Algorand Solidity
+
+> Solidity to AVM compiler (puya-sol)
+
+## Documentation Sets
+
+- [Abridged documentation](https://algorandfoundation.github.io/puya-sol/llms-small.txt): a compact version of the documentation for Algorand Solidity, with non-essential content removed
+- [Complete documentation](https://algorandfoundation.github.io/puya-sol/llms-full.txt): the full documentation for Algorand Solidity
+
+## Notes
+
+- The complete documentation includes all content from the official documentation
+- The content is automatically generated from the same source as the official documentation

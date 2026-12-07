@@ -1,0 +1,2 @@
+# vendored dependency sources (the root .gitignore excludes node_modules/)
+!node_modules/

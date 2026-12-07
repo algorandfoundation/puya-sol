@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g fill="#14a39a">
+    <!-- tail with a spade tip -->
+    <path d="M21 46c-6 2-12 0-14-6-1-4 2-7 5-6-2 2-2 5 1 7 2 2 5 3 8 2z"/>
+    <path d="M12 34l-5-4 7 0z"/>
+    <!-- body, neck and head -->
+    <path d="M18 48c0-9 7-15 16-16 2-4 4-8 6-12 1-4 5-6 9-5l7 2c2 1 2 4 0 5l-8 1c-2 3-4 7-4 11 2 6 0 13-6 14H22c-2 0-4-0-4 0z"/>
+    <!-- horns -->
+    <path d="M47 15l-3-6 6 5z"/>
+    <path d="M51 15l1-5 2 6z"/>
+    <!-- back spikes -->
+    <path d="M27 34l1-4 3 3z M33 31l2-4 2 4z"/>
+    <!-- legs -->
+    <path d="M23 49h5v6h-5z M35 49h5v6h-5z"/>
+  </g>
+  <!-- wing -->
+  <path d="M30 33L23 17l7 5 3-8 4 10 4-3-2 11z" fill="#0e7c75"/>
+  <!-- eye -->
+  <circle cx="50" cy="18" r="1.6" fill="#0b2e2c"/>
+</svg>

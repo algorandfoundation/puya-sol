@@ -1,0 +1,170 @@
+{
+ "storage": [
+  {
+   "astId": 1905,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "_owner",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_address"
+  },
+  {
+   "astId": 2001,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "_pendingOwner",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_address"
+  },
+  {
+   "astId": 2089,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "_pauser",
+   "offset": 0,
+   "slot": "2",
+   "type": "t_address"
+  },
+  {
+   "astId": 2092,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "paused",
+   "offset": 20,
+   "slot": "2",
+   "type": "t_bool"
+  },
+  {
+   "astId": 3127,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "_rescuer",
+   "offset": 0,
+   "slot": "3",
+   "type": "t_address"
+  },
+  {
+   "astId": 3861,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "signatureThreshold",
+   "offset": 0,
+   "slot": "4",
+   "type": "t_uint256"
+  },
+  {
+   "astId": 3867,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "enabledAttesters",
+   "offset": 0,
+   "slot": "5",
+   "type": "t_struct(AddressSet)3488_storage"
+  },
+  {
+   "astId": 3869,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "_attesterManager",
+   "offset": 0,
+   "slot": "7",
+   "type": "t_address"
+  },
+  {
+   "astId": 4256,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "maxMessageBodySize",
+   "offset": 0,
+   "slot": "8",
+   "type": "t_uint256"
+  },
+  {
+   "astId": 4258,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "nextAvailableNonce",
+   "offset": 0,
+   "slot": "9",
+   "type": "t_uint64"
+  },
+  {
+   "astId": 4262,
+   "contract": "prepared.sol:MessageTransmitter",
+   "label": "usedNonces",
+   "offset": 0,
+   "slot": "10",
+   "type": "t_mapping(t_bytes32,t_uint256)"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_array(t_bytes32)dyn_storage": {
+   "base": "t_bytes32",
+   "encoding": "dynamic_array",
+   "label": "bytes32[]",
+   "numberOfBytes": "32"
+  },
+  "t_bool": {
+   "encoding": "inplace",
+   "label": "bool",
+   "numberOfBytes": "1"
+  },
+  "t_bytes32": {
+   "encoding": "inplace",
+   "label": "bytes32",
+   "numberOfBytes": "32"
+  },
+  "t_mapping(t_bytes32,t_uint256)": {
+   "encoding": "mapping",
+   "key": "t_bytes32",
+   "label": "mapping(bytes32 => uint256)",
+   "numberOfBytes": "32",
+   "value": "t_uint256"
+  },
+  "t_struct(AddressSet)3488_storage": {
+   "encoding": "inplace",
+   "label": "struct EnumerableSet.AddressSet",
+   "members": [
+    {
+     "astId": 3487,
+     "contract": "prepared.sol:MessageTransmitter",
+     "label": "_inner",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_struct(Set)3211_storage"
+    }
+   ],
+   "numberOfBytes": "64"
+  },
+  "t_struct(Set)3211_storage": {
+   "encoding": "inplace",
+   "label": "struct EnumerableSet.Set",
+   "members": [
+    {
+     "astId": 3206,
+     "contract": "prepared.sol:MessageTransmitter",
+     "label": "_values",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_array(t_bytes32)dyn_storage"
+    },
+    {
+     "astId": 3210,
+     "contract": "prepared.sol:MessageTransmitter",
+     "label": "_indexes",
+     "offset": 0,
+     "slot": "1",
+     "type": "t_mapping(t_bytes32,t_uint256)"
+    }
+   ],
+   "numberOfBytes": "64"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  },
+  "t_uint64": {
+   "encoding": "inplace",
+   "label": "uint64",
+   "numberOfBytes": "8"
+  }
+ }
+}

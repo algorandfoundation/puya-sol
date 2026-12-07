@@ -1,0 +1,361 @@
+{
+ "CTFExchange/lib/solady/src/tokens/ERC1155.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CTFExchange/lib/solady/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CTFExchange/lib/solady/src/utils/ECDSA.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CTFExchange/lib/solady/src/utils/EIP712.sol": [
+  "pragma relaxed: ['^0.8.4']",
+  "_domainSeparator/_hashTypedData -> mainnet 0x3264e159346253e26a64e00b69032db0e7d32f94628de3e6eecb50304d7af3d2"
+ ],
+ "CTFExchange/lib/solady/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CTFExchange/lib/solady/src/utils/SignatureCheckerLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CTFExchange/src/adapters/libraries/CTHelpers.sol": [
+  "pragma relaxed: ['>=0.5.1']"
+ ],
+ "CTFExchange/src/exchange/CTFExchange.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAssets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IAuth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IFees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IHashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IPausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/ISignatures.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/ITrading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/interfaces/IUserPausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CTFExchange/src/exchange/libraries/CalculatorHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/Create2Lib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/PolyProxyLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/PolySafeLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/Structs.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/libraries/TransferHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/AssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Assets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Auth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/ERC1155TokenReceiver.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "CTFExchange/src/exchange/mixins/Events.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Fees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Hashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Pausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/PolyFactoryHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/Signatures.sol": [
+  "pragma relaxed: ['^0.8.10']"
+ ],
+ "CTFExchange/src/exchange/mixins/Trading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "CTFExchange/src/exchange/mixins/UserPausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CollateralToken/lib/solady/src/auth/Ownable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/auth/OwnableRoles.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/utils/CallContextChecker.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/utils/Initializable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CollateralToken/lib/solady/src/utils/UUPSUpgradeable.sol": [
+  "pragma relaxed: ['^0.8.4']",
+  "codesize() -> 0x00 (zero-length offsets) x2"
+ ],
+ "CollateralToken/src/collateral/CollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CollateralToken/src/collateral/abstract/CollateralErrors.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CollateralToken/src/collateral/interfaces/ICollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/auth/Ownable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/auth/OwnableRoles.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/utils/CallContextChecker.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/utils/Initializable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "CtfCollateralAdapter/lib/solady/src/utils/UUPSUpgradeable.sol": [
+  "pragma relaxed: ['^0.8.4']",
+  "codesize() -> 0x00 (zero-length offsets) x2"
+ ],
+ "CtfCollateralAdapter/src/adapters/CtfCollateralAdapter.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/adapters/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "CtfCollateralAdapter/src/adapters/libraries/CTFHelpers.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "CtfCollateralAdapter/src/adapters/libraries/CTHelpers.sol": [
+  "pragma relaxed: ['>=0.5.1']"
+ ],
+ "CtfCollateralAdapter/src/collateral/CollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/collateral/abstract/CollateralErrors.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/collateral/abstract/Pausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/collateral/interfaces/ICollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/collateral/interfaces/ICollateralTokenCallbacks.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "CtfCollateralAdapter/src/exchange/mixins/ERC1155TokenReceiver.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/auth/Ownable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/auth/OwnableRoles.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/utils/CallContextChecker.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/utils/Initializable.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfCollateralAdapter/lib/solady/src/utils/UUPSUpgradeable.sol": [
+  "pragma relaxed: ['^0.8.4']",
+  "codesize() -> 0x00 (zero-length offsets) x2"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/CtfCollateralAdapter.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/NegRiskCtfCollateralAdapter.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/interfaces/INegRiskAdapter.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/libraries/CTFHelpers.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/adapters/libraries/CTHelpers.sol": [
+  "pragma relaxed: ['>=0.5.1']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/collateral/CollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/collateral/abstract/CollateralErrors.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/collateral/abstract/Pausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/collateral/interfaces/ICollateralToken.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/collateral/interfaces/ICollateralTokenCallbacks.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfCollateralAdapter/src/exchange/mixins/ERC1155TokenReceiver.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/tokens/ERC1155.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/tokens/ERC20.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/utils/ECDSA.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/utils/EIP712.sol": [
+  "pragma relaxed: ['^0.8.4']",
+  "_domainSeparator/_hashTypedData -> mainnet 0x9b858f53327b0bd13af8ec14cfb35234fb9eb7b0504d1a4e61f433840d30e81a"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/utils/SafeTransferLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfExchange/lib/solady/src/utils/SignatureCheckerLib.sol": [
+  "pragma relaxed: ['^0.8.4']"
+ ],
+ "NegRiskCtfExchange/src/adapters/libraries/CTHelpers.sol": [
+  "pragma relaxed: ['>=0.5.1']"
+ ],
+ "NegRiskCtfExchange/src/exchange/CTFExchange.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IAssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IAssets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IAuth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IConditionalTokens.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IFees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IHashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IPausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/ISignatures.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/ITrading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/interfaces/IUserPausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/CalculatorHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/Create2Lib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/PolyProxyLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/PolySafeLib.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/Structs.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/libraries/TransferHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/AssetOperations.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Assets.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Auth.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/ERC1155TokenReceiver.sol": [
+  "pragma relaxed: ['^0.8.15']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Events.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Fees.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Hashing.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Pausable.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/PolyFactoryHelper.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Signatures.sol": [
+  "pragma relaxed: ['^0.8.10']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/Trading.sol": [
+  "pragma relaxed: ['<0.9.0']"
+ ],
+ "NegRiskCtfExchange/src/exchange/mixins/UserPausable.sol": [
+  "pragma relaxed: ['0.8.34']"
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "research_divergences": true,
+ "builds": [
+  {
+   "name": "HubInstance",
+   "main": "src-patched/src/hub/instances/HubInstance.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "SpokeInstance",
+   "main": "src-patched/src/spoke/instances/SpokeInstance.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--delegatable",
+    "--delegate-calls",
+    "--link-library",
+    "LiquidationLogic"
+   ]
+  },
+  {
+   "name": "AccessManagerEnumerable",
+   "main": "src-patched/src/access/AccessManagerEnumerable.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "HubConfigurator",
+   "main": "src-patched/src/hub/HubConfigurator.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "SpokeConfigurator",
+   "main": "src-patched/src/spoke/SpokeConfigurator.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "AaveOracle",
+   "main": "src-patched/src/spoke/AaveOracle.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "TreasurySpokeInstance",
+   "main": "src-patched/src/spoke/instances/TreasurySpokeInstance.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "GiverPositionManager",
+   "main": "src-patched/src/position-manager/GiverPositionManager.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "TakerPositionManager",
+   "main": "src-patched/src/position-manager/TakerPositionManager.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "ConfigPositionManager",
+   "main": "src-patched/src/position-manager/ConfigPositionManager.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "NativeTokenGateway",
+   "main": "src-patched/src/position-manager/NativeTokenGateway.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "SignatureGateway",
+   "main": "src-patched/src/position-manager/SignatureGateway.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "TokenizationSpokeInstance",
+   "main": "src-patched/src/spoke/instances/TokenizationSpokeInstance.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "AssetInterestRateStrategy",
+   "main": "src-patched/src/hub/AssetInterestRateStrategy.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "LiquidationTwin",
+   "main": "src-patched/src/aave-uros/LiquidationTwin.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "--delegatable",
+    "--delegate-calls",
+    "--link-library",
+    "LiquidationLogic"
+   ]
+  },
+  {
+   "name": "StandInERC20",
+   "main": "src-patched/src/aave-uros/standins/StandInERC20.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "StandInAggregator",
+   "main": "src-patched/src/aave-uros/standins/StandInAggregator.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  },
+  {
+   "name": "StandInWETH9",
+   "main": "src-patched/src/aave-uros/standins/StandInWETH9.sol",
+   "import_paths": [
+    "src-patched"
+   ],
+   "remappings": [],
+   "flags": [
+    "--contract-abi",
+    "evm",
+    "--evm-chain-id",
+    "1",
+    "--xchain-template",
+    "098014eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee488101",
+    "--xchain-placeholder",
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+   ]
+  }
+ ]
+}

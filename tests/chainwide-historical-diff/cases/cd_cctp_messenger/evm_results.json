@@ -1,0 +1,375 @@
+{
+ "iterations": 2,
+ "skips": {
+  "9": "closed-world:local-revert-but-hist-ok",
+  "11": "closed-world:local-revert-but-hist-ok"
+ },
+ "skip_details": {
+  "9": {
+   "kind": "local-revert-but-hist-ok",
+   "detail": "replaceDepositForBurn(bytes,bytes,bytes32,bytes32) ('Panic error 0x11: Arithmetic operation results in underflow or overflow.', '0x data=0x4e487b710000000000000000000000000000000000000000000000000000000000000011 raw=('Panic error 0x11: Arithmetic operation results in underflow or overflow.', '0x4e487b710000000000000000000000000000000000000000000000000000"
+  },
+  "11": {
+   "kind": "local-revert-but-hist-ok",
+   "detail": "replaceDepositForBurn(bytes,bytes,bytes32,bytes32) ('Panic error 0x11: Arithmetic operation results in underflow or overflow.', '0x data=0x4e487b710000000000000000000000000000000000000000000000000000000000000011 raw=('Panic error 0x11: Arithmetic operation results in underflow or overflow.', '0x4e487b710000000000000000000000000000000000000000000000000000"
+  }
+ },
+ "results": {
+  "0": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "RescuerChanged",
+     "args": [
+      "\u00ab10000\u00bb"
+     ]
+    }
+   ]
+  },
+  "1": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "LocalMinterAdded",
+     "args": [
+      "\u00abD2\u00bb"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "RemoteTokenMessengerAdded",
+     "args": [
+      1,
+      "0x000000000000000000000000684e3bb8522083676adf3219fdd0cbf9d1c2aa13"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "RemoteTokenMessengerRemoved",
+     "args": [
+      1,
+      "0x000000000000000000000000684e3bb8522083676adf3219fdd0cbf9d1c2aa13"
+     ]
+    }
+   ]
+  },
+  "4": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "RemoteTokenMessengerAdded",
+     "args": [
+      1,
+      "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferStarted",
+     "args": [
+      "\u00abC\u00bb",
+      "\u00ab0\u00bb"
+     ]
+    }
+   ]
+  },
+  "6": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferred",
+     "args": [
+      "\u00abC\u00bb",
+      "\u00ab0\u00bb"
+     ]
+    }
+   ]
+  },
+  "7": {
+   "ok": true,
+   "ret": [
+    1
+   ],
+   "logs": [
+    {
+     "name": "DepositForBurn",
+     "args": [
+      1,
+      "\u00abD1\u00bb",
+      10000,
+      "\u00ab1\u00bb",
+      "0x0000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+      1,
+      "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ]
+    }
+   ]
+  },
+  "8": {
+   "ok": true,
+   "ret": [
+    2
+   ],
+   "logs": [
+    {
+     "name": "DepositForBurn",
+     "args": [
+      2,
+      "\u00abD1\u00bb",
+      22,
+      "\u00ab1\u00bb",
+      "0x0000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+      1,
+      "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ]
+    }
+   ]
+  },
+  "10": {
+   "ok": true,
+   "ret": [
+    3
+   ],
+   "logs": [
+    {
+     "name": "DepositForBurn",
+     "args": [
+      3,
+      "\u00abD1\u00bb",
+      1,
+      "\u00ab1\u00bb",
+      "0x0000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+      1,
+      "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ]
+    }
+   ]
+  }
+ },
+ "snapshots": {
+  "11": {
+   "localMessageTransmitter()": [
+    "\u00abD0\u00bb"
+   ],
+   "localMinter()": [
+    "\u00abD2\u00bb"
+   ],
+   "messageBodyVersion()": [
+    0
+   ],
+   "owner()": [
+    "\u00ab0\u00bb"
+   ],
+   "pendingOwner()": [
+    "\u00abZ\u00bb"
+   ],
+   "rescuer()": [
+    "\u00ab10000\u00bb"
+   ]
+  }
+ },
+ "probes": {
+  "0": {
+   "ok": true,
+   "ret": [
+    "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982"
+   ]
+  }
+ },
+ "storage_delta": {
+  "0": {
+   "_rescuer": [
+    "\u00abZ\u00bb",
+    "\u00ab10000\u00bb"
+   ]
+  },
+  "1": {
+   "localMinter": [
+    "\u00abZ\u00bb",
+    "\u00abD2\u00bb"
+   ]
+  },
+  "5": {
+   "_pendingOwner": [
+    "\u00abZ\u00bb",
+    "\u00ab0\u00bb"
+   ]
+  },
+  "6": {
+   "_owner": [
+    "\u00abC\u00bb",
+    "\u00ab0\u00bb"
+   ],
+   "_pendingOwner": [
+    "\u00ab0\u00bb",
+    "\u00abZ\u00bb"
+   ]
+  }
+ },
+ "storage": {
+  "scalars": {
+   "_owner": "\u00ab0\u00bb",
+   "_pendingOwner": "\u00abZ\u00bb",
+   "_rescuer": "\u00ab10000\u00bb",
+   "localMinter": "\u00abD2\u00bb"
+  },
+  "maps": {
+   "remoteTokenMessengers": {
+    "#1": "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982"
+   },
+   "__declared__": [
+    "remoteTokenMessengers"
+   ]
+  },
+  "probe_key_evidence": {
+   "version": 1,
+   "integers": [
+    1,
+    22,
+    10000
+   ],
+   "bytes": [
+    "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "0x0000000000000000000000001f26414439c8d03fc4b9ca912cefd5cb508c9605",
+    "0x000000000000000000000000684e3bb8522083676adf3219fdd0cbf9d1c2aa13",
+    "0x0000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982",
+    "0x0000000000000000000000010000000000000001000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af31550000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000000160000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+    "0x0000000000000000000000010000000000000003000000000000000000000000bd3fa81b58ba92a82136038b25adec7066af31550000000000000000000000006b25532e1060ce10cc3b0a99e5683b91bfde6982000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e4700000000000000000000000000000000000000000000000000000000000000010000000000000000000000001645674ece3f407ad3818a8b5a22f9fad2ab7e47",
+    "0x3fac1d0b2587ef17a8e78bebacee83b901d28cdccf662327f767efcebe6bdb3813bfc3bbd2affab5dcf5990010f7d0b99bbac685edab990ee023b9dc7175dca61ba62b93587a2fe7a0da2666df8ea3ccc91dbffab117a1f961a930ba47013e7a2a42cf8fae5b204a67172650be79fe79f5ab9edc79674f87b1b75a2c5f902acff31b",
+    "0x624279d0c9b16adc9812cb93c391d1c5ac55d2d14c3263be1689a17686fc7b6a",
+    "0xa5eca6dbc976d93e7d4056fcf104e0607b603ca82dc34d5fb8a64faab7285292",
+    "0xe7c12089572f7aa0c3aa76294f26d14663384f4461fe2c92039a76ad96a835da",
+    "0xf9dbc02e67a95abc6e276697f699d0015ca6050fb42471d1efd10e9a127e5e432c3e90db95a393409707f50018e47901e31539ea8df5cb756d96a3a5964b9e3a1b1bd1d1e4f09e6862357e839bc6154a3407a81a43c3b2c857a1930f6e02e48751188382f9ee9ad32024ca243ba6eb70107365ebdec51ee6c11701e53f07249daa1b",
+    "\u00ab1\u00bb"
+   ],
+   "strings": []
+  },
+  "writes": {
+   "0": {
+    "n": 1,
+    "names": [
+     "_rescuer"
+    ],
+    "unattributed": 0
+   },
+   "1": {
+    "n": 1,
+    "names": [
+     "localMinter"
+    ],
+    "unattributed": 0
+   },
+   "2": {
+    "n": 1,
+    "names": [
+     "remoteTokenMessengers[#1]"
+    ],
+    "unattributed": 0
+   },
+   "3": {
+    "n": 1,
+    "names": [
+     "remoteTokenMessengers[#1]"
+    ],
+    "unattributed": 0
+   },
+   "4": {
+    "n": 1,
+    "names": [
+     "remoteTokenMessengers[#1]"
+    ],
+    "unattributed": 0
+   },
+   "5": {
+    "n": 1,
+    "names": [
+     "_pendingOwner"
+    ],
+    "unattributed": 0
+   },
+   "6": {
+    "n": 2,
+    "names": [
+     "_owner",
+     "_pendingOwner"
+    ],
+    "unattributed": 0
+   }
+  },
+  "blind_slots": {},
+  "blind_slot_count": 0,
+  "blind_slot_groups": {},
+  "raw_slots": {},
+  "coverage": {
+   "_owner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_pendingOwner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_rescuer": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "localMinter": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "remoteTokenMessengers": {
+    "slots_read": 6,
+    "written_slots_read": 1
+   }
+  }
+ },
+ "block_ts": {
+  "0": 1677628307,
+  "1": 1677628379,
+  "2": 1677628415,
+  "3": 1677630695,
+  "4": 1677630947,
+  "5": 1680015299,
+  "6": 1680036071,
+  "7": 1680880739,
+  "8": 1681831679,
+  "10": 1682003879
+ },
+ "block_no": {
+  "0": 11,
+  "1": 13,
+  "2": 15,
+  "3": 17,
+  "4": 19,
+  "5": 21,
+  "6": 23,
+  "7": 25,
+  "8": 27,
+  "10": 29
+ },
+ "time_base": 1677628307,
+ "deployment_time": 1677628295,
+ "probe_time": 1682004720
+}

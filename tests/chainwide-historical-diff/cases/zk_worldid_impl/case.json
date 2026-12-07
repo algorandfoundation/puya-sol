@@ -1,0 +1,607 @@
+{
+ "tag": "zk_worldid_impl",
+ "host": "eth.blockscout.com",
+ "address": "0x163b09b4fe21177c455d850bd815b6d583732432",
+ "solc_settings": {
+  "optimizer": {
+   "details": {
+    "cse": true,
+    "deduplicate": true,
+    "inliner": true,
+    "peephole": true,
+    "yul": true
+   },
+   "enabled": true,
+   "runs": 200
+  },
+  "viaIR": null,
+  "evmVersion": "london"
+ },
+ "name": "WorldIDRouterImplV1",
+ "compiler_version": "0.8.19+commit.7dd6d404",
+ "creation": {
+  "creator": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+  "hash": "0xe9a04219f30615a95b77bcb3a04e3d62ad456573302a541bc3a5086be55dc9d6",
+  "ts": 1688036939,
+  "block": 17584562
+ },
+ "ctor_args_hex": "",
+ "abi": [
+  {
+   "inputs": [],
+   "stateMutability": "nonpayable",
+   "type": "constructor"
+  },
+  {
+   "inputs": [],
+   "name": "CannotRenounceOwnership",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "ExpiredRoot",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "GroupIsDisabled",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "ImplementationNotInitialized",
+   "type": "error"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    }
+   ],
+   "name": "NoSuchGroup",
+   "type": "error"
+  },
+  {
+   "inputs": [],
+   "name": "NonExistentRoot",
+   "type": "error"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "previousAdmin",
+     "type": "address"
+    },
+    {
+     "indexed": false,
+     "internalType": "address",
+     "name": "newAdmin",
+     "type": "address"
+    }
+   ],
+   "name": "AdminChanged",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "beacon",
+     "type": "address"
+    }
+   ],
+   "name": "BeaconUpgraded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "identityManager",
+     "type": "address"
+    }
+   ],
+   "name": "GroupAdded",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    }
+   ],
+   "name": "GroupDisabled",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "contract IWorldID",
+     "name": "initialGroupIdentityManager",
+     "type": "address"
+    }
+   ],
+   "name": "GroupIdentityManagerRouterImplInitialized",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "oldIdentityManager",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newIdentityManager",
+     "type": "address"
+    }
+   ],
+   "name": "GroupUpdated",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": false,
+     "internalType": "uint8",
+     "name": "version",
+     "type": "uint8"
+    }
+   ],
+   "name": "Initialized",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferStarted",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "previousOwner",
+     "type": "address"
+    },
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "OwnershipTransferred",
+   "type": "event"
+  },
+  {
+   "anonymous": false,
+   "inputs": [
+    {
+     "indexed": true,
+     "internalType": "address",
+     "name": "implementation",
+     "type": "address"
+    }
+   ],
+   "name": "Upgraded",
+   "type": "event"
+  },
+  {
+   "inputs": [],
+   "name": "acceptOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "contract IWorldID",
+     "name": "groupIdentityManager",
+     "type": "address"
+    }
+   ],
+   "name": "addGroup",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    }
+   ],
+   "name": "disableGroup",
+   "outputs": [
+    {
+     "internalType": "contract IWorldID",
+     "name": "oldTarget",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "groupCount",
+   "outputs": [
+    {
+     "internalType": "uint256",
+     "name": "count",
+     "type": "uint256"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "contract IWorldID",
+     "name": "initialGroupIdentityManager",
+     "type": "address"
+    }
+   ],
+   "name": "initialize",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "owner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "pendingOwner",
+   "outputs": [
+    {
+     "internalType": "address",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "proxiableUUID",
+   "outputs": [
+    {
+     "internalType": "bytes32",
+     "name": "",
+     "type": "bytes32"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [],
+   "name": "renounceOwnership",
+   "outputs": [],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "groupNumber",
+     "type": "uint256"
+    }
+   ],
+   "name": "routeFor",
+   "outputs": [
+    {
+     "internalType": "contract IWorldID",
+     "name": "",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "view",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newOwner",
+     "type": "address"
+    }
+   ],
+   "name": "transferOwnership",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "contract IWorldID",
+     "name": "newTargetAddress",
+     "type": "address"
+    }
+   ],
+   "name": "updateGroup",
+   "outputs": [
+    {
+     "internalType": "contract IWorldID",
+     "name": "oldTarget",
+     "type": "address"
+    }
+   ],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newImplementation",
+     "type": "address"
+    }
+   ],
+   "name": "upgradeTo",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "address",
+     "name": "newImplementation",
+     "type": "address"
+    },
+    {
+     "internalType": "bytes",
+     "name": "data",
+     "type": "bytes"
+    }
+   ],
+   "name": "upgradeToAndCall",
+   "outputs": [],
+   "stateMutability": "payable",
+   "type": "function"
+  },
+  {
+   "inputs": [
+    {
+     "internalType": "uint256",
+     "name": "groupId",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "root",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "signalHash",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "nullifierHash",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256",
+     "name": "externalNullifierHash",
+     "type": "uint256"
+    },
+    {
+     "internalType": "uint256[8]",
+     "name": "proof",
+     "type": "uint256[8]"
+    }
+   ],
+   "name": "verifyProof",
+   "outputs": [],
+   "stateMutability": "nonpayable",
+   "type": "function"
+  }
+ ],
+ "txns": [
+  {
+   "hash": "0xe9a04219f30615a95b77bcb3a04e3d62ad456573302a541bc3a5086be55dc9d6#proxy-constructor-initializer",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0xc4d66de80000000000000000000000003310846ee4250603e6ac6e4904e7e1667a1b248a",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1688036939,
+   "block": 17584562,
+   "txindex": -1,
+   "internal": true,
+   "setup": "proxy-constructor-initializer"
+  },
+  {
+   "hash": "0x6530c1d8a19f8d089d082a0036de853a10c1051c7b1e342c28063372152b4c70",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0xf9515f1b000000000000000000000000316350d3ec608ffc30b01dcb7475de1c676ce910",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1688036963,
+   "block": 17584564,
+   "txindex": 14
+  },
+  {
+   "hash": "0x471bc755f597bae6ded539d1d070b76c24a7522b4d1ebd5a84bc9c3516c6ac96",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0x84ac1e620000000000000000000000000000000000000000000000000000000000000001000000000000000000000000f7134ce138832c1456f2a91d64621ee90c2bddea",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1688671295,
+   "block": 17636843,
+   "txindex": 92
+  },
+  {
+   "hash": "0xbc6dd9dd3571edc961320fe8ed9f582bfcabcee126ffd096f427ccd730700644",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0x3659cfe600000000000000000000000031b0e17db1d02b079177698df2ed7037fc1d0b2c",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1688977931,
+   "block": 17662099,
+   "txindex": 106
+  },
+  {
+   "hash": "0xc444715b8ada761c84dd468bddc5958edb24f1b819b1503c21c6933ddb52064a",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0xf9515f1b0000000000000000000000005fb49f5b63421bd43c72f3a9d23547e977c63285",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1727900555,
+   "block": 20880176,
+   "txindex": 83
+  },
+  {
+   "hash": "0xd8736e46343ae4a9a67093850d2f17ed4bd2b99343f53f21577287f43cd16c1e",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0xf9515f1b000000000000000000000000d9f2a4fff0c1909272ea9b393613dcb2a27b1137",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1728919607,
+   "block": 20964689,
+   "txindex": 80
+  },
+  {
+   "hash": "0xa394b8b96ea1a2dda01f259c93d864112915b5bd91b6d236c2c4c22de4cb2392",
+   "from": "0x2b555120192c4760dcb7ac499f455726f45e448e",
+   "input": "0x3bc778e31d187e57d5e5c6a29d9df556b79459dd5c90cfbd06c704f51dcab94f52e56874000000000000000000000000000000000000000000000000000000000000000100f509355590b8ff852e45f82c1bac0d6f3c38c135aaa6e8c9ecc4034c3d13aa097b51e9dac120972bdfc9b6250f4f81ebd3c9084b0ecbcbb661dd25bf31dcdd00d55226d3ac2b96ecce46a68e65367ae6549997538ac13231238176fcc258680b6d2d640477d6ed42010e2b6eaafeff920989172ce4f3a0cf7c8ca8c632f8e32197a94cf99ffa82785f0e61325eef0d6ed48cc6ca5a6f117daf575f8c5601bf036df5e14ec4d7d2c4f315a49e0f45247450bedf7e07590875ae40111b045fbd07efa3bcab5ea0f92c02b4bce517d822503fb0f06cb5c1c0ef579c9056193c0e2b949ef66c986dc0424060456d1133a64b496b437a19ae55fc4873bc408d850f238f5b8021757374ded33b6b36618be72a836be7277d101d032bdf7852f6038225c954a273837196c0fdee0db4de0e88770e0c0493f47f4473de29b266b243701f5aa94cf700cc10e67a6d2d9559993b3649af7422b9f4af99cbfe3136e27928",
+   "value": 0,
+   "hist_ok": false,
+   "ts": 1735729643,
+   "block": 21529213,
+   "txindex": 80
+  },
+  {
+   "hash": "0x089f10b54c477ade031fb38e8b46de1c27e6aa1ded3efb85e1cdf965cd9b2278",
+   "from": "0x2b555120192c4760dcb7ac499f455726f45e448e",
+   "input": "0x3bc778e3141f3ad97edd3bd7b14c2421373bfad9a10b5a429bf860c50b57514a06c3ef07000000000000000000000000000000000000000000000000000000000000000100f509355590b8ff852e45f82c1bac0d6f3c38c135aaa6e8c9ecc4034c3d13aa267ad5d9764e77733f0dcf2f714eebfea65428a4489ca3bd979e95cb76cd92ae00adb97727d0a4c960a06efa43e6cd4ceb4ef6f5e41e627682db5fac3db5f4bf09fc77133a8b6e5ca972ec31da8e6c933cf4c03c85ffcd18ac9962f970cfa6f52ffaa4ed7377f1113b4a42a0535e4d65706c721276a55f9fba8af320733d77041908afb7dc65c04ab34c031907f035e58d578c0218ca8360610a5413ff16141901d471dfa67298fc3f8821753d53cbb332f9d60fd7b6cda7e03816b29dcb122c2439d7c11b16563bcb1a410846e95ff6f6125876559e55a09a638337eef12393215682d28358b1674504c6bc4f458ff6171f55046803335e6c6d0c47ba5838f0242315391667785b61d162262837490becf7d86c5da85450499b30d2d88ad2b00458dd549abaa9d4fa8ee07b03ea9b8f6fadbed2d7f034a858a1bf09cb530ce5",
+   "value": 0,
+   "hist_ok": false,
+   "ts": 1735731395,
+   "block": 21529358,
+   "txindex": 34
+  },
+  {
+   "hash": "0xfae96edc81b79e38396fdfe6a2313ae420d1a7379494461fd4107632e739214e",
+   "from": "0x96d55bd9c8c4706fed243c1e15825ff7854920fa",
+   "input": "0xf2fde38b000000000000000000000000c534a745bffaf9466ed7b47fa23b0177b99a3e77",
+   "value": 0,
+   "hist_ok": true,
+   "ts": 1742902199,
+   "block": 22123628,
+   "txindex": 175
+  }
+ ],
+ "proxy": {
+  "implementation": "0x8c7b929f59267dff86392f08d03df40f04cf50b3",
+  "constructor_implementation": "0x8c7b929f59267dff86392f08d03df40f04cf50b3",
+  "initializer": "0xc4d66de80000000000000000000000003310846ee4250603e6ac6e4904e7e1667a1b248a"
+ },
+ "multifile": {
+  "main": "src/WorldIDRouterImplV1.sol",
+  "files": [
+   "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/interfaces/draft-IERC1822Upgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/proxy/ERC1967/ERC1967UpgradeUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/proxy/beacon/IBeaconUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+   "lib/openzeppelin-contracts-upgradeable/contracts/utils/StorageSlotUpgradeable.sol",
+   "src/WorldIDRouterImplV1.sol",
+   "src/abstract/WorldIDImpl.sol",
+   "src/interfaces/IBaseWorldID.sol",
+   "src/interfaces/IWorldID.sol",
+   "src/interfaces/IWorldIDGroups.sol",
+   "src/utils/CheckInitialized.sol"
+  ],
+  "remappings": [
+   "@zk-kit/=lib/zk-kit/packages/",
+   "contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+   "ds-test/=lib/ds-test/src/",
+   "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+   "forge-std/=lib/forge-std/src/",
+   "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+   "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+   "openzeppelin/=lib/openzeppelin-contracts/contracts/",
+   "semaphore/=lib/semaphore/packages/contracts/contracts/",
+   "solmate/=lib/solmate/src/",
+   "zk-kit/=lib/zk-kit/"
+  ]
+ }
+}

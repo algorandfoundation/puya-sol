@@ -1,0 +1,1039 @@
+{
+ "port": {
+  "repo": "https://github.com/paradigmxyz/solady",
+  "branch": "feat/safe-solady-no-assembly",
+  "commit": "45e8ec99874c6e0912d72bcdaaccfb394d27e532"
+ },
+ "upstream": {
+  "version": "solady 0.1.26",
+  "archive": "benchmarks/checked/upstream-solady-0.1.26.json.gz",
+  "archive_sha256": "c11acaeeacb1e3b2fbf8d30751a8a1ed946ba5dd2bc83c59fdc987418e70da1a"
+ },
+ "legs": {
+  "upstream": {
+   "src/auth/EnumerableRoles.sol": {
+    "sha256": "12f867e77535f0758b606b20c499cfb29e6c07e9b54965c95d6f34ea9eaf9af5",
+    "assembly_blocks": 9
+   },
+   "src/auth/TimedRoles.sol": {
+    "sha256": "8a85f918e118d7a3825ea72d8ff82a9ba5c2e4d829da2a49accd3d1686cfa3fe",
+    "assembly_blocks": 6
+   },
+   "src/tokens/ERC20.sol": {
+    "sha256": "0b96ce470f2ab3facccaa56c7aa9dd244dffb967ac9331f0747b5ad1c68f203d",
+    "assembly_blocks": 19
+   },
+   "src/tokens/ERC20Votes.sol": {
+    "sha256": "72440a39e14cf4f89b01437b65bfceb352cd5464e22377cfb4a42bcf3eae554b",
+    "assembly_blocks": 14
+   },
+   "src/tokens/ERC2981.sol": {
+    "sha256": "090d8f7e593c092bff01fa09ed2656d8fa852de63736aa31c675037ce5b5244f",
+    "assembly_blocks": 6
+   },
+   "src/tokens/ERC4626.sol": {
+    "sha256": "a79fe7cd292419cfe1e9ab6159826af240d7ad241acd98e20491f25e3b711626",
+    "assembly_blocks": 5
+   },
+   "src/tokens/ERC6909.sol": {
+    "sha256": "95a71e603f48e503a9d2c386de4c2760d8f15830b08a1461c7caaa47481c34db",
+    "assembly_blocks": 13
+   },
+   "src/tokens/WETH.sol": {
+    "sha256": "0877e6516286a9afd60eac6700f5c032a0df1f9228bffa8763cf093ec6652bf0",
+    "assembly_blocks": 1
+   },
+   "src/utils/Base58.sol": {
+    "sha256": "1c66bec2bac6ecf82600a6fe3708854fb8c1daaf372291d9cecdc90ca0ada542",
+    "assembly_blocks": 4
+   },
+   "src/utils/Base64.sol": {
+    "sha256": "e36796deff15768dece161909e678b38e9e2a5d388c3cfd3649686748b373f15",
+    "assembly_blocks": 2
+   },
+   "src/utils/CallContextChecker.sol": {
+    "sha256": "cf7eba6f88a68a2919351f7842beb16746d47a39f90f2bd8c16fe8c1fe26aa76",
+    "assembly_blocks": 2
+   },
+   "src/utils/DateTimeLib.sol": {
+    "sha256": "cb4c3e6b09cd71ba78abacf1b86da4bc1b9d888daacd20fe5155e623c163f4ff",
+    "assembly_blocks": 8
+   },
+   "src/utils/ECDSA.sol": {
+    "sha256": "0b68e5d43f68add72d3ab0f77458bbcc68e197b8e78303b3a92639712d84d516",
+    "assembly_blocks": 15
+   },
+   "src/utils/EIP712.sol": {
+    "sha256": "2b48ebd5ce96632de7fb20298c4cfca00f190d87611c1952a17516c2d226a302",
+    "assembly_blocks": 7
+   },
+   "src/utils/EnumerableMapLib.sol": {
+    "sha256": "686a17ba2c9a4772701aa94259998cf68d2ba3466307fcca8ba90503753b53a7",
+    "assembly_blocks": 1
+   },
+   "src/utils/EnumerableSetLib.sol": {
+    "sha256": "0b6bd7ea9c7ba1b66257cca2db963cff368a23617d303a3e9b8baf445aa0f211",
+    "assembly_blocks": 27
+   },
+   "src/utils/FixedPointMathLib.sol": {
+    "sha256": "bb0c06fe117d69df9bff7baf442255aa114e1c01d1ebe077213e2eb4e06ae2d6",
+    "assembly_blocks": 71
+   },
+   "src/utils/Initializable.sol": {
+    "sha256": "1e19d6e3793ad8b5334b29e2fa5455ed5deec1d2f642d2ad9c3e5c013534ac1e",
+    "assembly_blocks": 8
+   },
+   "src/utils/JSONParserLib.sol": {
+    "sha256": "5f02240efa9f88bdb6f77ad155e956f4125f1336613a892f52abf9c8d50f61a5",
+    "assembly_blocks": 20
+   },
+   "src/utils/LibBit.sol": {
+    "sha256": "9c7932cd2f55aab2e2dc1a80886a27e5dceec8c6305eb0a3b5f56896b4038096",
+    "assembly_blocks": 19
+   },
+   "src/utils/LibBitmap.sol": {
+    "sha256": "d73451ca9df38ce13bec64fa4f96b81c434c27d3abdec0ef5f88bb5d7218780a",
+    "assembly_blocks": 9
+   },
+   "src/utils/LibBytes.sol": {
+    "sha256": "163fbab6b2c84609c55371ec54e1dc029b85e97bd6b3db6df141ce75795eefa9",
+    "assembly_blocks": 33
+   },
+   "src/utils/LibMap.sol": {
+    "sha256": "7714f489086a0dd952ac2bd736743b10d437b94333c5d1f5589db031aab265ce",
+    "assembly_blocks": 10
+   },
+   "src/utils/LibPRNG.sol": {
+    "sha256": "4be5877d780203eb1b3c89c49e6f0d47b2441fb47a29492650be2c4175e26b00",
+    "assembly_blocks": 19
+   },
+   "src/utils/LibRLP.sol": {
+    "sha256": "2fe4210157d42c65c503d00efd187b2b6303eaff6fa9da3b740c8fd5642d37ba",
+    "assembly_blocks": 12
+   },
+   "src/utils/LibString.sol": {
+    "sha256": "af977db918909a91c1613df076cd0b893bbf7193dec824a91a6e45c5b9696cd1",
+    "assembly_blocks": 33
+   },
+   "src/utils/MerkleTreeLib.sol": {
+    "sha256": "b5edc44dc0ecd2d92a43d998e6777ee410753383a3c25d1d8af4e7871d4fd186",
+    "assembly_blocks": 8
+   },
+   "src/utils/SafeCastLib.sol": {
+    "sha256": "a064c3a6359fd735209fb9afe438978217bfff542c7173b6ce052325ebc2a045",
+    "assembly_blocks": 1
+   },
+   "src/utils/SafeTransferLib.sol": {
+    "sha256": "9d3f890f184b26b67f56097085e8a3286089a1c77e390f1a5bd4498cbeb0956e",
+    "assembly_blocks": 24
+   },
+   "src/utils/SemVerLib.sol": {
+    "sha256": "9f6b81c259f150c57661026a6264af96af291c0a9d515a5727777db81e5e5f92",
+    "assembly_blocks": 1
+   },
+   "src/utils/SignatureCheckerLib.sol": {
+    "sha256": "b67fa4ac16387785d2c4d271fecd8872db043cc0dcdfc2cbf70eeb0c2aa287e5",
+    "assembly_blocks": 13
+   },
+   "src/utils/UUPSUpgradeable.sol": {
+    "sha256": "0fb6a86f49d57cd7d5a82ad8d4aa7b880511b4f790c1bbd5c8a0d95b49c5287f",
+    "assembly_blocks": 1
+   },
+   "src/utils/UpgradeableBeacon.sol": {
+    "sha256": "0615b20c9ef85ae5e8ff33e543edb914bb88c9e001f72f3c81985238622da08e",
+    "assembly_blocks": 6
+   },
+   "test/utils/Brutalizer.sol": {
+    "sha256": "a62504f701555a9a7c3b617a34d78b44994a0f60db26ce49f3f43d20f6af3254",
+    "assembly_blocks": 75
+   },
+   "test/utils/mocks/MockCallContextChecker.sol": {
+    "sha256": "398c00f73a0bd81719d0fe2ee1d22de08819a7b545d8921750d6cbb2e486c363",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockEIP712.sol": {
+    "sha256": "deb521a29da7096f6260d5aa8e42624fddc0966005f01947af65a53d32fd26c9",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC20.sol": {
+    "sha256": "74108c0d2fe81c86bbd83381fdfa9ad357ce9d45975f4c1484e345dc2446e69d",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC20Votes.sol": {
+    "sha256": "fce9fb7818927dcfc685e2b2989186f852312c6eb22ac6682459e6eccd39c264",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC2981.sol": {
+    "sha256": "6b75970bf31ba22386db574546da6541a61ac0234b4cc4e64d374ec3f599c84b",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC4626.sol": {
+    "sha256": "c4c45625cb30afdcc640a382eb4ca374da09dced259842489afb987046b5b797",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC6909.sol": {
+    "sha256": "c6d612eb36a0d886d0790d1b260b634bb54c004414378d5ac3c6a8447822e3ff",
+    "assembly_blocks": 2
+   },
+   "test/utils/mocks/MockEnumerableRoles.sol": {
+    "sha256": "8e58535339a985eb010277b5d40957c763d15a6d1b9d7fde7e3afb3e2a7472d2",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockInitializable.sol": {
+    "sha256": "9d86caadccb74690778cf08f9d239a3bf7a7e875634ce040abd925a62a931df1",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockTimedRoles.sol": {
+    "sha256": "951c8de1b6afeae2243c61c90ae2e126134e8430c698a33046c181576c5b60b2",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockUUPSImplementation.sol": {
+    "sha256": "722cfe4c2336ef32d2d4bb34169a4343128444d1179a7081e50b4f2541c0737b",
+    "assembly_blocks": 0
+   }
+  },
+  "safe": {
+   "src/auth/EnumerableRoles.sol": {
+    "sha256": "118cc8f3f505e86ab9479e8d701ea8da9288dad823e3da6370e2e947b07f2062",
+    "assembly_blocks": 0
+   },
+   "src/auth/TimedRoles.sol": {
+    "sha256": "2c39833d892a8d21fae1b9d15366db2069627706baea77ffb1fc6be947e7e9ba",
+    "assembly_blocks": 0
+   },
+   "src/tokens/ERC20.sol": {
+    "sha256": "a5797cf774ea5bf2252ce3eca824e318a142e7739d84052b5bb285b392c85ef1",
+    "assembly_blocks": 0
+   },
+   "src/tokens/ERC20Votes.sol": {
+    "sha256": "4e6d43ceb5175f23d26c1bce830ba457173af3fb669ff67c34a24716f53b3d23",
+    "assembly_blocks": 0
+   },
+   "src/tokens/ERC2981.sol": {
+    "sha256": "fce7f5215042c61d3ae6b6cd3a0475bd089adaf10e1ccb326d15df097b3c94dd",
+    "assembly_blocks": 0
+   },
+   "src/tokens/ERC4626.sol": {
+    "sha256": "1dc8133ab502e98743529d06851ec5363dec4d8a923f3795939376e4a82ab054",
+    "assembly_blocks": 0
+   },
+   "src/tokens/ERC6909.sol": {
+    "sha256": "84995ae441aced67d6e49a1f33c40752d7d2cd45f37a8587f8ce7fda97bb66d8",
+    "assembly_blocks": 0
+   },
+   "src/tokens/WETH.sol": {
+    "sha256": "0be16bc42f3676a072a523996b9392a5454c32500a9c038529c48a6bedab6162",
+    "assembly_blocks": 0
+   },
+   "src/utils/Base58.sol": {
+    "sha256": "4f35591fa879ec84d24676fc7dc6478998afa5246670445a585dc91ab8050610",
+    "assembly_blocks": 0
+   },
+   "src/utils/Base64.sol": {
+    "sha256": "8b62aa43dfa14973cc538141bd0bc2aa92746ea9b0f2c749f0d963bc6f80217e",
+    "assembly_blocks": 0
+   },
+   "src/utils/CallContextChecker.sol": {
+    "sha256": "7c17d8c0d4ea271c52395bc8923cfc19b433ff77109debfff5c59de973c24e1b",
+    "assembly_blocks": 0
+   },
+   "src/utils/DateTimeLib.sol": {
+    "sha256": "17c65dd93b62b1792a6c9548cf93205fa200fd6fcdbceabf04244657e8a8b5db",
+    "assembly_blocks": 0
+   },
+   "src/utils/ECDSA.sol": {
+    "sha256": "a5f2b8c55c027437fa05fa72d7f010ee9f9e5ed439674b984c5c5132918e34a4",
+    "assembly_blocks": 0
+   },
+   "src/utils/EIP712.sol": {
+    "sha256": "4700f405fcbc5bb37d0d2f84c458b418243241c3a5649c5c932bf5331989ef8e",
+    "assembly_blocks": 0
+   },
+   "src/utils/EnumerableMapLib.sol": {
+    "sha256": "5500ac6b6365002f4298a2a537e42068aea91e09b4911b3641aef19c019e3fa8",
+    "assembly_blocks": 0
+   },
+   "src/utils/EnumerableSetLib.sol": {
+    "sha256": "463f5641a0bdc9da54fee6d3ef77022d0d9952bc4857c0c0e3a5632f37eb8f67",
+    "assembly_blocks": 0
+   },
+   "src/utils/FixedPointMathLib.sol": {
+    "sha256": "a08c3d72ffd962328bb60c110a05fd6ef1d60c408310d71af73146844a0d44c6",
+    "assembly_blocks": 0
+   },
+   "src/utils/Initializable.sol": {
+    "sha256": "3f8b05397165b16e2f7fa8fbd313c675fc45a2daaf0f3516bd0704517dcae605",
+    "assembly_blocks": 0
+   },
+   "src/utils/JSONParserLib.sol": {
+    "sha256": "fb69d2286dc11fb785c860a61158821834c0fede2c26899146e1d2971e60fe91",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibBit.sol": {
+    "sha256": "d844e6d50a713f15d5c9ad14dd9e2cf287cd235de6f6b81112ddf6773a1c4bd2",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibBitmap.sol": {
+    "sha256": "4121ffe2abce741de59414835570faba103c18eb8db28317f4bf0222ab0b0a2c",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibBytes.sol": {
+    "sha256": "a2a1f4281ee16741bab23efe43e751ea64548a7b2b46d3b2cd0eabc222135752",
+    "assembly_blocks": 12
+   },
+   "src/utils/LibMap.sol": {
+    "sha256": "3d4b3488e617106201d10f26a9fb9470aa45d5da803d1bc6c3219cbde1d0837a",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibPRNG.sol": {
+    "sha256": "0d33aa7b9f6600c28abc3cc7288fbdc9414b2029b832266456f344c08aa4a005",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibRLP.sol": {
+    "sha256": "757434c38a1bc7fd033e6656874054582cf4bce171d9d964170f9a5b433f6c27",
+    "assembly_blocks": 0
+   },
+   "src/utils/LibString.sol": {
+    "sha256": "3f91600c8f5fdb64a9d36cdcee7e7a256209eda40f1589cbede0b1f5716c3ed4",
+    "assembly_blocks": 6
+   },
+   "src/utils/MerkleTreeLib.sol": {
+    "sha256": "a9b6735fbaeb39bd6cc7a3ae10f69c7cdb73814e7895c8c9b974d76d2b729299",
+    "assembly_blocks": 0
+   },
+   "src/utils/SafeCastLib.sol": {
+    "sha256": "05a9c79aa548cfd2a6e4e6419925f82c8792703cce8e3aa6b83c989108b7613a",
+    "assembly_blocks": 0
+   },
+   "src/utils/SafeTransferLib.sol": {
+    "sha256": "f7fd782dbf288fbb7173fecab728ad800603c4edccf02b89976f7988af490419",
+    "assembly_blocks": 4
+   },
+   "src/utils/SemVerLib.sol": {
+    "sha256": "b85151c74b5a2c311355430bdadd7e7362a4b66e3d1de71394253cf8c829a7a4",
+    "assembly_blocks": 0
+   },
+   "src/utils/SignatureCheckerLib.sol": {
+    "sha256": "06ed518ee729cda2f5846406056013e11250b0e205d8709bc65539ffec329f40",
+    "assembly_blocks": 0
+   },
+   "src/utils/UUPSUpgradeable.sol": {
+    "sha256": "5e3cd0f16a6b091617c9def6ddd92e645429b42a62e03513c5456174a41eb50b",
+    "assembly_blocks": 4
+   },
+   "src/utils/UpgradeableBeacon.sol": {
+    "sha256": "1981ffadfc76956a96f6ca30d113b95703b5cb9b6e850ddab14580cd727dd781",
+    "assembly_blocks": 0
+   },
+   "test/utils/Brutalizer.sol": {
+    "sha256": "a62504f701555a9a7c3b617a34d78b44994a0f60db26ce49f3f43d20f6af3254",
+    "assembly_blocks": 75
+   },
+   "test/utils/mocks/MockCallContextChecker.sol": {
+    "sha256": "398c00f73a0bd81719d0fe2ee1d22de08819a7b545d8921750d6cbb2e486c363",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockEIP712.sol": {
+    "sha256": "deb521a29da7096f6260d5aa8e42624fddc0966005f01947af65a53d32fd26c9",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC20.sol": {
+    "sha256": "74108c0d2fe81c86bbd83381fdfa9ad357ce9d45975f4c1484e345dc2446e69d",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC20Votes.sol": {
+    "sha256": "fce9fb7818927dcfc685e2b2989186f852312c6eb22ac6682459e6eccd39c264",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC2981.sol": {
+    "sha256": "6b75970bf31ba22386db574546da6541a61ac0234b4cc4e64d374ec3f599c84b",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC4626.sol": {
+    "sha256": "c4c45625cb30afdcc640a382eb4ca374da09dced259842489afb987046b5b797",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockERC6909.sol": {
+    "sha256": "c6d612eb36a0d886d0790d1b260b634bb54c004414378d5ac3c6a8447822e3ff",
+    "assembly_blocks": 2
+   },
+   "test/utils/mocks/MockEnumerableRoles.sol": {
+    "sha256": "8e58535339a985eb010277b5d40957c763d15a6d1b9d7fde7e3afb3e2a7472d2",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockInitializable.sol": {
+    "sha256": "9d86caadccb74690778cf08f9d239a3bf7a7e875634ce040abd925a62a931df1",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockTimedRoles.sol": {
+    "sha256": "951c8de1b6afeae2243c61c90ae2e126134e8430c698a33046c181576c5b60b2",
+    "assembly_blocks": 0
+   },
+   "test/utils/mocks/MockUUPSImplementation.sol": {
+    "sha256": "722cfe4c2336ef32d2d4bb34169a4343128444d1179a7081e50b4f2541c0737b",
+    "assembly_blocks": 0
+   }
+  }
+ },
+ "libraries": {
+  "Base58": {
+   "source": "src/utils/Base58.sol",
+   "wrapped": [
+    "decode(string)",
+    "decodeWord(string)",
+    "encode(bytes)",
+    "encodeWord(bytes32)"
+   ],
+   "skipped": {}
+  },
+  "Base64": {
+   "source": "src/utils/Base64.sol",
+   "wrapped": [
+    "decode(string)",
+    "encode(bytes)",
+    "encode(bytes,bool)",
+    "encode(bytes,bool,bool)"
+   ],
+   "skipped": {}
+  },
+  "DateTimeLib": {
+   "source": "src/utils/DateTimeLib.sol",
+   "wrapped": [
+    "addDays(uint256,uint256)",
+    "addHours(uint256,uint256)",
+    "addMinutes(uint256,uint256)",
+    "addMonths(uint256,uint256)",
+    "addSeconds(uint256,uint256)",
+    "addYears(uint256,uint256)",
+    "dateTimeToTimestamp(uint256,uint256,uint256,uint256,uint256,uint256)",
+    "dateToEpochDay(uint256,uint256,uint256)",
+    "dateToTimestamp(uint256,uint256,uint256)",
+    "daysInMonth(uint256,uint256)",
+    "diffDays(uint256,uint256)",
+    "diffHours(uint256,uint256)",
+    "diffMinutes(uint256,uint256)",
+    "diffMonths(uint256,uint256)",
+    "diffSeconds(uint256,uint256)",
+    "diffYears(uint256,uint256)",
+    "epochDayToDate(uint256)",
+    "isLeapYear(uint256)",
+    "isSupportedDate(uint256,uint256,uint256)",
+    "isSupportedDateTime(uint256,uint256,uint256,uint256,uint256,uint256)",
+    "isSupportedEpochDay(uint256)",
+    "isSupportedTimestamp(uint256)",
+    "isWeekEnd(uint256)",
+    "mondayTimestamp(uint256)",
+    "nthWeekdayInMonthOfYearTimestamp(uint256,uint256,uint256,uint256)",
+    "subDays(uint256,uint256)",
+    "subHours(uint256,uint256)",
+    "subMinutes(uint256,uint256)",
+    "subMonths(uint256,uint256)",
+    "subSeconds(uint256,uint256)",
+    "subYears(uint256,uint256)",
+    "timestampToDate(uint256)",
+    "timestampToDateTime(uint256)",
+    "weekday(uint256)"
+   ],
+   "skipped": {}
+  },
+  "ECDSA": {
+   "source": "src/utils/ECDSA.sol",
+   "wrapped": [
+    "canonicalHash(bytes)",
+    "canonicalHash(bytes32,bytes32)",
+    "canonicalHash(uint8,bytes32,bytes32)",
+    "canonicalHashCalldata(bytes)",
+    "emptySignature()",
+    "recover(bytes32,bytes)",
+    "recover(bytes32,bytes32,bytes32)",
+    "recover(bytes32,uint8,bytes32,bytes32)",
+    "recoverCalldata(bytes32,bytes)",
+    "toEthSignedMessageHash(bytes)",
+    "toEthSignedMessageHash(bytes32)",
+    "tryRecover(bytes32,bytes)",
+    "tryRecover(bytes32,bytes32,bytes32)",
+    "tryRecover(bytes32,uint8,bytes32,bytes32)",
+    "tryRecoverCalldata(bytes32,bytes)"
+   ],
+   "skipped": {}
+  },
+  "EnumerableMapLib": {
+   "source": "src/utils/EnumerableMapLib.sol",
+   "wrapped": [
+    "at(struct EnumerableMapLib.AddressToAddressMap,uint256)",
+    "at(struct EnumerableMapLib.AddressToBytes32Map,uint256)",
+    "at(struct EnumerableMapLib.AddressToUint256Map,uint256)",
+    "at(struct EnumerableMapLib.Bytes32ToAddressMap,uint256)",
+    "at(struct EnumerableMapLib.Bytes32ToBytes32Map,uint256)",
+    "at(struct EnumerableMapLib.Bytes32ToUint256Map,uint256)",
+    "at(struct EnumerableMapLib.Uint256ToAddressMap,uint256)",
+    "at(struct EnumerableMapLib.Uint256ToBytes32Map,uint256)",
+    "at(struct EnumerableMapLib.Uint256ToUint256Map,uint256)",
+    "contains(struct EnumerableMapLib.AddressToAddressMap,address)",
+    "contains(struct EnumerableMapLib.AddressToBytes32Map,address)",
+    "contains(struct EnumerableMapLib.AddressToUint256Map,address)",
+    "contains(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32)",
+    "contains(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32)",
+    "contains(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32)",
+    "contains(struct EnumerableMapLib.Uint256ToAddressMap,uint256)",
+    "contains(struct EnumerableMapLib.Uint256ToBytes32Map,uint256)",
+    "contains(struct EnumerableMapLib.Uint256ToUint256Map,uint256)",
+    "get(struct EnumerableMapLib.AddressToAddressMap,address)",
+    "get(struct EnumerableMapLib.AddressToBytes32Map,address)",
+    "get(struct EnumerableMapLib.AddressToUint256Map,address)",
+    "get(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32)",
+    "get(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32)",
+    "get(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32)",
+    "get(struct EnumerableMapLib.Uint256ToAddressMap,uint256)",
+    "get(struct EnumerableMapLib.Uint256ToBytes32Map,uint256)",
+    "get(struct EnumerableMapLib.Uint256ToUint256Map,uint256)",
+    "keys(struct EnumerableMapLib.AddressToAddressMap)",
+    "keys(struct EnumerableMapLib.AddressToBytes32Map)",
+    "keys(struct EnumerableMapLib.AddressToUint256Map)",
+    "keys(struct EnumerableMapLib.Bytes32ToAddressMap)",
+    "keys(struct EnumerableMapLib.Bytes32ToBytes32Map)",
+    "keys(struct EnumerableMapLib.Bytes32ToUint256Map)",
+    "keys(struct EnumerableMapLib.Uint256ToAddressMap)",
+    "keys(struct EnumerableMapLib.Uint256ToBytes32Map)",
+    "keys(struct EnumerableMapLib.Uint256ToUint256Map)",
+    "length(struct EnumerableMapLib.AddressToAddressMap)",
+    "length(struct EnumerableMapLib.AddressToBytes32Map)",
+    "length(struct EnumerableMapLib.AddressToUint256Map)",
+    "length(struct EnumerableMapLib.Bytes32ToAddressMap)",
+    "length(struct EnumerableMapLib.Bytes32ToBytes32Map)",
+    "length(struct EnumerableMapLib.Bytes32ToUint256Map)",
+    "length(struct EnumerableMapLib.Uint256ToAddressMap)",
+    "length(struct EnumerableMapLib.Uint256ToBytes32Map)",
+    "length(struct EnumerableMapLib.Uint256ToUint256Map)",
+    "remove(struct EnumerableMapLib.AddressToAddressMap,address)",
+    "remove(struct EnumerableMapLib.AddressToBytes32Map,address)",
+    "remove(struct EnumerableMapLib.AddressToUint256Map,address)",
+    "remove(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32)",
+    "remove(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32)",
+    "remove(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32)",
+    "remove(struct EnumerableMapLib.Uint256ToAddressMap,uint256)",
+    "remove(struct EnumerableMapLib.Uint256ToBytes32Map,uint256)",
+    "remove(struct EnumerableMapLib.Uint256ToUint256Map,uint256)",
+    "set(struct EnumerableMapLib.AddressToAddressMap,address,address)",
+    "set(struct EnumerableMapLib.AddressToAddressMap,address,address,uint256)",
+    "set(struct EnumerableMapLib.AddressToBytes32Map,address,bytes32)",
+    "set(struct EnumerableMapLib.AddressToBytes32Map,address,bytes32,uint256)",
+    "set(struct EnumerableMapLib.AddressToUint256Map,address,uint256)",
+    "set(struct EnumerableMapLib.AddressToUint256Map,address,uint256,uint256)",
+    "set(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32,address)",
+    "set(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32,address,uint256)",
+    "set(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32,bytes32)",
+    "set(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32,bytes32,uint256)",
+    "set(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32,uint256)",
+    "set(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32,uint256,uint256)",
+    "set(struct EnumerableMapLib.Uint256ToAddressMap,uint256,address)",
+    "set(struct EnumerableMapLib.Uint256ToAddressMap,uint256,address,uint256)",
+    "set(struct EnumerableMapLib.Uint256ToBytes32Map,uint256,bytes32)",
+    "set(struct EnumerableMapLib.Uint256ToBytes32Map,uint256,bytes32,uint256)",
+    "set(struct EnumerableMapLib.Uint256ToUint256Map,uint256,uint256)",
+    "set(struct EnumerableMapLib.Uint256ToUint256Map,uint256,uint256,uint256)",
+    "tryGet(struct EnumerableMapLib.AddressToAddressMap,address)",
+    "tryGet(struct EnumerableMapLib.AddressToBytes32Map,address)",
+    "tryGet(struct EnumerableMapLib.AddressToUint256Map,address)",
+    "tryGet(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32)",
+    "tryGet(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32)",
+    "tryGet(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32)",
+    "tryGet(struct EnumerableMapLib.Uint256ToAddressMap,uint256)",
+    "tryGet(struct EnumerableMapLib.Uint256ToBytes32Map,uint256)",
+    "tryGet(struct EnumerableMapLib.Uint256ToUint256Map,uint256)",
+    "update(struct EnumerableMapLib.AddressToAddressMap,address,address,bool,uint256)",
+    "update(struct EnumerableMapLib.AddressToBytes32Map,address,bytes32,bool,uint256)",
+    "update(struct EnumerableMapLib.AddressToUint256Map,address,uint256,bool,uint256)",
+    "update(struct EnumerableMapLib.Bytes32ToAddressMap,bytes32,address,bool,uint256)",
+    "update(struct EnumerableMapLib.Bytes32ToBytes32Map,bytes32,bytes32,bool,uint256)",
+    "update(struct EnumerableMapLib.Bytes32ToUint256Map,bytes32,uint256,bool,uint256)",
+    "update(struct EnumerableMapLib.Uint256ToAddressMap,uint256,address,bool,uint256)",
+    "update(struct EnumerableMapLib.Uint256ToBytes32Map,uint256,bytes32,bool,uint256)",
+    "update(struct EnumerableMapLib.Uint256ToUint256Map,uint256,uint256,bool,uint256)"
+   ],
+   "skipped": {}
+  },
+  "EnumerableSetLib": {
+   "source": "src/utils/EnumerableSetLib.sol",
+   "wrapped": [
+    "add(struct EnumerableSetLib.AddressSet,address)",
+    "add(struct EnumerableSetLib.AddressSet,address,uint256)",
+    "add(struct EnumerableSetLib.Bytes32Set,bytes32)",
+    "add(struct EnumerableSetLib.Bytes32Set,bytes32,uint256)",
+    "add(struct EnumerableSetLib.Int256Set,int256)",
+    "add(struct EnumerableSetLib.Int256Set,int256,uint256)",
+    "add(struct EnumerableSetLib.Uint256Set,uint256)",
+    "add(struct EnumerableSetLib.Uint256Set,uint256,uint256)",
+    "add(struct EnumerableSetLib.Uint8Set,uint8)",
+    "add(struct EnumerableSetLib.Uint8Set,uint8,uint256)",
+    "at(struct EnumerableSetLib.AddressSet,uint256)",
+    "at(struct EnumerableSetLib.Bytes32Set,uint256)",
+    "at(struct EnumerableSetLib.Int256Set,uint256)",
+    "at(struct EnumerableSetLib.Uint256Set,uint256)",
+    "at(struct EnumerableSetLib.Uint8Set,uint256)",
+    "contains(struct EnumerableSetLib.AddressSet,address)",
+    "contains(struct EnumerableSetLib.Bytes32Set,bytes32)",
+    "contains(struct EnumerableSetLib.Int256Set,int256)",
+    "contains(struct EnumerableSetLib.Uint256Set,uint256)",
+    "contains(struct EnumerableSetLib.Uint8Set,uint8)",
+    "indexOf(struct EnumerableSetLib.AddressSet,address)",
+    "indexOf(struct EnumerableSetLib.Bytes32Set,bytes32)",
+    "indexOf(struct EnumerableSetLib.Int256Set,int256)",
+    "indexOf(struct EnumerableSetLib.Uint256Set,uint256)",
+    "indexOf(struct EnumerableSetLib.Uint8Set,uint8)",
+    "length(struct EnumerableSetLib.AddressSet)",
+    "length(struct EnumerableSetLib.Bytes32Set)",
+    "length(struct EnumerableSetLib.Int256Set)",
+    "length(struct EnumerableSetLib.Uint256Set)",
+    "length(struct EnumerableSetLib.Uint8Set)",
+    "remove(struct EnumerableSetLib.AddressSet,address)",
+    "remove(struct EnumerableSetLib.Bytes32Set,bytes32)",
+    "remove(struct EnumerableSetLib.Int256Set,int256)",
+    "remove(struct EnumerableSetLib.Uint256Set,uint256)",
+    "remove(struct EnumerableSetLib.Uint8Set,uint8)",
+    "update(struct EnumerableSetLib.AddressSet,address,bool,uint256)",
+    "update(struct EnumerableSetLib.Bytes32Set,bytes32,bool,uint256)",
+    "update(struct EnumerableSetLib.Int256Set,int256,bool,uint256)",
+    "update(struct EnumerableSetLib.Uint256Set,uint256,bool,uint256)",
+    "update(struct EnumerableSetLib.Uint8Set,uint8,bool,uint256)",
+    "values(struct EnumerableSetLib.AddressSet)",
+    "values(struct EnumerableSetLib.Bytes32Set)",
+    "values(struct EnumerableSetLib.Int256Set)",
+    "values(struct EnumerableSetLib.Uint256Set)",
+    "values(struct EnumerableSetLib.Uint8Set)"
+   ],
+   "skipped": {}
+  },
+  "FixedPointMathLib": {
+   "source": "src/utils/FixedPointMathLib.sol",
+   "wrapped": [
+    "abs(int256)",
+    "avg(int256,int256)",
+    "avg(uint256,uint256)",
+    "cbrt(uint256)",
+    "cbrtWad(uint256)",
+    "clamp(int256,int256,int256)",
+    "clamp(uint256,uint256,uint256)",
+    "coalesce(address,address)",
+    "coalesce(bytes32,bytes32)",
+    "coalesce(uint256,uint256)",
+    "dist(int256,int256)",
+    "dist(uint256,uint256)",
+    "divUp(uint256,uint256)",
+    "divWad(uint256,uint256)",
+    "divWadUp(uint256,uint256)",
+    "expWad(int256)",
+    "factorial(uint256)",
+    "fullMulDiv(uint256,uint256,uint256)",
+    "fullMulDivN(uint256,uint256,uint8)",
+    "fullMulDivUnchecked(uint256,uint256,uint256)",
+    "fullMulDivUp(uint256,uint256,uint256)",
+    "fullMulEq(uint256,uint256,uint256,uint256)",
+    "gcd(uint256,uint256)",
+    "invMod(uint256,uint256)",
+    "isEven(uint256)",
+    "lambertW0Wad(int256)",
+    "lerp(int256,int256,int256,int256,int256)",
+    "lerp(uint256,uint256,uint256,uint256,uint256)",
+    "lnWad(int256)",
+    "log10(uint256)",
+    "log10Up(uint256)",
+    "log2(uint256)",
+    "log256(uint256)",
+    "log256Up(uint256)",
+    "log2Up(uint256)",
+    "max(int256,int256)",
+    "max(uint256,uint256)",
+    "min(int256,int256)",
+    "min(uint256,uint256)",
+    "mulDiv(uint256,uint256,uint256)",
+    "mulDivUp(uint256,uint256,uint256)",
+    "mulSqrt(uint256,uint256)",
+    "mulWad(uint256,uint256)",
+    "mulWadUp(uint256,uint256)",
+    "packSci(uint256)",
+    "powWad(int256,int256)",
+    "rawAdd(int256,int256)",
+    "rawAdd(uint256,uint256)",
+    "rawAddMod(uint256,uint256,uint256)",
+    "rawDiv(uint256,uint256)",
+    "rawDivWad(uint256,uint256)",
+    "rawDivWadUp(uint256,uint256)",
+    "rawMod(uint256,uint256)",
+    "rawMul(int256,int256)",
+    "rawMul(uint256,uint256)",
+    "rawMulMod(uint256,uint256,uint256)",
+    "rawMulWad(uint256,uint256)",
+    "rawMulWadUp(uint256,uint256)",
+    "rawSDiv(int256,int256)",
+    "rawSDivWad(int256,int256)",
+    "rawSMod(int256,int256)",
+    "rawSMulWad(int256,int256)",
+    "rawSub(int256,int256)",
+    "rawSub(uint256,uint256)",
+    "rpow(uint256,uint256,uint256)",
+    "sDivWad(int256,int256)",
+    "sMulWad(int256,int256)",
+    "saturatingAdd(uint256,uint256)",
+    "saturatingMul(uint256,uint256)",
+    "saturatingSub(uint256,uint256)",
+    "sci(uint256)",
+    "sqrt(uint256)",
+    "sqrtWad(uint256)",
+    "ternary(bool,address,address)",
+    "ternary(bool,bytes32,bytes32)",
+    "ternary(bool,uint256,uint256)",
+    "unpackSci(uint256)",
+    "zeroFloorSub(uint256,uint256)"
+   ],
+   "skipped": {}
+  },
+  "JSONParserLib": {
+   "source": "src/utils/JSONParserLib.sol",
+   "wrapped": [
+    "decodeString(string)",
+    "parseInt(string)",
+    "parseUint(string)",
+    "parseUintFromHex(string)"
+   ],
+   "skipped": {
+    "at(struct JSONParserLib.Item,string)": "recursive struct JSONParserLib.Item (in either leg)",
+    "at(struct JSONParserLib.Item,uint256)": "recursive struct JSONParserLib.Item (in either leg)",
+    "children(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "getType(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "index(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isArray(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isBoolean(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isNull(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isNumber(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isObject(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isString(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "isUndefined(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "key(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "parent(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "parse(string)": "recursive struct JSONParserLib.Item (in either leg)",
+    "size(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)",
+    "value(struct JSONParserLib.Item)": "recursive struct JSONParserLib.Item (in either leg)"
+   }
+  },
+  "LibBit": {
+   "source": "src/utils/LibBit.sol",
+   "wrapped": [
+    "and(bool,bool)",
+    "and(bool,bool,bool)",
+    "and(bool,bool,bool,bool)",
+    "clz(uint256)",
+    "commonBitPrefix(uint256,uint256)",
+    "commonBytePrefix(uint256,uint256)",
+    "commonNibblePrefix(uint256,uint256)",
+    "countZeroBytes(bytes)",
+    "countZeroBytes(uint256)",
+    "countZeroBytesCalldata(bytes)",
+    "ffs(uint256)",
+    "fls(uint256)",
+    "isPo2(uint256)",
+    "or(bool,bool)",
+    "or(bool,bool,bool)",
+    "or(bool,bool,bool,bool)",
+    "popCount(uint256)",
+    "rawAnd(bool,bool)",
+    "rawOr(bool,bool)",
+    "rawToUint(bool)",
+    "reverseBits(uint256)",
+    "reverseBytes(uint256)",
+    "toNibbles(bytes)",
+    "toUint(bool)"
+   ],
+   "skipped": {}
+  },
+  "LibBitmap": {
+   "source": "src/utils/LibBitmap.sol",
+   "wrapped": [
+    "findFirstUnset(struct LibBitmap.Bitmap,uint256,uint256)",
+    "findLastSet(struct LibBitmap.Bitmap,uint256)",
+    "get(struct LibBitmap.Bitmap,uint256)",
+    "popCount(struct LibBitmap.Bitmap,uint256,uint256)",
+    "set(struct LibBitmap.Bitmap,uint256)",
+    "setBatch(struct LibBitmap.Bitmap,uint256,uint256)",
+    "setTo(struct LibBitmap.Bitmap,uint256,bool)",
+    "toggle(struct LibBitmap.Bitmap,uint256)",
+    "unset(struct LibBitmap.Bitmap,uint256)",
+    "unsetBatch(struct LibBitmap.Bitmap,uint256,uint256)"
+   ],
+   "skipped": {}
+  },
+  "LibMap": {
+   "source": "src/utils/LibMap.sol",
+   "wrapped": [
+    "get(struct LibMap.Uint128Map,uint256)",
+    "get(struct LibMap.Uint16Map,uint256)",
+    "get(struct LibMap.Uint32Map,uint256)",
+    "get(struct LibMap.Uint40Map,uint256)",
+    "get(struct LibMap.Uint64Map,uint256)",
+    "get(struct LibMap.Uint8Map,uint256)",
+    "searchSorted(struct LibMap.Uint128Map,uint128,uint256,uint256)",
+    "searchSorted(struct LibMap.Uint16Map,uint16,uint256,uint256)",
+    "searchSorted(struct LibMap.Uint32Map,uint32,uint256,uint256)",
+    "searchSorted(struct LibMap.Uint40Map,uint40,uint256,uint256)",
+    "searchSorted(struct LibMap.Uint64Map,uint64,uint256,uint256)",
+    "searchSorted(struct LibMap.Uint8Map,uint8,uint256,uint256)",
+    "set(struct LibMap.Uint128Map,uint256,uint128)",
+    "set(struct LibMap.Uint16Map,uint256,uint16)",
+    "set(struct LibMap.Uint32Map,uint256,uint32)",
+    "set(struct LibMap.Uint40Map,uint256,uint40)",
+    "set(struct LibMap.Uint64Map,uint256,uint64)",
+    "set(struct LibMap.Uint8Map,uint256,uint8)"
+   ],
+   "skipped": {
+    "get(mapping(uint256 => uint256),uint256,uint256)": "type mapping(uint256 => uint256)",
+    "searchSorted(mapping(uint256 => uint256),uint256,uint256,uint256,uint256)": "type mapping(uint256 => uint256)",
+    "set(mapping(uint256 => uint256),uint256,uint256,uint256)": "type mapping(uint256 => uint256)"
+   }
+  },
+  "LibPRNG": {
+   "source": "src/utils/LibPRNG.sol",
+   "wrapped": [
+    "exponentialWad(struct LibPRNG.PRNG)",
+    "finished(struct LibPRNG.LazyShuffler)",
+    "get(struct LibPRNG.LazyShuffler,uint256)",
+    "grow(struct LibPRNG.LazyShuffler,uint256)",
+    "initialize(struct LibPRNG.LazyShuffler,uint256)",
+    "initialized(struct LibPRNG.LazyShuffler)",
+    "length(struct LibPRNG.LazyShuffler)",
+    "next(struct LibPRNG.LazyShuffler,uint256)",
+    "next(struct LibPRNG.PRNG)",
+    "numShuffled(struct LibPRNG.LazyShuffler)",
+    "restart(struct LibPRNG.LazyShuffler)",
+    "seed(struct LibPRNG.PRNG,uint256)",
+    "shuffle(struct LibPRNG.PRNG,address[])",
+    "shuffle(struct LibPRNG.PRNG,address[],uint256)",
+    "shuffle(struct LibPRNG.PRNG,bytes)",
+    "shuffle(struct LibPRNG.PRNG,int256[])",
+    "shuffle(struct LibPRNG.PRNG,int256[],uint256)",
+    "shuffle(struct LibPRNG.PRNG,uint256[])",
+    "shuffle(struct LibPRNG.PRNG,uint256[],uint256)",
+    "standardNormalWad(struct LibPRNG.PRNG)",
+    "uniform(struct LibPRNG.PRNG,uint256)"
+   ],
+   "skipped": {}
+  },
+  "LibRLP": {
+   "source": "src/utils/LibRLP.sol",
+   "wrapped": [
+    "computeAddress(address,uint256)",
+    "encode(address)",
+    "encode(bool)",
+    "encode(bytes)",
+    "encode(uint256)"
+   ],
+   "skipped": {
+    "encode(struct LibRLP.List)": "recursive struct LibRLP.List (in either leg)",
+    "p()": "recursive struct LibRLP.List (in either leg)",
+    "p(address)": "recursive struct LibRLP.List (in either leg)",
+    "p(bool)": "recursive struct LibRLP.List (in either leg)",
+    "p(bytes)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List,address)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List,bool)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List,bytes)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List,struct LibRLP.List)": "recursive struct LibRLP.List (in either leg)",
+    "p(struct LibRLP.List,uint256)": "recursive struct LibRLP.List (in either leg)",
+    "p(uint256)": "recursive struct LibRLP.List (in either leg)"
+   }
+  },
+  "MerkleTreeLib": {
+   "source": "src/utils/MerkleTreeLib.sol",
+   "wrapped": [
+    "build(bytes32[])",
+    "gatherLeaves(bytes32[],uint256[])",
+    "leaf(bytes32[],uint256)",
+    "leafProof(bytes32[],uint256)",
+    "multiProofForLeaves(bytes32[],uint256[])",
+    "nodeProof(bytes32[],uint256)",
+    "numInternalNodes(bytes32[])",
+    "numLeaves(bytes32[])",
+    "pad(bytes32[])",
+    "pad(bytes32[],bytes32)",
+    "root(bytes32[])"
+   ],
+   "skipped": {}
+  },
+  "SafeCastLib": {
+   "source": "src/utils/SafeCastLib.sol",
+   "wrapped": [
+    "toInt104(int256)",
+    "toInt104(uint256)",
+    "toInt112(int256)",
+    "toInt112(uint256)",
+    "toInt120(int256)",
+    "toInt120(uint256)",
+    "toInt128(int256)",
+    "toInt128(uint256)",
+    "toInt136(int256)",
+    "toInt136(uint256)",
+    "toInt144(int256)",
+    "toInt144(uint256)",
+    "toInt152(int256)",
+    "toInt152(uint256)",
+    "toInt16(int256)",
+    "toInt16(uint256)",
+    "toInt160(int256)",
+    "toInt160(uint256)",
+    "toInt168(int256)",
+    "toInt168(uint256)",
+    "toInt176(int256)",
+    "toInt176(uint256)",
+    "toInt184(int256)",
+    "toInt184(uint256)",
+    "toInt192(int256)",
+    "toInt192(uint256)",
+    "toInt200(int256)",
+    "toInt200(uint256)",
+    "toInt208(int256)",
+    "toInt208(uint256)",
+    "toInt216(int256)",
+    "toInt216(uint256)",
+    "toInt224(int256)",
+    "toInt224(uint256)",
+    "toInt232(int256)",
+    "toInt232(uint256)",
+    "toInt24(int256)",
+    "toInt24(uint256)",
+    "toInt240(int256)",
+    "toInt240(uint256)",
+    "toInt248(int256)",
+    "toInt248(uint256)",
+    "toInt256(uint256)",
+    "toInt32(int256)",
+    "toInt32(uint256)",
+    "toInt40(int256)",
+    "toInt40(uint256)",
+    "toInt48(int256)",
+    "toInt48(uint256)",
+    "toInt56(int256)",
+    "toInt56(uint256)",
+    "toInt64(int256)",
+    "toInt64(uint256)",
+    "toInt72(int256)",
+    "toInt72(uint256)",
+    "toInt8(int256)",
+    "toInt8(uint256)",
+    "toInt80(int256)",
+    "toInt80(uint256)",
+    "toInt88(int256)",
+    "toInt88(uint256)",
+    "toInt96(int256)",
+    "toInt96(uint256)",
+    "toUint104(uint256)",
+    "toUint112(uint256)",
+    "toUint120(uint256)",
+    "toUint128(uint256)",
+    "toUint136(uint256)",
+    "toUint144(uint256)",
+    "toUint152(uint256)",
+    "toUint16(uint256)",
+    "toUint160(uint256)",
+    "toUint168(uint256)",
+    "toUint176(uint256)",
+    "toUint184(uint256)",
+    "toUint192(uint256)",
+    "toUint200(uint256)",
+    "toUint208(uint256)",
+    "toUint216(uint256)",
+    "toUint224(uint256)",
+    "toUint232(uint256)",
+    "toUint24(uint256)",
+    "toUint240(uint256)",
+    "toUint248(uint256)",
+    "toUint256(int256)",
+    "toUint32(uint256)",
+    "toUint40(uint256)",
+    "toUint48(uint256)",
+    "toUint56(uint256)",
+    "toUint64(uint256)",
+    "toUint72(uint256)",
+    "toUint8(uint256)",
+    "toUint80(uint256)",
+    "toUint88(uint256)",
+    "toUint96(uint256)"
+   ],
+   "skipped": {}
+  },
+  "SemVerLib": {
+   "source": "src/utils/SemVerLib.sol",
+   "wrapped": [
+    "cmp(bytes32,bytes32)"
+   ],
+   "skipped": {}
+  },
+  "SignatureCheckerLib": {
+   "source": "src/utils/SignatureCheckerLib.sol",
+   "wrapped": [
+    "emptySignature()",
+    "isValidERC1271SignatureNow(address,bytes32,bytes)",
+    "isValidERC1271SignatureNow(address,bytes32,bytes32,bytes32)",
+    "isValidERC1271SignatureNow(address,bytes32,uint8,bytes32,bytes32)",
+    "isValidERC1271SignatureNowCalldata(address,bytes32,bytes)",
+    "isValidERC6492SignatureNow(address,bytes32,bytes)",
+    "isValidERC6492SignatureNowAllowSideEffects(address,bytes32,bytes)",
+    "isValidSignatureNow(address,bytes32,bytes)",
+    "isValidSignatureNow(address,bytes32,bytes32,bytes32)",
+    "isValidSignatureNow(address,bytes32,uint8,bytes32,bytes32)",
+    "isValidSignatureNowCalldata(address,bytes32,bytes)",
+    "toEthSignedMessageHash(bytes)",
+    "toEthSignedMessageHash(bytes32)"
+   ],
+   "skipped": {}
+  }
+ },
+ "contracts": {
+  "ERC20": {
+   "source": "src/tokens/ERC20.sol",
+   "harness": "test/utils/mocks/MockERC20.sol"
+  },
+  "ERC20Votes": {
+   "source": "src/tokens/ERC20Votes.sol",
+   "harness": "test/utils/mocks/MockERC20Votes.sol"
+  },
+  "ERC2981": {
+   "source": "src/tokens/ERC2981.sol",
+   "harness": "test/utils/mocks/MockERC2981.sol"
+  },
+  "ERC4626": {
+   "source": "src/tokens/ERC4626.sol",
+   "harness": "test/utils/mocks/MockERC4626.sol"
+  },
+  "ERC6909": {
+   "source": "src/tokens/ERC6909.sol",
+   "harness": "test/utils/mocks/MockERC6909.sol"
+  },
+  "WETH": {
+   "source": "src/tokens/WETH.sol",
+   "harness": "src/tokens/WETH.sol"
+  },
+  "EIP712": {
+   "source": "src/utils/EIP712.sol",
+   "harness": "test/utils/mocks/MockEIP712.sol"
+  },
+  "Initializable": {
+   "source": "src/utils/Initializable.sol",
+   "harness": "test/utils/mocks/MockInitializable.sol"
+  },
+  "EnumerableRoles": {
+   "source": "src/auth/EnumerableRoles.sol",
+   "harness": "test/utils/mocks/MockEnumerableRoles.sol"
+  },
+  "TimedRoles": {
+   "source": "src/auth/TimedRoles.sol",
+   "harness": "test/utils/mocks/MockTimedRoles.sol"
+  },
+  "CallContextChecker": {
+   "source": "src/utils/CallContextChecker.sol",
+   "harness": "test/utils/mocks/MockCallContextChecker.sol"
+  },
+  "UpgradeableBeacon": {
+   "source": "src/utils/UpgradeableBeacon.sol",
+   "harness": "src/utils/UpgradeableBeacon.sol"
+  }
+ }
+}

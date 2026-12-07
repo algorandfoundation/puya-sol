@@ -1,0 +1,359 @@
+{
+ "iterations": 2,
+ "skips": {
+  "3": "closed-world:local-revert-but-hist-ok"
+ },
+ "skip_details": {
+  "3": {
+   "kind": "local-revert-but-hist-ok",
+   "detail": "upgradeTo(address) execution reverted: b'' data= raw=(\"execution reverted: b''\",)"
+  }
+ },
+ "results": {
+  "0": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferred",
+     "args": [
+      "\u00abZ\u00bb",
+      "\u00abC\u00bb"
+     ]
+    },
+    {
+     "name": "GroupIdentityManagerRouterImplInitialized",
+     "args": [
+      "\u00ab10000\u00bb"
+     ]
+    },
+    {
+     "name": "Initialized",
+     "args": [
+      1
+     ]
+    }
+   ]
+  },
+  "1": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "GroupAdded",
+     "args": [
+      1,
+      "\u00ab10001\u00bb"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "ok": true,
+   "ret": [
+    "\u00ab10001\u00bb"
+   ],
+   "logs": [
+    {
+     "name": "GroupUpdated",
+     "args": [
+      1,
+      "\u00ab10001\u00bb",
+      "\u00ab10002\u00bb"
+     ]
+    }
+   ]
+  },
+  "4": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "GroupAdded",
+     "args": [
+      2,
+      "\u00ab10004\u00bb"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "GroupAdded",
+     "args": [
+      3,
+      "\u00ab10005\u00bb"
+     ]
+    }
+   ]
+  },
+  "6": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x1d\\x18~W\\xd5\\xe5\\xc6\\xa2\\x9d\\x9d\\xf5V\\xb7\\x94Y\\xdd\\\\\\x90\\xcf\\xbd\\x06\\xc7\\x04\\xf5\\x1d\\xca\\xb9OR\\xe5ht'"
+  },
+  "7": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x14\\x1f:\\xd9~\\xdd;\\xd7\\xb1L$!7;\\xfa\\xd9\\xa1\\x0bZB\\x9b\\xf8`\\xc5\\x0bWQJ\\x06\\xc3\\xef\\x07'"
+  },
+  "8": {
+   "ok": true,
+   "ret": [],
+   "logs": [
+    {
+     "name": "OwnershipTransferStarted",
+     "args": [
+      "\u00abC\u00bb",
+      "\u00ab10006\u00bb"
+     ]
+    }
+   ]
+  }
+ },
+ "snapshots": {
+  "8": {
+   "groupCount()": [
+    4
+   ],
+   "owner()": [
+    "\u00abC\u00bb"
+   ],
+   "pendingOwner()": [
+    "\u00ab10006\u00bb"
+   ],
+   "proxiableUUID()": "REVERT:execution reverted: UUPSUpgradeable: must not be called thro"
+  }
+ },
+ "probes": {
+  "0": {
+   "ok": true,
+   "ret": [
+    "\u00ab10002\u00bb"
+   ]
+  },
+  "1": {
+   "ok": false,
+   "revert": "execution reverted: b\"r\\x8a\\xde\\x92\\x00\\xad\\xb9w'\\xd0\\xa4\\xc9`\\xa0n\\xfaC\\xe6\\xcdL\\xebN\\xf6\\xf5\\xe4\\x1ebv\\x82\\xdb_\\xac=\\xb5\\xf4\\xbf\""
+  },
+  "2": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x00\\xd5R&\\xd3\\xac+\\x96\\xec\\xceF\\xa6\\x8ee6z\\xe6T\\x99\\x97S\\x8a\\xc121#\\x81v\\xfc\\xc2Xh'"
+  },
+  "3": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x00\\xf5\\t5U\\x90\\xb8\\xff\\x85.E\\xf8,\\x1b\\xac\\ro<8\\xc15\\xaa\\xa6\\xe8\\xc9\\xec\\xc4\\x03L=\\x13\\xaa'"
+  },
+  "4": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x01\\xd4q\\xdf\\xa6r\\x98\\xfc?\\x88!u=S\\xcb\\xb32\\xf9\\xd6\\x0f\\xd7\\xb6\\xcd\\xa7\\xe08\\x16\\xb2\\x9d\\xcb\\x12,'"
+  },
+  "5": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x03m\\xf5\\xe1N\\xc4\\xd7\\xd2\\xc4\\xf3\\x15\\xa4\\x9e\\x0fE$tP\\xbe\\xdf~\\x07Y\\x08u\\xae@\\x11\\x1b\\x04_\\xbd'"
+  },
+  "6": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x04X\\xddT\\x9a\\xba\\xa9\\xd4\\xfa\\x8e\\xe0{\\x03\\xea\\x9b\\x8fo\\xad\\xbe\\xd2\\xd7\\xf04\\xa8X\\xa1\\xbf\\t\\xcbS\\x0c\\xe5'"
+  },
+  "7": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x07\\xef\\xa3\\xbc\\xab^\\xa0\\xf9,\\x02\\xb4\\xbc\\xe5\\x17\\xd8\"P?\\xb0\\xf0l\\xb5\\xc1\\xc0\\xefW\\x9c\\x90V\\x19<\\x0e'"
+  },
+  "8": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\t{Q\\xe9\\xda\\xc1 \\x97+\\xdf\\xc9\\xb6%\\x0fO\\x81\\xeb\\xd3\\xc9\\x08K\\x0e\\xcb\\xcb\\xb6a\\xdd%\\xbf1\\xdc\\xdd'"
+  },
+  "9": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\t\\xfcw\\x13:\\x8bn\\\\\\xa9r\\xec1\\xda\\x8el\\x93<\\xf4\\xc0<\\x85\\xff\\xcd\\x18\\xac\\x99b\\xf9p\\xcf\\xa6\\xf5'"
+  },
+  "10": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x0bm-d\\x04w\\xd6\\xedB\\x01\\x0e+n\\xaa\\xfe\\xff\\x92\\t\\x89\\x17,\\xe4\\xf3\\xa0\\xcf|\\x8c\\xa8\\xc62\\xf8\\xe3'"
+  },
+  "11": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x14\\x1f:\\xd9~\\xdd;\\xd7\\xb1L$!7;\\xfa\\xd9\\xa1\\x0bZB\\x9b\\xf8`\\xc5\\x0bWQJ\\x06\\xc3\\xef\\x07'"
+  },
+  "12": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x19\\x08\\xaf\\xb7\\xdce\\xc0J\\xb3L\\x03\\x19\\x07\\xf05\\xe5\\x8dW\\x8c\\x02\\x18\\xca\\x83`a\\nT\\x13\\xff\\x16\\x14\\x19'"
+  },
+  "13": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x1d\\x18~W\\xd5\\xe5\\xc6\\xa2\\x9d\\x9d\\xf5V\\xb7\\x94Y\\xdd\\\\\\x90\\xcf\\xbd\\x06\\xc7\\x04\\xf5\\x1d\\xca\\xb9OR\\xe5ht'"
+  },
+  "14": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92\\x1fZ\\xa9L\\xf7\\x00\\xcc\\x10\\xe6zm-\\x95Y\\x99;6I\\xaft\"\\xb9\\xf4\\xaf\\x99\\xcb\\xfe16\\xe2y('"
+  },
+  "15": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92!V\\x82\\xd2\\x83X\\xb1gE\\x04\\xc6\\xbcOE\\x8f\\xf6\\x17\\x1fU\\x04h\\x033^lm\\x0cG\\xbaX8\\xf0'"
+  },
+  "16": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92!\\x97\\xa9L\\xf9\\x9f\\xfa\\x82x_\\x0ea2^\\xef\\rn\\xd4\\x8c\\xc6\\xcaZo\\x11}\\xafW_\\x8cV\\x01\\xbf'"
+  },
+  "17": {
+   "ok": false,
+   "revert": "execution reverted: b\"r\\x8a\\xde\\x92#\\x8f[\\x80!ust\\xde\\xd3;k6a\\x8b\\xe7*\\x83k\\xe7'}\\x10\\x1d\\x03+\\xdfxR\\xf6\\x03\\x82\""
+  },
+  "18": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92$#\\x159\\x16gx[a\\xd1b&(7I\\x0b\\xec\\xf7\\xd8l]\\xa8TPI\\x9b0\\xd2\\xd8\\x8a\\xd2\\xb0'"
+  },
+  "19": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92$9\\xd7\\xc1\\x1b\\x16V;\\xcb\\x1aA\\x08F\\xe9_\\xf6\\xf6\\x12XvU\\x9eU\\xa0\\x9ac\\x837\\xee\\xf1#\\x93'"
+  },
+  "20": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92%\\xc9T\\xa2s\\x83q\\x96\\xc0\\xfd\\xee\\r\\xb4\\xde\\x0e\\x88w\\x0e\\x0c\\x04\\x93\\xf4\\x7fDs\\xde)\\xb2f\\xb2Cp'"
+  },
+  "21": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92&z\\xd5\\xd9vNws?\\r\\xcf/qN\\xeb\\xfe\\xa6T(\\xa4H\\x9c\\xa3\\xbd\\x97\\x9e\\x95\\xcbv\\xcd\\x92\\xae'"
+  },
+  "22": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92+\\x94\\x9e\\xf6l\\x98m\\xc0B@`Em\\x113\\xa6KIkCz\\x19\\xaeU\\xfcHs\\xbc@\\x8d\\x85\\x0f'"
+  },
+  "23": {
+   "ok": false,
+   "revert": "execution reverted: b'r\\x8a\\xde\\x92/\\xfa\\xa4\\xedsw\\xf1\\x11;JB\\xa0S^Meplr\\x12v\\xa5_\\x9f\\xba\\x8a\\xf3 s=w\\x04'"
+  }
+ },
+ "storage_delta": {
+  "0": {
+   "_initialized": [
+    false,
+    true
+   ],
+   "_owner": [
+    "\u00abZ\u00bb",
+    "\u00abC\u00bb"
+   ]
+  },
+  "8": {
+   "_pendingOwner": [
+    "\u00abZ\u00bb",
+    "\u00ab10006\u00bb"
+   ]
+  }
+ },
+ "storage": {
+  "scalars": {
+   "_initialized": true,
+   "_initializing": false,
+   "_owner": "\u00abC\u00bb",
+   "_pendingOwner": "\u00ab10006\u00bb"
+  },
+  "maps": {
+   "__declared__": []
+  },
+  "writes": {
+   "0": {
+    "n": 6,
+    "names": [
+     "_initialized",
+     "_initializing",
+     "_owner",
+     "_pendingOwner",
+     "routingTable.length",
+     "routingTable[0]"
+    ],
+    "unattributed": 0
+   },
+   "1": {
+    "n": 2,
+    "names": [
+     "routingTable.length",
+     "routingTable[1]"
+    ],
+    "unattributed": 0
+   },
+   "2": {
+    "n": 1,
+    "names": [
+     "routingTable[1]"
+    ],
+    "unattributed": 0
+   },
+   "4": {
+    "n": 2,
+    "names": [
+     "routingTable.length",
+     "routingTable[2]"
+    ],
+    "unattributed": 0
+   },
+   "5": {
+    "n": 2,
+    "names": [
+     "routingTable.length",
+     "routingTable[3]"
+    ],
+    "unattributed": 0
+   },
+   "8": {
+    "n": 1,
+    "names": [
+     "_pendingOwner"
+    ],
+    "unattributed": 0
+   }
+  },
+  "blind_slots": {},
+  "blind_slot_count": 0,
+  "blind_slot_groups": {},
+  "raw_slots": {},
+  "coverage": {
+   "_initialized": {
+    "slots_read": 2,
+    "written_slots_read": 2
+   },
+   "__gap": {
+    "slots_read": 297,
+    "written_slots_read": 0
+   },
+   "_owner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "_pendingOwner": {
+    "slots_read": 1,
+    "written_slots_read": 1
+   },
+   "routingTable": {
+    "slots_read": 5,
+    "written_slots_read": 5
+   }
+  }
+ },
+ "block_ts": {
+  "0": 1817211625,
+  "1": 1817211649,
+  "2": 1817845981,
+  "4": 1857075241,
+  "5": 1858094293,
+  "6": 1864904329,
+  "7": 1864906081,
+  "8": 1872076885
+ },
+ "block_no": {
+  "0": 5,
+  "1": 7,
+  "2": 9,
+  "4": 11,
+  "5": 13,
+  "6": 15,
+  "7": 16,
+  "8": 17
+ },
+ "time_base": 1817211625,
+ "deployment_time": 1817211624,
+ "probe_time": 1872076886
+}

@@ -1,0 +1,15 @@
+{
+"roots": 6,
+"last_block": 10098683,
+"tokens": [
+"0x8ba6dcc667d3ff64c1a2123ce72ff5f0199e5315",
+"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+],
+"eoas": [
+"0xf4a5df4fed739353814383bcbd03afbab4d55830"
+],
+"integrators": [
+"0x16d4f26c15f3658ec65b1126ff27dd3df2a2996b",
+"0x264a9b27adee30291cfa2b09372a722ea4f9ecfa"
+]
+}

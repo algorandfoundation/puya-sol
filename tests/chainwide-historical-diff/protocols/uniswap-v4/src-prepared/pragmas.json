@@ -1,0 +1,1004 @@
+{
+ "FewETHHook_12b504/lib/v4-core/lib/solmate/src/tokens/ERC20.sol": [
+  ">=0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/lib/solmate/src/tokens/WETH.sol": [
+  ">=0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/lib/solmate/src/utils/SafeTransferLib.sol": [
+  ">=0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/CurrencyReserves.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/Hooks.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/LPFeeLibrary.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/Lock.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/NonzeroDeltaCount.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/ParseBytes.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/libraries/TransientStateLibrary.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/lib/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/base/DeltaResolver.sol": [
+  "^0.8.24"
+ ],
+ "FewETHHook_12b504/src/base/ImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/base/hooks/BaseTokenWrapperHook.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/hooks/FewETHHook.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/interfaces/IImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/interfaces/external/IFewWrappedToken.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/libraries/ActionConstants.sol": [
+  "^0.8.0"
+ ],
+ "FewETHHook_12b504/src/utils/BaseHook.sol": [
+  "^0.8.0"
+ ],
+ "FewWrappedToken_2078f3/@uniswap/lib/contracts/libraries/TransferHelper.sol": [
+  ">=0.6.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/FewWrappedToken.sol": [
+  "=0.6.6"
+ ],
+ "FewWrappedToken_2078f3/contracts/core/ICore.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/interfaces/IERC20.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/interfaces/IFewERC20.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/interfaces/IFewFactory.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/interfaces/IFewWrappedToken.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_2078f3/contracts/libraries/SafeMath.sol": [
+  "=0.6.6"
+ ],
+ "FewWrappedToken_2078f3/contracts/refs/ICoreRef.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/@uniswap/lib/contracts/libraries/TransferHelper.sol": [
+  ">=0.6.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/FewWrappedToken.sol": [
+  "=0.6.6"
+ ],
+ "FewWrappedToken_a250cc/contracts/core/ICore.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/interfaces/IERC20.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/interfaces/IFewERC20.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/interfaces/IFewFactory.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/interfaces/IFewWrappedToken.sol": [
+  ">=0.5.0"
+ ],
+ "FewWrappedToken_a250cc/contracts/libraries/SafeMath.sol": [
+  "=0.6.6"
+ ],
+ "FewWrappedToken_a250cc/contracts/refs/ICoreRef.sol": [
+  ">=0.5.0"
+ ],
+ "Permit2/lib/solmate/src/tokens/ERC20.sol": [
+  ">=0.8.0"
+ ],
+ "Permit2/lib/solmate/src/utils/SafeTransferLib.sol": [
+  ">=0.8.0"
+ ],
+ "Permit2/src/AllowanceTransfer.sol": [
+  "0.8.17"
+ ],
+ "Permit2/src/EIP712.sol": [
+  "0.8.17"
+ ],
+ "Permit2/src/Permit2.sol": [
+  "0.8.17"
+ ],
+ "Permit2/src/PermitErrors.sol": [
+  "0.8.17"
+ ],
+ "Permit2/src/SignatureTransfer.sol": [
+  "0.8.17"
+ ],
+ "Permit2/src/interfaces/IAllowanceTransfer.sol": [
+  "^0.8.17"
+ ],
+ "Permit2/src/interfaces/IERC1271.sol": [
+  "^0.8.17"
+ ],
+ "Permit2/src/interfaces/ISignatureTransfer.sol": [
+  "^0.8.17"
+ ],
+ "Permit2/src/libraries/Allowance.sol": [
+  "^0.8.17"
+ ],
+ "Permit2/src/libraries/PermitHash.sol": [
+  "^0.8.17"
+ ],
+ "Permit2/src/libraries/SignatureVerification.sol": [
+  "^0.8.17"
+ ],
+ "PoolManager/lib/v4-core/lib/solmate/src/auth/Owned.sol": [
+  ">=0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/ERC6909.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/ERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/Extsload.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/Exttload.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/NoDelegateCall.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/PoolManager.sol": [
+  "0.8.26"
+ ],
+ "PoolManager/lib/v4-core/src/ProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/callback/IUnlockCallback.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/BitMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/CurrencyDelta.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/CurrencyReserves.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/FixedPoint128.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/FixedPoint96.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/FullMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/Hooks.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/LPFeeLibrary.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/LiquidityMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/Lock.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/NonzeroDeltaCount.sol": [
+  "^0.8.24"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/ParseBytes.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/Pool.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/Position.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/ProtocolFeeLibrary.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/SqrtPriceMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/SwapMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/TickBitmap.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/TickMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/libraries/UnsafeMath.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "PoolManager/lib/v4-core/src/types/Slot0.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/permit2/src/interfaces/IAllowanceTransfer.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/permit2/src/interfaces/IEIP712.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/permit2/src/interfaces/IERC1271.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/permit2/src/libraries/SignatureVerification.sol": [
+  "^0.8.17"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": [
+  "^0.8.20"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/lib/solmate/src/tokens/ERC721.sol": [
+  ">=0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/callback/IUnlockCallback.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/BitMath.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/CurrencyReserves.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FixedPoint128.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FixedPoint96.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FullMath.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/LiquidityMath.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/Lock.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/NonzeroDeltaCount.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/Position.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/StateLibrary.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/TickMath.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/libraries/TransientStateLibrary.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/PositionManager.sol": [
+  "0.8.26"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/BaseActionsRouter.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/DeltaResolver.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/EIP712_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/ERC721Permit_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/ImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/Multicall_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/NativeWrapper.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/Notifier.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/Permit2Forwarder.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/PoolInitializer_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/ReentrancyLock.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/SafeCallback.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/base/UnorderedNonce.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IEIP712_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IERC721Permit_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IMulticall_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/INotifier.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IPermit2Forwarder.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IPoolInitializer_v4.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IPositionDescriptor.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IPositionManager.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/ISubscriber.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IUnorderedNonce.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/IV4Router.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/interfaces/external/IWETH9.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/ActionConstants.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/Actions.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/CalldataDecoder.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/ERC721PermitHash.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/LiquidityAmounts.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/Locker.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/PathKey.sol": [
+  "^0.8.0"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/PositionInfoLibrary.sol": [
+  "^0.8.24"
+ ],
+ "PositionManager/src/pkgs/v4-periphery/src/libraries/SlippageCheck.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FixedPoint128.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FullMath.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/LiquidityMath.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/Position.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/libraries/StateLibrary.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/src/base/ImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/src/interfaces/IImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/src/interfaces/IStateView.sol": [
+  "^0.8.0"
+ ],
+ "StateView/src/pkgs/v4-periphery/src/lens/StateView.sol": [
+  "^0.8.0"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/access/Ownable.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/Proxy.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/transparent/ProxyAdmin.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/proxy/transparent/TransparentUpgradeableProxy.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/utils/Address.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/utils/Context.sol": [
+  "^0.8.20"
+ ],
+ "TransparentUpgradeableProxy/lib/v4-core/lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol": [
+  "^0.8.20"
+ ],
+ "UniversalRouter/lib/oz-v4.7.0/contracts/token/ERC721/IERC721.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/lib/oz-v4.7.0/contracts/token/ERC721/extensions/IERC721Enumerable.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/lib/oz-v4.7.0/contracts/token/ERC721/extensions/IERC721Metadata.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/lib/oz-v4.7.0/contracts/utils/introspection/IERC165.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/permit2/src/interfaces/IAllowanceTransfer.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/permit2/src/interfaces/IEIP712.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/permit2/src/interfaces/IPermit2.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/permit2/src/interfaces/ISignatureTransfer.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/permit2/src/libraries/SafeCast160.sol": [
+  "^0.8.17"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/UniversalRouter.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/base/Dispatcher.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/base/Lock.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/interfaces/IUniversalRouter.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/libraries/Commands.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/libraries/Constants.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/libraries/Locker.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/libraries/MaxInputAmount.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/MigratorImmutables.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/Payments.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/PaymentsImmutables.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/Permit2Payments.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/V3ToV4Migrator.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/UniswapImmutables.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v2/UniswapV2Library.sol": [
+  ">=0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v2/V2SwapRouter.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v3/BytesLib.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v3/V3Path.sol": [
+  ">=0.6.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v3/V3SwapRouter.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/modules/uniswap/v4/V4SwapRouter.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/contracts/types/RouterParameters.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/solmate/src/tokens/ERC20.sol": [
+  ">=0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/solmate/src/utils/SafeTransferLib.sol": [
+  ">=0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/interfaces/IERC721Permit.sol": [
+  ">=0.7.5"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/interfaces/INonfungiblePositionManager.sol": [
+  ">=0.7.5"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/interfaces/IPeripheryImmutableState.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/interfaces/IPeripheryPayments.sol": [
+  ">=0.7.5"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/interfaces/IPoolInitializer.sol": [
+  ">=0.7.5"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v3-periphery/contracts/libraries/PoolAddress.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/lib/v4-core/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": [
+  "^0.8.20"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/V4Router.sol": [
+  "0.8.26"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/base/BaseActionsRouter.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/base/DeltaResolver.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/base/ImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/base/SafeCallback.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IEIP712_v4.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IERC721Permit_v4.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IMulticall_v4.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/INotifier.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IPermit2Forwarder.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IPoolInitializer_v4.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IPositionManager.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/ISubscriber.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IUnorderedNonce.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/IV4Router.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/interfaces/external/IWETH9.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/ActionConstants.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/Actions.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/BipsLibrary.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/CalldataDecoder.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/PathKey.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/universal-router/lib/v4-periphery/src/libraries/PositionInfoLibrary.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v2-core/contracts/interfaces/IUniswapV2Pair.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/IUniswapV3Pool.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v3-core/contracts/libraries/SafeCast.sol": [
+  ">=0.5.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/callback/IUnlockCallback.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/BitMath.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/CurrencyReserves.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/Lock.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/NonzeroDeltaCount.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/TickMath.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/libraries/TransientStateLibrary.sol": [
+  "^0.8.24"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "UniversalRouter/src/pkgs/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExtsload.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IExttload.sol": [
+  "^0.8.24"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IHooks.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IPoolManager.sol": [
+  "^0.8.24"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/IProtocolFees.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/callback/IUnlockCallback.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC20Minimal.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/interfaces/external/IERC6909Claims.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/BitMath.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/CustomRevert.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FixedPoint128.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/FullMath.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/LiquidityMath.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/ParseBytes.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/Position.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/SafeCast.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/StateLibrary.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/libraries/TickMath.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/types/BalanceDelta.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/types/BeforeSwapDelta.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/types/Currency.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolId.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/lib/v4-core/src/types/PoolKey.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/base/BaseV4Quoter.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/base/ImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/base/SafeCallback.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/interfaces/IImmutableState.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/interfaces/IV4Quoter.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/lens/V4Quoter.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/libraries/PathKey.sol": [
+  "^0.8.0"
+ ],
+ "V4Quoter/src/pkgs/v4-periphery/src/libraries/QuoterRevert.sol": [
+  "^0.8.0"
+ ]
+}

@@ -1,0 +1,13 @@
+# Python packages the test suites import, at the versions the suites are validated with (Python 3.12):
+#   python3 -m pip install -r tests/requirements.txt
+# The EVM side of the replay tools has an environment of its own: tests/chainwide-historical-diff/requirements-evm.txt.
+algokit-utils==4.2.3
+eth-abi==6.0.0b1
+eth-keys==0.7.0
+eth-utils==6.0.0
+msgpack==1.0.3
+py-algorand-sdk==2.11.1
+pycryptodome==3.23.0
+PyNaCl==1.6.2
+pytest==9.0.2
+pytest-xdist==3.8.0

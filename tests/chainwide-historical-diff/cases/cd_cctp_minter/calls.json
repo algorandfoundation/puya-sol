@@ -1,0 +1,1462 @@
+{
+ "meta": {
+  "ctor_args": [
+   {
+    "__addr__": 0
+   }
+  ],
+  "dep_ctors": [],
+  "ctor_inputs": [
+   {
+    "internalType": "address",
+    "name": "_tokenController",
+    "type": "address"
+   }
+  ],
+  "getters": [
+   {
+    "sig": "localTokenMessenger()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "owner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "paused()",
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "sig": "pauser()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "pendingOwner()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "rescuer()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   {
+    "sig": "tokenController()",
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   }
+  ],
+  "snapshot_at": [
+   24,
+   28
+  ],
+  "probes": [
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 10000
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 10001
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 10002
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 10003
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     1,
+     {
+      "__b__": "000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     3,
+     {
+      "__b__": "000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 10
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     2,
+     {
+      "__b__": "0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 11
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     6,
+     {
+      "__b__": "000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 12
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     4,
+     {
+      "__b__": "487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 13
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     7,
+     {
+      "__b__": "0000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 14
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     5,
+     {
+      "__b__": "c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 15
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     8,
+     {
+      "__b__": "3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 16
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     10,
+     {
+      "__b__": "000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 18
+   },
+   {
+    "sig": "getLocalToken(uint32,bytes32)",
+    "args": [
+     9,
+     {
+      "__b__": "bae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 20
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 10
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 11
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 12
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 13
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "0000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 14
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 15
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 16
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 18
+   },
+   {
+    "sig": "remoteTokensToLocalTokens(bytes32)",
+    "args": [
+     {
+      "__b__": "bae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 20
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "10000"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "10001"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1,
+    "from_event": true
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "10002"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2,
+    "from_event": true
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "10003"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3,
+    "from_event": true
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5,
+    "from_event": true
+   },
+   {
+    "sig": "burnLimitsPerMessage(address)",
+    "args": [
+     {
+      "__addr__": "1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6,
+    "from_event": true
+   }
+  ],
+  "fns": {
+   "acceptOwnership()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "addLocalTokenMessenger(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newLocalTokenMessenger",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "burn(address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "burnToken",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "burnAmount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "burnLimitsPerMessage(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "getLocalToken(uint32,bytes32)": {
+    "inputs": [
+     {
+      "internalType": "uint32",
+      "name": "remoteDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "remoteToken",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "linkTokenPair(address,uint32,bytes32)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "localToken",
+      "type": "address"
+     },
+     {
+      "internalType": "uint32",
+      "name": "remoteDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "remoteToken",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": []
+   },
+   "localTokenMessenger()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "mint(uint32,bytes32,address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint32",
+      "name": "sourceDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "burnToken",
+      "type": "bytes32"
+     },
+     {
+      "internalType": "address",
+      "name": "to",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "amount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "mintToken",
+      "type": "address"
+     }
+    ]
+   },
+   "owner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "pause()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "paused()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "bool",
+      "name": "",
+      "type": "bool"
+     }
+    ]
+   },
+   "pauser()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "pendingOwner()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "remoteTokensToLocalTokens(bytes32)": {
+    "inputs": [
+     {
+      "internalType": "bytes32",
+      "name": "",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "removeLocalTokenMessenger()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "rescueERC20(address,address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "contract IERC20",
+      "name": "tokenContract",
+      "type": "address"
+     },
+     {
+      "internalType": "address",
+      "name": "to",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "amount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "rescuer()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "setMaxBurnAmountPerMessage(address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "localToken",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "burnLimitPerMessage",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "setTokenController(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newTokenController",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "tokenController()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "transferOwnership(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newOwner",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "unlinkTokenPair(address,uint32,bytes32)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "localToken",
+      "type": "address"
+     },
+     {
+      "internalType": "uint32",
+      "name": "remoteDomain",
+      "type": "uint32"
+     },
+     {
+      "internalType": "bytes32",
+      "name": "remoteToken",
+      "type": "bytes32"
+     }
+    ],
+    "outputs": []
+   },
+   "unpause()": {
+    "inputs": [],
+    "outputs": []
+   },
+   "updatePauser(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "_newPauser",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   },
+   "updateRescuer(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "newRescuer",
+      "type": "address"
+     }
+    ],
+    "outputs": []
+   }
+  },
+  "n": 29
+ },
+ "calls": [
+  {
+   "i": 0,
+   "hash": "0x9bca1692f335b7400a7e716c253b1eed26f8b72372cf35bd3bb76234245a0b2d",
+   "ts": 1677628331,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "addLocalTokenMessenger(address)",
+   "args": [
+    {
+     "__addr__": 10000
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 1,
+   "hash": "0x49d1297324f6ceb152e07a98fb6090daf9941dc2f63d42cd393efd4998c03f6e",
+   "ts": 1677628355,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updatePauser(address)",
+   "args": [
+    {
+     "__addr__": 10001
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 2,
+   "hash": "0x3dc4407328d2d3e561e8102f82c7af84678a844cfd422eb23953a505f816419c",
+   "ts": 1677628367,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "updateRescuer(address)",
+   "args": [
+    {
+     "__addr__": 10002
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 3,
+   "hash": "0x1ac797e3872cf043873918d97efc0f49b05e3d6eb74aecbcb55bdb6a9edd9532",
+   "ts": 1677628391,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "setMaxBurnAmountPerMessage(address,uint256)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    0
+   ],
+   "skip": null
+  },
+  {
+   "i": 4,
+   "hash": "0xf036b671838a8b457febb476fb622bf3042599d46d34cae68db02a9973960587",
+   "ts": 1677628403,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    1,
+    {
+     "__b__": "000000000000000000000000b97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 5,
+   "hash": "0xb1d8aca0e4b9fb017f16451d5796869a4acc7a71e4e5f9a2d6a388dcc4d29b20",
+   "ts": 1680015311,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "setTokenController(address)",
+   "args": [
+    {
+     "__addr__": 2
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 6,
+   "hash": "0x093f053991bfbb20e168d6f43436542e323c87fd2c5a1238d334edb0358161d9",
+   "ts": 1680015323,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "transferOwnership(address)",
+   "args": [
+    {
+     "__addr__": 1
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 7,
+   "hash": "0x8c698f7fbe424d13acc2741f55601eb9b5d4cd5f0a5da040f386836c4b63f3c2",
+   "ts": 1680036119,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "acceptOwnership()",
+   "args": [],
+   "skip": null
+  },
+  {
+   "i": 8,
+   "hash": "0xe1241dae2f7a51a53b9ec24e833db60a36d7f836b675e4f5f35eb5b5db3e3370",
+   "ts": 1680875867,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "setMaxBurnAmountPerMessage(address,uint256)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    1000000
+   ],
+   "skip": null
+  },
+  {
+   "i": 9,
+   "hash": "0x08b635c88808ad8f125a66e8f399da64c91b5d06fb05b992d5357393a2d66b49",
+   "ts": 1682015099,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "setMaxBurnAmountPerMessage(address,uint256)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    1000000000000
+   ],
+   "skip": null
+  },
+  {
+   "i": 10,
+   "hash": "0x3139ee168df4968a2e6e3222e1f0f7fa333211ea7a2c4bad44e6ab0ee214f9a0",
+   "ts": 1686586235,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    3,
+    {
+     "__b__": "000000000000000000000000af88d065e77c8cc2239327c5edb3a432268e5831"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 11,
+   "hash": "0xba4b11b64a28084d0b8a33b1be0af272913cfd7af01a5514602066af3020d3fa",
+   "ts": 1692731615,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    2,
+    {
+     "__b__": "0000000000000000000000000b2c639c533813f4aa9d7837caf62653d097ff85"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 12,
+   "hash": "0x471fcd314cef60fb84f3eacd2f9b04770e900124670e593e88eb98c5e119c917",
+   "ts": 1696452371,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    6,
+    {
+     "__b__": "000000000000000000000000833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 13,
+   "hash": "0xcbef33ef760a1bd92c06630076bff0ae7408b8f1e86489998de0c951c8311e64",
+   "ts": 1699997219,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    4,
+    {
+     "__b__": "487039debedbf32d260137b0a6f66b90962bec777250910d253781de326a716d"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 14,
+   "hash": "0x5b28e5a78d691df4e0668ec93cf8834b457651fd9ac8b4fd08c50a3f1f13ba99",
+   "ts": 1701098531,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    7,
+    {
+     "__b__": "0000000000000000000000003c499c542cef5e3811e1192ce70d8cc03d5c3359"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 15,
+   "hash": "0x912902068a05b2d4f939799b7f917234b4491a93088ab81b9fbe0d39660b1232",
+   "ts": 1710274655,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    5,
+    {
+     "__b__": "c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d61"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 16,
+   "hash": "0x3c8ceb85e27a6467aaa36dfb64ad20e4ed550fa967ecf2db28d0b92bf63d4dd9",
+   "ts": 1729700999,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    8,
+    {
+     "__b__": "3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 17,
+   "hash": "0x01533a870280c61c454f85b460870c156aa543fcb5423193c343a9b25a580431",
+   "ts": 1730490179,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "unlinkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    8,
+    {
+     "__b__": "3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 18,
+   "hash": "0xc44e695bfcbac75820802339f0c6f1d382b6e4644e9b2adcaaca64122b862fdc",
+   "ts": 1732203671,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    10,
+    {
+     "__b__": "000000000000000000000000078d782b760474a361dda0af3839290b0ef57ad6"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 19,
+   "hash": "0x66ed59e43793912751d7d479e98da7cd3aa25fd4df537cc97a226943eabeb373",
+   "ts": 1733263343,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    8,
+    {
+     "__b__": "3f2e28d163e25042ac7c9543c15675af5aa5d3c27dbc656a67f37f4293a3fdef"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 20,
+   "hash": "0xb5312041609624494ff1a648ab0ff2320b6edf263d2be5fa0abe66be4afc1400",
+   "ts": 1734112427,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "linkTokenPair(address,uint32,bytes32)",
+   "args": [
+    {
+     "__addr__": 10003
+    },
+    9,
+    {
+     "__b__": "bae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b"
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 21,
+   "hash": "0xc5f4d0a0cab4c69ae77a635d360428a7a085adf6594346fb16be9df67877df72",
+   "ts": 1759676015,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 22,
+   "hash": "0x67ea9725c19746f86a8fe96bf74a6821f580761494743e1ead05b0f560499a8e",
+   "ts": 1759690823,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 23,
+   "hash": "0x565c2e933d67dea2fc912053f7e0cda9cff171fde7e0adeb0d03651dcb2db479",
+   "ts": 1759696787,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 24,
+   "hash": "0xfec0163fa05b0a6a4c8a047179b81d954819d5ba49e5d6f91e2e0f22b96ff77a",
+   "ts": 1759697591,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 25,
+   "hash": "0x71b94cdefc1944cc2e84fa06dcb5e2586975ea5901f4fb554b2796a89978d1e4",
+   "ts": 1759701671,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 26,
+   "hash": "0xe5134f16c6b2801b32100d6a1949c516fe252d8a30cae61790846577760d2cbf",
+   "ts": 1759757459,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 27,
+   "hash": "0x64959902235d138256e8708ecd07039d66c6ff4879bf4aa6d5d0babe36ac3ea1",
+   "ts": 1759762547,
+   "hist_ok": false,
+   "value": 630,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  },
+  {
+   "i": 28,
+   "hash": "0xad658168c425a5035e514c5395e95a54362a316f69ca6adb92cab2c295eb1f9b",
+   "ts": 1771565327,
+   "hist_ok": false,
+   "value": 1,
+   "sender": null,
+   "sig": null,
+   "args": null,
+   "skip": "no-calldata"
+  }
+ ]
+}

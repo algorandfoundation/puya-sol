@@ -1,0 +1,1613 @@
+{
+ "meta": {
+  "ctor_args": [],
+  "dep_ctors": [],
+  "ctor_inputs": [],
+  "getters": [
+   {
+    "sig": "count()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "countViaThis()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "created()",
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   {
+    "sig": "first()",
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   }
+  ],
+  "snapshot_at": [
+   4,
+   9,
+   13
+  ],
+  "probes": [
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     2,
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 12
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     0,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     100,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     1,
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     50,
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     7,
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     1,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 5
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     5,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     3,
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     9,
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     1,
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     4,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     4,
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     2,
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 12
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     3,
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 13
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     3
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 13
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     1
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     2
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     4
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     5
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     7
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     9
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     50
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "ownerOf(uint256)",
+    "args": [
+     100
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     1
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 11
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     2
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     3
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     4
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     5
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     7
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     9
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     50
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "totalOf(uint256)",
+    "args": [
+     100
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "C"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": 0
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": 1
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": 2
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     0
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     1
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     2
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     3
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     4
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 9
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     5
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 6
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     7
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 4
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     9
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 8
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     50
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2
+   },
+   {
+    "sig": "vaults(uint256)",
+    "args": [
+     100
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 1
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     1,
+     {
+      "__addr__": "CH1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     1,
+     {
+      "__addr__": "0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     100,
+     {
+      "__addr__": "CH0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     100,
+     {
+      "__addr__": "0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 1,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     50,
+     {
+      "__addr__": "CH1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     50,
+     {
+      "__addr__": "1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 2,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     2,
+     {
+      "__addr__": "CH2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     2,
+     {
+      "__addr__": "1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 3,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     7,
+     {
+      "__addr__": "CH2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     7,
+     {
+      "__addr__": "1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 4,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     3,
+     {
+      "__addr__": "CH3"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     3,
+     {
+      "__addr__": "2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 7,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     9,
+     {
+      "__addr__": "CH3"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     9,
+     {
+      "__addr__": "2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 8,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     4,
+     {
+      "__addr__": "CH1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9,
+    "from_event": true
+   },
+   {
+    "sig": "balanceIn(uint256,address)",
+    "args": [
+     4,
+     {
+      "__addr__": "2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "source_txn": 9,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "CH1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 0,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "CH0"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 1,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "1"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 2,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "CH2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 3,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "CH3"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7,
+    "from_event": true
+   },
+   {
+    "sig": "vaultOf(address)",
+    "args": [
+     {
+      "__addr__": "2"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "source_txn": 7,
+    "from_event": true
+   }
+  ],
+  "fns": {
+   "balanceIn(uint256,address)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "index",
+      "type": "uint256"
+     },
+     {
+      "internalType": "address",
+      "name": "who",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "count()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "countViaThis()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "create(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "who",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "created()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "deposit(uint256,address,uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "index",
+      "type": "uint256"
+     },
+     {
+      "internalType": "address",
+      "name": "who",
+      "type": "address"
+     },
+     {
+      "internalType": "uint256",
+      "name": "amount",
+      "type": "uint256"
+     }
+    ],
+    "outputs": []
+   },
+   "first()": {
+    "inputs": [],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "ownerOf(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "index",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "totalOf(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "index",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ]
+   },
+   "vaultOf(address)": {
+    "inputs": [
+     {
+      "internalType": "address",
+      "name": "",
+      "type": "address"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   },
+   "vaults(uint256)": {
+    "inputs": [
+     {
+      "internalType": "uint256",
+      "name": "",
+      "type": "uint256"
+     }
+    ],
+    "outputs": [
+     {
+      "internalType": "contract Vault",
+      "name": "",
+      "type": "address"
+     }
+    ]
+   }
+  },
+  "n": 14
+ },
+ "calls": [
+  {
+   "i": 0,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "ts": 1700000000,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": "C"
+   },
+   "sig": "create(address)",
+   "args": [
+    {
+     "__addr__": 0
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 1,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+   "ts": 1700000012,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    0,
+    {
+     "__addr__": 0
+    },
+    100
+   ],
+   "skip": null
+  },
+  {
+   "i": 2,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+   "ts": 1700000024,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    1,
+    {
+     "__addr__": 1
+    },
+    50
+   ],
+   "skip": null
+  },
+  {
+   "i": 3,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000004",
+   "ts": 1700000036,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "create(address)",
+   "args": [
+    {
+     "__addr__": 1
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 4,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000005",
+   "ts": 1700000048,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    2,
+    {
+     "__addr__": 1
+    },
+    7
+   ],
+   "skip": null
+  },
+  {
+   "i": 5,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+   "ts": 1700000060,
+   "hist_ok": false,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    1,
+    {
+     "__addr__": 0
+    },
+    0
+   ],
+   "skip": null
+  },
+  {
+   "i": 6,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000007",
+   "ts": 1700000072,
+   "hist_ok": false,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    5,
+    {
+     "__addr__": 0
+    },
+    1
+   ],
+   "skip": null
+  },
+  {
+   "i": 7,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000008",
+   "ts": 1700000084,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "create(address)",
+   "args": [
+    {
+     "__addr__": 2
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 8,
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000009",
+   "ts": 1700000096,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    3,
+    {
+     "__addr__": 2
+    },
+    9
+   ],
+   "skip": null
+  },
+  {
+   "i": 9,
+   "hash": "0x000000000000000000000000000000000000000000000000000000000000000a",
+   "ts": 1700000108,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "deposit(uint256,address,uint256)",
+   "args": [
+    1,
+    {
+     "__addr__": 2
+    },
+    4
+   ],
+   "skip": null
+  },
+  {
+   "i": 10,
+   "hash": "0x000000000000000000000000000000000000000000000000000000000000000b",
+   "ts": 1700000120,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "countViaThis()",
+   "args": [],
+   "skip": null
+  },
+  {
+   "i": 11,
+   "hash": "0x000000000000000000000000000000000000000000000000000000000000000c",
+   "ts": 1700000132,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 2
+   },
+   "sig": "totalOf(uint256)",
+   "args": [
+    1
+   ],
+   "skip": null
+  },
+  {
+   "i": 12,
+   "hash": "0x000000000000000000000000000000000000000000000000000000000000000d",
+   "ts": 1700000144,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 0
+   },
+   "sig": "balanceIn(uint256,address)",
+   "args": [
+    2,
+    {
+     "__addr__": 1
+    }
+   ],
+   "skip": null
+  },
+  {
+   "i": 13,
+   "hash": "0x000000000000000000000000000000000000000000000000000000000000000e",
+   "ts": 1700000156,
+   "hist_ok": true,
+   "value": 0,
+   "sender": {
+    "__addr__": 1
+   },
+   "sig": "ownerOf(uint256)",
+   "args": [
+    3
+   ],
+   "skip": null
+  }
+ ]
+}

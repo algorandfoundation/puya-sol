@@ -1,0 +1,108 @@
+{
+ "storage": [
+  {
+   "astId": 1182,
+   "contract": "src/Permit2.sol:Permit2",
+   "label": "nonceBitmap",
+   "offset": 0,
+   "slot": "0",
+   "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))"
+  },
+  {
+   "astId": 524,
+   "contract": "src/Permit2.sol:Permit2",
+   "label": "allowance",
+   "offset": 0,
+   "slot": "1",
+   "type": "t_mapping(t_address,t_mapping(t_address,t_mapping(t_address,t_struct(PackedAllowance)1676_storage)))"
+  }
+ ],
+ "types": {
+  "t_address": {
+   "encoding": "inplace",
+   "label": "address",
+   "numberOfBytes": "20"
+  },
+  "t_mapping(t_address,t_mapping(t_address,t_mapping(t_address,t_struct(PackedAllowance)1676_storage)))": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => mapping(address => mapping(address => struct IAllowanceTransfer.PackedAllowance)))",
+   "numberOfBytes": "32",
+   "value": "t_mapping(t_address,t_mapping(t_address,t_struct(PackedAllowance)1676_storage))"
+  },
+  "t_mapping(t_address,t_mapping(t_address,t_struct(PackedAllowance)1676_storage))": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => mapping(address => struct IAllowanceTransfer.PackedAllowance))",
+   "numberOfBytes": "32",
+   "value": "t_mapping(t_address,t_struct(PackedAllowance)1676_storage)"
+  },
+  "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => mapping(uint256 => uint256))",
+   "numberOfBytes": "32",
+   "value": "t_mapping(t_uint256,t_uint256)"
+  },
+  "t_mapping(t_address,t_struct(PackedAllowance)1676_storage)": {
+   "encoding": "mapping",
+   "key": "t_address",
+   "label": "mapping(address => struct IAllowanceTransfer.PackedAllowance)",
+   "numberOfBytes": "32",
+   "value": "t_struct(PackedAllowance)1676_storage"
+  },
+  "t_mapping(t_uint256,t_uint256)": {
+   "encoding": "mapping",
+   "key": "t_uint256",
+   "label": "mapping(uint256 => uint256)",
+   "numberOfBytes": "32",
+   "value": "t_uint256"
+  },
+  "t_struct(PackedAllowance)1676_storage": {
+   "encoding": "inplace",
+   "label": "struct IAllowanceTransfer.PackedAllowance",
+   "members": [
+    {
+     "astId": 1671,
+     "contract": "src/Permit2.sol:Permit2",
+     "label": "amount",
+     "offset": 0,
+     "slot": "0",
+     "type": "t_uint160"
+    },
+    {
+     "astId": 1673,
+     "contract": "src/Permit2.sol:Permit2",
+     "label": "expiration",
+     "offset": 20,
+     "slot": "0",
+     "type": "t_uint48"
+    },
+    {
+     "astId": 1675,
+     "contract": "src/Permit2.sol:Permit2",
+     "label": "nonce",
+     "offset": 26,
+     "slot": "0",
+     "type": "t_uint48"
+    }
+   ],
+   "numberOfBytes": "32"
+  },
+  "t_uint160": {
+   "encoding": "inplace",
+   "label": "uint160",
+   "numberOfBytes": "20"
+  },
+  "t_uint256": {
+   "encoding": "inplace",
+   "label": "uint256",
+   "numberOfBytes": "32"
+  },
+  "t_uint48": {
+   "encoding": "inplace",
+   "label": "uint48",
+   "numberOfBytes": "6"
+  }
+ }
+}
