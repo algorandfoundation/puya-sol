@@ -199,6 +199,8 @@ include_directories(SYSTEM
 
 # fmt is header-only in solidity
 add_definitions(-DFMT_HEADER_ONLY=1)
+# As solc's range-v3 target: range-v3's std forward declarations break with libc++ 22+ (Apple Clang 21+).
+add_definitions(-DMETA_NO_STD_FORWARD_DECLARATIONS)
 
 # Warnings on for the compiler, its driver and its tests (the solc build sets its own).
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")

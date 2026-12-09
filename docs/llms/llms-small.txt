@@ -1420,6 +1420,10 @@ cd puya && uv sync --python 3.12 && cd ..
 (`libyul/backends/evm/ssa/SSACFGTypes.h`), which newer libc++ no longer pulls in transitively; it was needed with
 Homebrew Clang 23. Compiler flags given at configure time reach the Solidity build too.
 
+Apple's own Clang builds it as well: tested with Apple clang 21.0 from the Command Line Tools (macOS 27.2, arm64) and
+Homebrew's Boost 1.92: the `Release` commands under [Build](#build), with `-j$(sysctl -n hw.ncpu)` for
+`-j$(nproc)`, no `-include vector`, and `uv sync --python 3.12` for the backend.
+
 ## Installing
 
 ```bash
