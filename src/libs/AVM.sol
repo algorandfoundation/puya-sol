@@ -509,6 +509,27 @@ library Bits {
     }
 }
 
+/// @dev Integer arithmetic backed by native AVM opcodes. puya-sol recognises the
+/// resolved stdlib declaration and lowers it directly to AVM `bsqrt` / `sqrt`.
+///
+/// The EVM has no square-root opcode, so EVM libraries hand-roll it (a Babylonian
+/// loop, as in Uniswap V2 and OpenZeppelin Math.sqrt), which costs thousands of
+/// opcodes on the AVM. Each function here is one opcode. Not named Math, so that
+/// `import "libs/AVM.sol"` does not collide with a project's own Math library.
+library IntMath {
+    /// Integer square root: the largest r with r * r <= x. AVM `bsqrt`, opcode cost 40.
+    function sqrt(uint256 x) internal pure returns (uint256) {
+        x;
+        require(false, "IntMath.sqrt: requires puya-sol");
+    }
+
+    /// Integer square root of a uint64: the largest r with r * r <= x. AVM `sqrt`, opcode cost 4.
+    function sqrt64(uint64 x) internal pure returns (uint64) {
+        x;
+        require(false, "IntMath.sqrt64: requires puya-sol");
+    }
+}
+
 /// @title Scratch
 /// @dev AVM scratch space: 256 slots per transaction, ephemeral (cleared after
 /// the txn), and a LATER txn in the same atomic group can READ (not write) the

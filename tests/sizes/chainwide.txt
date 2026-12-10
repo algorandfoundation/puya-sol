@@ -1,7 +1,7 @@
 # puya-sol bytecode sizes v4: corpus chainwide
 # approval/clear: assembled bytes; teal_ops: static instructions, not runtime cost
 # regenerate: python3 tests/sizes/sizes.py --corpus chainwide --write
-# inputs: 59ed06b1988d2e47cff47a40e66f645cdca6c73e4722c568204302f69d1cb753
+# inputs: 7244b09c9bf7c00932c978ce31df11eaa65a5cf0ec99eeb264d1eb68c3c612f2
 # backend: puya 5.10.1
 # source                                       contract                     approval teal_ops    clear
 cd_cctp_messenger                            Message                           330       82        4

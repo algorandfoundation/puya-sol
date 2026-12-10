@@ -1,12 +1,13 @@
 # puya-sol bytecode sizes v4: corpus avm-stdlib
 # approval/clear: assembled bytes; teal_ops: static instructions, not runtime cost
 # regenerate: python3 tests/sizes/sizes.py --corpus avm-stdlib --write
-# inputs: 3aa8ae195ff2be35adf8d633c93be3bbd70215e64f2348abddc62ee1d23d4084
+# inputs: 2cddd7049d47b1bc2e21e7ada4ca8dcab8403fe16d75c0e1b62c6b14a16800e7
 # backend: puya 5.10.1
 # source                                       contract                     approval teal_ops    clear
 asa_lifecycle.sol                            C                                 642      362        4
 crypto_group.sol                             C                                 380      227        4
 falcon_verify.sol                            FalconVerify                      672      440        4
+int_math.sol                                 C                                 136       81        4
 scratch_bytes.sol                            ScratchBytes                      636      423        4
 scratch_store.sol                            ScratchStore                      241      154        4
 txn_fields.sol                               TxnFields                         259      137        4
