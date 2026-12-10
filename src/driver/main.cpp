@@ -175,8 +175,13 @@ int compile(Options const& opts, char const* program)
 	logger.debug("Parse and type-check successful!");
 	logger.debug("Building AWST...");
 	builder::AWSTBuilder builder;
-	auto roots = builder.build(compiler, input.mainUnit(), input.sourceUnits(),
-		opts.ensureBudget, input.aliases(), std::move(settings->target));
+	std::vector<std::shared_ptr<awst::RootNode>> roots;
+	{
+		// The lowering's warnings and errors print in source order, not the order it visits functions.
+		DiagnosticsInSourceOrder sourceOrder;
+		roots = builder.build(compiler, input.mainUnit(), input.sourceUnits(),
+			opts.ensureBudget, input.aliases(), std::move(settings->target));
+	}
 	if (logger.hasErrors())
 	{
 		logger.error("AWST generation failed.");
