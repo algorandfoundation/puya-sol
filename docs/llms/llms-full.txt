@@ -4164,7 +4164,8 @@ See [compiler enforcement](../evm/compiler-enforcement.md) for the policy.
 | 128 + n | Interrupted by signal n. |
 
 A run prints its warnings and errors, and a line for each program built with its size; the steps in between, and the
-backend's own progress lines, show with `--log-level debug`. Everything goes to stderr: stdout carries only the
+backend's own progress lines, show with `--log-level debug`. puya-sol's own warnings and errors come in source order,
+by file and line, after solc's and before the backend's. Everything goes to stderr: stdout carries only the
 JSON of `--dump-awst`.
 
 ## Cross-chain accounts (EVM profile)

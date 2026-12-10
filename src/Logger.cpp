@@ -1,7 +1,9 @@
 #include "Logger.h"
 
+#include <algorithm>
 #include <cstdlib>
 #include <iostream>
+#include <tuple>
 #include <unistd.h>
 
 namespace puyasol
@@ -105,7 +107,39 @@ bool Logger::log(LogLevel _level, std::string const& _msg, awst::SourceLocation 
 		return false;
 	if (_level < m_minLevel)
 		return true;
+	if (m_holds > 0 && _level >= LogLevel::Warning)
+	{
+		m_held.push_back({_level, _msg, _loc ? std::optional<awst::SourceLocation>(*_loc) : std::nullopt});
+		return true;
+	}
+	print(_level, _msg, _loc);
+	return true;
+}
 
+void Logger::holdDiagnostics()
+{
+	++m_holds;
+}
+
+void Logger::releaseDiagnostics()
+{
+	if (m_holds == 0 || --m_holds > 0) return;
+	// A location without a file prints none, as no location does.
+	auto key = [](HeldDiagnostic const& _d) {
+		bool const located = _d.location && !_d.location->file.empty();
+		return std::make_tuple(located, located ? _d.location->file : std::string(), located ? _d.location->line : 0,
+			located ? _d.location->column.value_or(0) : 0);
+	};
+	std::stable_sort(m_held.begin(), m_held.end(),
+		[&](HeldDiagnostic const& _a, HeldDiagnostic const& _b) { return key(_a) < key(_b); });
+	auto held = std::move(m_held);
+	m_held.clear();
+	for (auto const& d: held)
+		print(d.level, d.message, d.location ? &*d.location : nullptr);
+}
+
+void Logger::print(LogLevel _level, std::string const& _msg, awst::SourceLocation const* _loc)
+{
 	std::cerr << levelColor(_level);
 	if (_loc && !_loc->file.empty())
 		std::cerr << formatLocation(*_loc) << " ";
@@ -117,7 +151,6 @@ bool Logger::log(LogLevel _level, std::string const& _msg, awst::SourceLocation 
 			m_logFile << formatLocation(*_loc) << " ";
 		m_logFile << levelString(_level) << ": " << _msg << std::endl;
 	}
-	return true;
 }
 
 std::string Logger::formatLocation(awst::SourceLocation const& _loc)

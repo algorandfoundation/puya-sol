@@ -40,6 +40,13 @@ public:
 	/// from that error: it is said at the debug level only.
 	void internalError(std::string const& _msg, awst::SourceLocation const& _loc = s_noLocation);
 
+	/// Hold the warnings and errors logged from now on (they are still counted and deduplicated as they come)
+	/// until releaseDiagnostics(), which prints them in source order: by file, line and column, those without a
+	/// location first, the order they came in kept where these are equal. The lowering visits functions in its own
+	/// order, not the source's. Holds nest: the outermost release prints.
+	void holdDiagnostics();
+	void releaseDiagnostics();
+
 	int warningCount() const;
 	bool hasErrors() const;
 	/// Every error() call, a repeat of an already reported one included (code shared
@@ -51,6 +58,8 @@ private:
 	/// False when the same warning/error was already reported at the same location
 	/// (code shared by several deployable roots is translated once per root).
 	bool log(LogLevel _level, std::string const& _msg, awst::SourceLocation const* _loc);
+	/// To stderr and the compilation log.
+	void print(LogLevel _level, std::string const& _msg, awst::SourceLocation const* _loc);
 	static std::string formatLocation(awst::SourceLocation const& _loc);
 	static char const* levelString(LogLevel _level) { return levelNames[static_cast<int>(_level)]; }
 	static awst::SourceLocation const* located(awst::SourceLocation const& _loc)
@@ -71,6 +80,25 @@ private:
 	int m_internalErrorCount = 0;
 	std::ofstream m_logFile;
 	std::set<std::string> m_reported;
+	struct HeldDiagnostic
+	{
+		LogLevel level;
+		std::string message;
+		std::optional<awst::SourceLocation> location;
+	};
+	int m_holds = 0;
+	std::vector<HeldDiagnostic> m_held;
+};
+
+/// Holds the warnings and errors logged in its scope and prints them in source order when it ends, an exception
+/// unwinding through it included.
+class DiagnosticsInSourceOrder
+{
+public:
+	DiagnosticsInSourceOrder() { Logger::instance().holdDiagnostics(); }
+	~DiagnosticsInSourceOrder() { Logger::instance().releaseDiagnostics(); }
+	DiagnosticsInSourceOrder(DiagnosticsInSourceOrder const&) = delete;
+	DiagnosticsInSourceOrder& operator=(DiagnosticsInSourceOrder const&) = delete;
 };
 
 /// A construct could not be built because of an error already reported: unwinds to

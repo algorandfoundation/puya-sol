@@ -381,6 +381,14 @@ if(BUILD_TESTING)
 			-P ${CMAKE_SOURCE_DIR}/tests/cmake/DivergencePolicyTest.cmake
 	)
 	add_test(
+		NAME puya-sol-cli-diagnostics-source-order
+		COMMAND ${CMAKE_COMMAND}
+			-DPUYA_SOL=$<TARGET_FILE:puya-sol>
+			-DSOURCE_DIR=${CMAKE_SOURCE_DIR}/tests/cli-validation
+			-DOUTPUT_ROOT=${CMAKE_BINARY_DIR}/diagnostics-source-order-test-output
+			-P ${CMAKE_SOURCE_DIR}/tests/cmake/DiagnosticsSourceOrderTest.cmake
+	)
+	add_test(
 		NAME puya-sol-cli-xchain-validation
 		COMMAND ${CMAKE_COMMAND}
 			-DPUYA_SOL=$<TARGET_FILE:puya-sol>
