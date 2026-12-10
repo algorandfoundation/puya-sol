@@ -5,11 +5,8 @@ control or reverts where it must not. It is pre-release and has not been audited
 
 ## Reporting a vulnerability
 
-Report it privately through GitHub: the repository's **Security** tab, then **Report a vulnerability**. Do not open
-a public issue, pull request or discussion for it.
-
-[The security page](docs/src/content/docs/contributing/security.md) says what to include in a report, what is in
-scope and how a disclosure date is agreed.
+> [!NOTE] 
+> during the early access stage, our regular disclosure process is disabled. Instead, we encourage you to send your report directly to argimiro.delpozo@algorand.co for faster triaging and fixing. Thanks for your report!
 
 ## Supported versions
 
