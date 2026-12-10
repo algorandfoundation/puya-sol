@@ -557,6 +557,8 @@ PrecompileResult evaluatePrecompile(
 	TypeMapper& types, uint64_t address, std::shared_ptr<awst::Expression> input,
 	awst::SourceLocation const& loc, std::vector<std::shared_ptr<awst::Statement>>& out)
 {
+	// A string literal argument (`address(1).staticcall("")`) arrives typed as a string.
+	input = awst::makeAsBytesIfNeeded(std::move(input), loc);
 	if (address >= 0x0b && address <= 0x11)
 	{
 		Bls12381 bls(types, loc);
