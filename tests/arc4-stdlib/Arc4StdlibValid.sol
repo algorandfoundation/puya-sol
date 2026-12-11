@@ -1,11 +1,19 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {ARC4 as Codec, Bits} from "libs/AVM.sol";
+import {ARC4 as Codec, Bits, IntMath} from "libs/AVM.sol";
 
 contract Arc4StdlibValid {
     function bitLength(uint256 value) external pure returns (uint256) {
         return Bits.bitLength(value);
+    }
+
+    function sqrt(uint256 value) external pure returns (uint256) {
+        return IntMath.sqrt(value);
+    }
+
+    function sqrt64(uint64 value) external pure returns (uint64) {
+        return IntMath.sqrt64(value);
     }
 
     function encodePair() external pure returns (bytes memory) {

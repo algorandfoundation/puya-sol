@@ -248,6 +248,8 @@ Intrinsic const* AsaIntrinsics::descriptor(FunctionDefinition const& function, b
 		{"Account", "minBalance(address):uint64:view", IntrinsicKind::Opcode, "min_balance", &awst::WType::uint64Type},
 		{"Account", "balance(address):uint64:view", IntrinsicKind::Opcode, "balance", &awst::WType::uint64Type},
 		{"Bits", "bitLength(uint256):uint64:pure", IntrinsicKind::Opcode, "bitlen", &awst::WType::uint64Type},
+		{"IntMath", "sqrt(uint256):uint256:pure", IntrinsicKind::Opcode, "bsqrt", &awst::WType::biguintType},
+		{"IntMath", "sqrt64(uint64):uint64:pure", IntrinsicKind::Opcode, "sqrt", &awst::WType::uint64Type},
 		{"Scratch", "store(uint64,uint64)::nonpayable", IntrinsicKind::Scratch, "stores", &awst::WType::voidType},
 		{"Scratch", "loadSelf(uint64):uint64:view", IntrinsicKind::Scratch, "loads", &awst::WType::uint64Type},
 		{"Scratch", "load(uint64,uint64):uint64:view", IntrinsicKind::Scratch, "gloadss", &awst::WType::uint64Type},

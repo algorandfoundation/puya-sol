@@ -17,10 +17,12 @@ Categories:
     scratch_store — Scratch.store with the reads of what it wrote
     scratch_bytes — Scratch.storeBytes with Scratch.loadBytes from a later call of the group
     vrf_verify  — Crypto.vrfVerify
+    int_math    — IntMath.sqrt (bsqrt) and IntMath.sqrt64 (sqrt)
 """
 import base64
 import hashlib
 import json
+import math
 import os
 
 import pytest
@@ -727,3 +729,29 @@ def test_crypto_vrf_verify_rejects_a_proof_of_another_message(harness):
     for bad_proof, bad_key, reason in ((proof[:79], public_key, Trap("vrf proof wrong size")),
                                        (proof, public_key[:31], Trap("vrf pubkey wrong size"))):
         _vrf(harness, app, b"", bad_proof, bad_key, expect_revert=reason)
+
+
+# ─── IntMath: integer square roots ─────────────────────────────────────────
+
+SQRT_INPUTS = [0, 1, 2, 3, 4, 15, 16, 17, 10**18, 2 * 10**46, 2**128 - 1, 2**128, 2**255, 2**256 - 1]
+
+
+def test_int_math_sqrt(harness):
+    """IntMath.sqrt(x) is the largest r with r * r <= x, over the whole uint256 range (AVM bsqrt)."""
+    app = harness.compile_and_deploy(CONTRACTS / "int_math.sol")
+    for x in SQRT_INPUTS:
+        assert as_int(harness.call(app, "sqrt(uint256)", x).abi_return) == math.isqrt(x), x
+
+
+def test_int_math_sqrt64(harness):
+    """IntMath.sqrt64(x) is the largest r with r * r <= x, over the whole uint64 range (AVM sqrt)."""
+    app = harness.compile_and_deploy(CONTRACTS / "int_math.sol")
+    for x in [0, 1, 2, 3, 4, 15, 16, 17, 10**18, 2**63, 2**64 - 1]:
+        assert as_int(harness.call(app, "sqrt64(uint64)", x).abi_return) == math.isqrt(x), x
+
+
+def test_int_math_sqrt_of_a_narrower_argument(harness):
+    """A uint128 argument widens to IntMath.sqrt's uint256 parameter."""
+    app = harness.compile_and_deploy(CONTRACTS / "int_math.sol")
+    for x in [0, 17, 2**128 - 1]:
+        assert as_int(harness.call(app, "sqrt128(uint128)", x).abi_return) == math.isqrt(x), x

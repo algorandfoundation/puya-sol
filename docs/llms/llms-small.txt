@@ -2055,7 +2055,7 @@ balances above (on TestNet, from its dispenser).
 
 puya-sol ships one Solidity file, `libs/AVM.sol`, for the Algorand operations that Solidity has no syntax for:
 assets (ASAs), the AVM's hashes and signature checks, the fields of the current transaction and of its group, global
-values, account balances, scratch space, explicit ARC-4 encoding, and the `LogicSig` base contract that makes a contract a
+values, account balances, integer square roots, scratch space, explicit ARC-4 encoding, and the `LogicSig` base contract that makes a contract a
 [logic signature](logic-signatures.md). The compiler replaces each call with the AVM operation named in the tables
 below. The function bodies only revert, so the same source compiled by solc for an EVM fails at the first call.
 
@@ -2285,6 +2285,29 @@ library BitMath {
     function lsb(uint256 x) internal pure returns (uint256) {
         require(x != 0);
         unchecked { return Bits.bitLength(x & (~x + 1)) - 1; }
+    }
+}
+```
+
+## `IntMath`: integer square roots
+
+| Function | AVM operation | Notes |
+|---|---|---|
+| `sqrt(uint256 x) returns (uint256)` | `bsqrt` | The largest `r` with `r * r <= x`. Opcode cost 40, where a Babylonian loop (Uniswap V2, OpenZeppelin `Math.sqrt`) costs thousands of opcodes on the AVM. |
+| `sqrt64(uint64 x) returns (uint64)` | `sqrt` | The same for a `uint64`. Opcode cost 4. |
+
+The library is not named `Math`, so `import "libs/AVM.sol"` does not collide with a project's own `Math` library.
+For example, the liquidity of a constant-product pool's first deposit:
+
+```solidity
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import {IntMath} from "libs/AVM.sol";
+
+library PoolMath {
+    function initialLiquidity(uint256 amount0, uint256 amount1) internal pure returns (uint256) {
+        return IntMath.sqrt(amount0 * amount1);
     }
 }
 ```

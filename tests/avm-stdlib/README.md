@@ -5,7 +5,7 @@ exposed at [`src/libs/AVM.sol`](../../src/libs/AVM.sol), imported by user
 contracts as `libs/AVM.sol`.
 
 Each test compiles a small fixture that imports a subset of the
-stdlib's libraries (`AVM`, `Crypto`, `Group`, `Txn`, `Global`, `Bits`, `Scratch`), deploys
+stdlib's libraries (`AVM`, `Crypto`, `Group`, `Txn`, `Global`, `Bits`, `IntMath`, `Scratch`), deploys
 to localnet, and asserts the runtime opcodes do what they claim.
 
 ## Why a separate dir?
@@ -35,6 +35,7 @@ category.
 | `contracts/scratch_store.sol` | `Scratch.store` with `Scratch.loadSelf / load` of what it wrote |
 | `contracts/scratch_bytes.sol` | `Scratch.storeBytes` with `Scratch.loadBytes` of what it wrote, from a later call of the group |
 | `contracts/vrf_verify.sol`  | `Crypto.vrfVerify` |
+| `contracts/int_math.sol`    | `IntMath.sqrt / sqrt64` against `math.isqrt`, over the whole uint256 and uint64 ranges |
 | `test_avm_stdlib.py`        | pytest cases — one per primitive |
 
 ## Running
@@ -51,7 +52,7 @@ xdist works: `-n auto` runs tests in parallel under separate output dirs.
 ## Adding a new intrinsic
 
 1. Add the Solidity stub to [`src/libs/AVM.sol`](../../src/libs/AVM.sol)
-   under the right library (`AVM`, `Crypto`, `Group`, `Txn`, `Global`, `Bits`, `Scratch`).
+   under the right library (`AVM`, `Crypto`, `Group`, `Txn`, `Global`, `Bits`, `IntMath`, `Scratch`).
    Body should revert as a safety net — the compiler intercept replaces
    the call before the body runs.
 2. Register the exact signature in the `intrinsics` table of
